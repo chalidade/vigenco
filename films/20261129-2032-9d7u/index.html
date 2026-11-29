@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Covatom · When disaster comes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: #0F1B35; overflow: hidden; }
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #0F1B35;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif; color: #fff; -webkit-font-smoothing: antialiased;
+    font-variant-numeric: tabular-nums; }
+  #bloom { position: absolute; inset: 0; }
+  #world { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+  #world > *, #mesh > * { position: absolute; }
+  #mesh { left: 0; top: 0; width: 0; height: 0; overflow: visible; }
+  #world *, #hud * { box-sizing: border-box; }
+  #hud { position: absolute; inset: 0; pointer-events: none; }
+  #hud > * { position: absolute; }
+  .row { display: flex; align-items: center; white-space: nowrap; }
+  .ic { display: inline-flex; flex: none; }
+  .lay { position: absolute; left: 50%; top: 50%; }
+  .lay > * { position: absolute; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="bloom"></div>
+  <div id="world"></div>
+  <div id="hud"></div>
+</div>
+<script src="../../types/_shared/motion.js"></script>
+<script src="film.js"></script>
+</body>
+</html>
