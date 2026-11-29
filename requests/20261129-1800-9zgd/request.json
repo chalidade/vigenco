@@ -1,0 +1,16 @@
+{
+  "id": "20261129-1800-9zgd",
+  "type": "launch",
+  "prompt": "Video pengumuman fitur baru. Fitur yang dirilis: \n1. Fitur kontak dimana kita bisa menambahkan orang untuk ngobrol private chat \n2. fitur yang memungkinkan kita komunikasi tanpa internet hanya dengan bluetooth ke orang yang punya internet di luar sana sampai beda pulau.  \n3. tunjukan kondisi gimana caranya ngobrol ke beda pulau tanpa internet itu dimana casenya dalam 10 group ada satu aja punya internet maka pesan bisa dikirim ke tujuan melalui satu orang itu lewat internet. \n\nkamu cek devlog deh ya.",
+  "format": "portrait",
+  "links": [
+    "https://github.com/chalidade/saling-jaga",
+    "https://covatom.com/"
+  ],
+  "files": [
+    "requests/20261129-1800-9zgd/files/01-covatom-logotype-tagline-color-2000.png",
+    "requests/20261129-1800-9zgd/files/02-covatom-app-icon-1024.png"
+  ],
+  "created": "2026-11-29T11:00:02.562Z",
+  "mode": "full"
+}
