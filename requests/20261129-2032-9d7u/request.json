@@ -1,0 +1,15 @@
+{
+  "id": "20261129-2032-9d7u",
+  "type": "launch",
+  "prompt": "Buat narasi saat benca datang. Buat video launch covatom pake bahasa inggris bang. buat background seperti warna background logo nya biar menyatu",
+  "format": "landscape",
+  "links": [
+    "https://covatom.com/",
+    "https://github.com/chalidade/saling-jaga"
+  ],
+  "files": [
+    "requests/20261129-2032-9d7u/files/01-covatom-logo-1024.png"
+  ],
+  "created": "2026-11-29T13:32:58.948Z",
+  "mode": "full"
+}
