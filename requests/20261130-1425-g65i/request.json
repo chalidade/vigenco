@@ -1,0 +1,17 @@
+{
+  "id": "20261130-1425-g65i",
+  "type": "launch",
+  "prompt": "A son sets up Covatom on his mother's phone, and that same night it is the only thing that still works. The film follows one family through an earthquake blackout: the signal dies, the mother holds the red button, and her son follows the compass to her through the dark.\n• Ibu Ratna (60s) lives alone in a kampung house and does not trust apps.\n• Dimas (late 20s), her son, lives a few streets away.\n• Rina, her daughter, lives in another city.\nThe feeling moves in six steps: warmth (0:00 to 0:06), loss (0:06 to 0:16), the call for help (0:16 to 0:27), the run (0:27 to 0:40), relief (0:40 to 0:56), and the closing line (0:56 to 1:00).\nThe opening plants the payoff. Ibu laughs off the red button in shot 1, and holds it in shot 4.\nClosing line: \"When the signal is gone, we don't lose each other.\" Indonesian subtitle: \"Saat sinyal hilang, kita tidak saling kehilangan.\"\nDialogue is in English with Indonesian subtitles. There are only five spoken lines, and four of them are staged so no lips need to be synced: the speaker is off-screen, heard through a phone, or hidden in an embrace. Lip-sync is where AI video most often gives itself away.\n\nSound and music\nSilence does most of the work: the music stops at the quake and stays away for 12 seconds, until the SOS alarm brings it back.\n• 0:00 to 0:06: soft solo piano, evening sounds, a distant call to prayer.\n• 0:06 to 0:22: no music. Rumble, rattling plates, then only breathing and far-off voices.\n• 0:22 to 0:40: the app's real SOS alarm starts the music again. Low strings with a steady pulse, building through the run.\n• 0:40 to 0:56: the strings resolve into the opening piano theme, now fuller.\n• 0:56 to 1:00: one held piano note under the closing line.\nRecord the five lines with real people on a phone, not an AI voice. A real voice that cracks slightly on \"I'm coming, Bu\" does more than any picture. Play Dimas's line through a phone speaker and re-record it for shot 7. Use the app's own alarm and talk sounds, so viewers hear what they would hear in real life.",
+  "format": "landscape",
+  "links": [
+    "https://covatom.com/"
+  ],
+  "files": [
+    "requests/20261130-1425-g65i/files/01-covatom-60-second-cinematic-intro-storyb.md",
+    "requests/20261130-1425-g65i/files/02-covatom-logotype-tile-square-corner-2000.png",
+    "requests/20261130-1425-g65i/files/03-covatom-logo-1024.png",
+    "requests/20261130-1425-g65i/files/04-revamp-en-terang.jpg"
+  ],
+  "created": "2026-11-30T07:25:11.529Z",
+  "mode": "full"
+}
