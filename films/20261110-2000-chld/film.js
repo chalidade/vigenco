@@ -1,13 +1,13 @@
 // Chalid Ade Rahman · portfolio film. Landscape 1920×1080, 120 BPM, 32 s.
 // One shape, never cut: dot → headline pill → search field → profile card → Lerero card
-// → night (Saling Jaga, the drop) → stats → product slams → avatar disc + CTA.
+// → night (Covatom, the drop) → stats → product slams → avatar disc + CTA.
 (async function () {
   try {
     const { clamp, lerp, outQ, stepR, Track, ColorTrack, SP, vis, applyVis, press, ripple } = M;
     const C = {
       canvas: '#f4f4f5', ink: '#0a0a0a', card: '#ffffff', line: '#e4e4e7', muted: '#52525b', subtle: '#a1a1aa',
       blue: '#2563eb', blueSoft: '#eff6ff', sky: '#60a5fa',
-      night: '#0b1a12', night2: '#13271d', cream: '#f2edd5', leaf: '#3cbf6e', leafInk: '#04140a', mossTx: '#a5b0a2',
+      night: '#0e1a33', night2: '#142546', cream: '#f4f6fb', leaf: '#3d8bff', leafInk: '#ffffff', mossTx: '#a8b4cc',
       sos: '#ef4b4b', yellow: '#fff000',
     };
 
@@ -15,7 +15,7 @@
     await Promise.all(['500', '600'].map((w) => document.fonts.load(`${w} 24px "Geist Mono"`).catch(() => null)));
     await document.fonts.ready;
     const img = (src) => new Promise((r) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(i); i.src = src; });
-    await Promise.all([img('assets/avatar.jpg'), img('assets/sj-mark.png')]);
+    await Promise.all([img('assets/avatar.jpg'), img('assets/covatom-mark.png')]);
 
     const cues = [];
     const cue = (t, k, o = {}) => cues.push({ t, k, ...o });
@@ -93,9 +93,9 @@
     // product slams: one pill re-sized and re-coloured on every hit
     const SLAMS = [
       { n: 'Lerero v2', w: 620, col: C.ink, tx: '#fff' },
-      { n: 'Saling Jaga', w: 700, col: '#1f9d55', tx: '#fff' },
+      { n: 'Covatom', w: 620, col: '#1677ff', tx: '#fff' },
       { n: 'jobfair.co.id', w: 780, col: C.yellow, tx: C.ink },
-      { n: 'toowl · 110+ tools', w: 960, col: C.blue, tx: '#fff' },
+      { n: 'toowl · 150+ tools', w: 960, col: C.blue, tx: '#fff' },
       { n: 'Kita Berkembang', w: 880, col: C.ink, tx: '#fff' },
       { n: 'Kuliah Indo', w: 680, col: '#7c3aed', tx: '#fff' },
     ];
@@ -237,17 +237,17 @@
     // ───────────────────────── 5 · Night: Saling Jaga (15.75–19.75) ─────────────────────────
     cue(16.0, 'drop'); cue(16.0, 'slam', { n: 0 });
     const NL = 960 - 900, NT = 540 - 480;
-    const status = add(`<div class="mono" style="left:${NL + 80}px;top:${NT + 70}px;height:60px;display:flex;align-items:center;gap:14px;padding:0 26px 0 20px;border-radius:30px;background:rgba(19,39,29,.9);box-shadow:inset 0 0 0 2px rgba(242,237,213,.1);font:600 24px/1 'Geist Mono';letter-spacing:.06em;color:${C.cream};white-space:nowrap">${ico('nosig', 30, C.sos)} NO SIGNAL · NO SIM · NO INTERNET</div>`);
+    const status = add(`<div class="mono" style="left:${NL + 80}px;top:${NT + 70}px;height:60px;display:flex;align-items:center;gap:14px;padding:0 26px 0 20px;border-radius:30px;background:rgba(20,37,70,.9);box-shadow:inset 0 0 0 2px rgba(244,246,251,.1);font:600 24px/1 'Geist Mono';letter-spacing:.06em;color:${C.cream};white-space:nowrap">${ico('nosig', 30, C.sos)} NO SIGNAL · NO SIM · NO INTERNET</div>`);
     show(status, 16.0, 19.625);
-    const sjHead = add(`<div style="left:${NL + 80}px;top:${NT + 250}px;display:flex;align-items:center;gap:30px;white-space:nowrap"><img src="assets/sj-mark.png" style="width:118px;height:auto"><span style="font:800 104px/1 'Geist';letter-spacing:-.05em;color:${C.cream}">Saling Jaga</span></div>`);
+    const sjHead = add(`<div style="left:${NL + 80}px;top:${NT + 250}px;display:flex;align-items:center;gap:30px;white-space:nowrap"><img src="assets/covatom-mark.png" style="width:112px;height:112px;border-radius:26px"><span style="font:800 104px/1 'Geist';letter-spacing:-.05em;color:${C.cream}">Covatom</span></div>`);
     show(sjHead, 16.125, 19.625);
-    const sjK = add(`<div class="kick" style="left:${NL + 84}px;top:${NT + 200}px;color:${C.leaf}">Side project · Solo · Android</div>`);
+    const sjK = add(`<div class="kick" style="left:${NL + 84}px;top:${NT + 200}px;color:${C.leaf}">Founder · Solo build · Formerly Saling Jaga</div>`);
     show(sjK, 16.25, 19.625);
     const sj1 = add(`<div style="left:${NL + 84}px;top:${NT + 420}px;font:700 64px/1.12 'Geist';letter-spacing:-.035em;color:${C.cream};white-space:nowrap">When the signal dies,</div>`);
     const sj2 = add(`<div style="left:${NL + 84}px;top:${NT + 494}px;font:700 64px/1.12 'Geist';letter-spacing:-.035em;color:${C.leaf};white-space:nowrap">phones still find each other.</div>`);
     show(sj1, 16.5, 19.625); show(sj2, 17.0, 19.625);
     cue(16.5, 'swap', { n: 1 }); cue(17.0, 'swap', { n: 2 });
-    const sj3 = add(`<div style="left:${NL + 84}px;top:${NT + 640}px;width:720px;font:500 32px/1.4 'Geist';color:${C.mossTx}">Calls, walkie-talkie, chat and SOS over Wi-Fi Direct and Bluetooth. Every link encrypted.</div>`);
+    const sj3 = add(`<div style="left:${NL + 84}px;top:${NT + 640}px;width:720px;font:500 32px/1.4 'Geist';color:${C.mossTx}">Wi-Fi Direct, Bluetooth and LoRa nearby, Nostr for far contacts. Every link encrypted.</div>`);
     show(sj3, 17.5, 19.625);
     // radar
     const RX = 1400, RY = 520;
@@ -265,7 +265,7 @@
     draws.push((t) => { applyVis(core, vis(t, 16.0, 19.625), `scale(${(popS(t, 16.0, 0.3) * (1 + 0.04 * Math.sin(t * 6.283))).toFixed(4)})`); core.style.background = coreC.at(t); });
     const peers = [['B', 'Budi', '#e8590c', -330, -150, 17.0], ['S', 'Sari', '#d6336c', 300, -200, 17.5], ['R', 'Rina', '#1e7a45', 250, 230, 18.0]];
     peers.forEach(([ch, nm, col, dx, dy, ti], i) => {
-      const p = add(`<div style="left:${RX + dx - 60}px;top:${RY + dy - 60}px;width:120px;display:flex;flex-direction:column;align-items:center;gap:12px"><div style="width:96px;height:96px;border-radius:50%;background:${col};display:flex;align-items:center;justify-content:center;font:800 44px/1 'Geist';color:#fff;box-shadow:0 0 0 6px rgba(242,237,213,.12)">${ch}</div><div style="font:700 26px/1 'Geist';color:${C.cream}">${nm}</div></div>`);
+      const p = add(`<div style="left:${RX + dx - 60}px;top:${RY + dy - 60}px;width:120px;display:flex;flex-direction:column;align-items:center;gap:12px"><div style="width:96px;height:96px;border-radius:50%;background:${col};display:flex;align-items:center;justify-content:center;font:800 44px/1 'Geist';color:#fff;box-shadow:0 0 0 6px rgba(244,246,251,.12)">${ch}</div><div style="font:700 26px/1 'Geist';color:${C.cream}">${nm}</div></div>`);
       draws.push((t) => applyVis(p, vis(t, ti, 19.625), `scale(${popS(t, ti, 0.4).toFixed(4)})`));
       cue(ti, 'note', { n: i });
     });
@@ -291,13 +291,13 @@
     });
     for (let tt = ODS[0]; tt < ODS[1]; tt += 0.125) cue(tt, 'tick');
     cue(ODS[1], 'settle');
-    const stat2 = add(`<div style="left:${SL + 980}px;top:${ST + 150}px;white-space:nowrap"><div style="font:800 130px/1 'Geist';letter-spacing:-.045em;color:${C.leaf}">590K+</div><div style="margin-top:14px;font:600 36px/1.2 'Geist';color:${C.cream}">views on Threads</div></div>`);
-    const stat3 = add(`<div style="left:${SL + 980}px;top:${ST + 360}px;white-space:nowrap"><div style="font:800 96px/1 'Geist';letter-spacing:-.045em;color:${C.cream}">4,800+</div><div style="margin-top:12px;font:600 32px/1.2 'Geist';color:${C.mossTx}">shares</div></div>`);
+    const stat2 = add(`<div style="left:${SL + 980}px;top:${ST + 150}px;white-space:nowrap"><div style="font:800 130px/1 'Geist';letter-spacing:-.045em;color:${C.leaf}">1.7M</div><div style="margin-top:14px;font:600 36px/1.2 'Geist';color:${C.cream}">Threads views in November</div></div>`);
+    const stat3 = add(`<div style="left:${SL + 980}px;top:${ST + 360}px;white-space:nowrap"><div style="font:800 96px/1 'Geist';letter-spacing:-.045em;color:${C.cream}">2,700+</div><div style="margin-top:12px;font:600 32px/1.2 'Geist';color:${C.mossTx}">new followers in a month</div></div>`);
     draws.push((t) => { applyVis(stat2, vis(t, 21.75, 23.625), `scale(${popS(t, 21.75, 0.7).toFixed(4)})`); applyVis(stat3, vis(t, 22.25, 23.625), `scale(${popS(t, 22.25, 0.7).toFixed(4)})`); });
     cue(21.75, 'slam', { n: 1 }); cue(22.25, 'slam', { n: 2 });
     const tRow = add(`<div style="left:${SL + 92}px;top:${ST + 560}px;display:flex;gap:14px"></div>`);
-    ['Wi-Fi Direct + Bluetooth', 'AES-256-GCM', '~760 KB APK', 'Google Play testing'].forEach((s, i) => {
-      const c = add(`<span class="chip mono" style="font:600 26px/1 'Geist Mono';background:rgba(60,191,110,.14);color:${C.leaf}">${s}</span>`, tRow);
+    ['Wi-Fi Direct + Bluetooth', 'AES-256-GCM', '~700 KB APK', 'Google Play testing'].forEach((s, i) => {
+      const c = add(`<span class="chip mono" style="font:600 26px/1 'Geist Mono';background:rgba(61,139,255,.16);color:${C.leaf}">${s}</span>`, tRow);
       const ti = 22.75 + i * 0.125;
       draws.push((t) => applyVis(c, vis(t, ti, 23.625), `scale(${popS(t, ti, 0.6).toFixed(4)})`));
       cue(ti, 'pop', { n: i + 3 });
