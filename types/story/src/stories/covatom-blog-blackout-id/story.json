@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-blackout-id",
+  "title": "Covatom · Tetap terhubung saat listrik padam lama",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Saat mati listrik lama, lampu padam duluan, lalu tower. Tapi satu RT masih bisa saling bicara.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom menghubungkan HP di lingkunganmu secara langsung. Tanpa internet, tanpa pulsa, tanpa BTS.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau ada tetangga yang sakit dalam gelap, satu SOS memberi tahu semua orang ke mana harus menuju.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Nyalakan mode hemat baterai, dan saling jaga. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-crowds-id",
+  "title": "Covatom · Tetap bersama di tengah keramaian",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Sinyal penuh, tapi pesan tidak terkirim. Di tengah keramaian, jaringan kehabisan tempat.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Jadi keluarkan rombonganmu dari jaringan yang padat. Covatom menghubungkan HP langsung, tanpa tower.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Absen sebelum bergerak, dan kompas menunjuk ke siapa pun yang terpisah.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Konser, stadion, haji dan umrah. Siapkan sehari sebelumnya. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-hiking-en",
+  "title": "Covatom · Staying in touch on a hike with no signal",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Halfway up the mountain, the bars disappear. But your group's phones can still find each other.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "At the trailhead, tap Invite and everyone joins one group. No account, no internet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Do a roll call at every junction, and the compass shows where each friend is, even offline.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "If someone gets hurt, one press of SOS tells the whole group their distance, direction and battery.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Set it up before you hike. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

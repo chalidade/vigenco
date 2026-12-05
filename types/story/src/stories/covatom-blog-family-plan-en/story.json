@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-family-plan-en",
+  "title": "Covatom · A family emergency plan that works without signal",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Most family emergency plans just say, we'll call each other. Make a better one, tonight.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Install Covatom on every phone in the house and make one family group. It takes a few minutes.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "After a disaster, one roll call shows who is safe, who is hurt, and who hasn't answered yet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "And grandma's SOS reaches every phone in the family, with her distance and direction.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Plan it together before you need it. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

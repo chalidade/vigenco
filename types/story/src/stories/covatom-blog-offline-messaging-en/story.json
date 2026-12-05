@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-offline-messaging-en",
+  "title": "Covatom · How offline messaging apps work",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "A normal chat message travels through towers and servers, even to a friend standing right next to you.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom skips all of that. Phones talk to each other directly, and every extra phone carries the network further.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Wi-Fi Direct for voice and photos. Bluetooth to relay an SOS. And LoRa radio for several kilometres.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tap Invite, and the phones around you become one group. No account, no server.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Try it with two phones in airplane mode. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}
