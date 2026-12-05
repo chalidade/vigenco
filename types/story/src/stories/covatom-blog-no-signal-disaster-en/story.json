@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-no-signal-disaster-en",
+  "title": "Covatom · How to communicate when there is no signal after a disaster",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "An earthquake hits at night. The power goes out, and within minutes your phone shows no signal.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "You type a message to your family. It just sits there, and then it fails.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom connects phones directly to the phones around them. No internet, no SIM credit, no cell tower.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Press SOS, and everyone in your group sees how far away you are, which direction, and how much battery you have left.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Install it now, while you still have signal. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

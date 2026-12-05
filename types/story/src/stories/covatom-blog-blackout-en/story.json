@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-blackout-en",
+  "title": "Covatom · Staying in touch during a long power outage",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "In a long blackout, the lights go first, then the towers. But your street can still talk to itself.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom connects the phones on your street directly. No internet, no SIM credit, no cell tower.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "If a neighbour falls ill in the dark, one SOS tells everyone nearby where to go.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Turn on battery saver, and look after each other. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

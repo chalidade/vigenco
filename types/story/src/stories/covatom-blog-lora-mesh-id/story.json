@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-lora-mesh-id",
+  "title": "Covatom · LoRa mesh untuk komunikasi darurat",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "HP menjangkau satu gang. Radio LoRa menjangkau seberang lembah, dengan baterai kecil dan tanpa tower.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom memakai tiap radio sesuai keahliannya. Wi-Fi Direct untuk yang dekat, Bluetooth untuk estafet, dan LoRa untuk kilometer.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di posko, satu HP dengan radio Meshtastic jadi gateway, jadi SOS dari tim di seberang lembah tetap sampai.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Hubungkan HP dulu, lalu tambahkan LoRa di tempat yang butuh jarak. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

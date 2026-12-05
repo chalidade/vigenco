@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-crowds-en",
+  "title": "Covatom · Staying together in huge crowds",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Full bars, and still nothing sends. In a huge crowd, the network simply runs out of room.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "So take your group off the crowded network. Covatom links your phones directly, no towers needed.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Do a roll call before you move on, and the compass points to anyone who wandered off.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Festivals, stadiums, Hajj and Umrah. Set it up the day before. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-lora-mesh-en",
+  "title": "Covatom · LoRa mesh for emergency communication",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Phones reach a street. A LoRa radio reaches across a valley, on a tiny battery, with no towers at all.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom uses each radio for what it does best. Wi-Fi Direct nearby, Bluetooth to relay, and LoRa for kilometres.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "At a post, one phone with a Meshtastic radio becomes a gateway, so an SOS from the team across the valley still gets through.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Connect the phones first, then add LoRa where you need the distance. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

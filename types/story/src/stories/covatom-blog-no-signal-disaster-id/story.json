@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-no-signal-disaster-id",
+  "title": "Covatom · Cara berkomunikasi saat sinyal hilang setelah bencana",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Gempa terjadi malam hari. Listrik padam, dan dalam hitungan menit HP-mu tidak ada sinyal.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kamu mengetik pesan untuk keluarga. Pesannya tertahan, lalu gagal terkirim.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom menghubungkan HP langsung ke HP di sekitarnya. Tanpa internet, tanpa pulsa, tanpa BTS.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tekan SOS, dan semua anggota grup tahu jarakmu, arahmu, dan sisa baterai-mu.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Pasang sekarang, selagi masih ada sinyal. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

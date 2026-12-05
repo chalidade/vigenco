@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-offline-messaging-id",
+  "title": "Covatom · Cara kerja aplikasi chat offline",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Pesan chat biasa lewat tower dan server, bahkan ke teman yang berdiri tepat di sebelahmu.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom melewati semua itu. HP saling bicara langsung, dan setiap HP tambahan memperluas jaringannya.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Wi-Fi Direct untuk suara dan foto. Bluetooth untuk meneruskan SOS. Dan radio LoRa, hingga beberapa kilometer.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Ketuk Ajak, dan HP di sekitarmu langsung jadi satu grup. Tanpa akun, tanpa server.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Coba dengan dua HP dalam mode pesawat. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

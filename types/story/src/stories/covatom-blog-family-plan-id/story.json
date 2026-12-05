@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-family-plan-id",
+  "title": "Covatom · Rencana darurat keluarga yang tetap jalan tanpa sinyal",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Kebanyakan rencana darurat keluarga cuma bilang, nanti saling telepon. Buat yang lebih baik, malam ini.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Pasang Covatom di semua HP di rumah dan buat satu grup keluarga. Cuma beberapa menit.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Setelah bencana, satu kali absen menunjukkan siapa yang aman, siapa yang terluka, dan siapa yang belum menjawab.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Dan SOS dari nenek sampai ke semua HP keluarga, lengkap dengan jarak dan arahnya.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Rencanakan bersama sebelum dibutuhkan. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

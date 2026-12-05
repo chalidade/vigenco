@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-hiking-id",
+  "title": "Covatom · Tetap terhubung saat naik gunung tanpa sinyal",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Di tengah pendakian, sinyal hilang. Tapi HP rombonganmu masih bisa saling menemukan.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di basecamp, ketuk Ajak dan semua masuk satu grup. Tanpa akun, tanpa internet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Absen di setiap percabangan, dan kompas menunjukkan posisi tiap teman, meski offline.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau ada yang cedera, sekali tekan SOS, seluruh rombongan tahu jarak, arah, dan baterainya.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Siapkan sebelum mendaki. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}
