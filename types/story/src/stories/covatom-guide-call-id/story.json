@@ -1,0 +1,30 @@
+{
+  "id": "covatom-guide-call-id",
+  "title": "Panduan Covatom · Mode telepon",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: mode telepon, bicara tanpa menahan tombol.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Ketuk ikon telepon di bagian atas chat.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Mikrofon terus menyala, jadi langsung bicara saja. Ketuk telepon merah di atas untuk menutupnya.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Pesan suara. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-nearby-en",
+  "title": "Covatom guide · People nearby",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Covatom guide: people nearby, over Bluetooth.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "On the home screen, tap People nearby.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Messages here are public, and phones carry them further as people walk.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tap a name to write to just that person. Keep it short.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Next up: Find someone. Every guide is at covatom dot com slash guides.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

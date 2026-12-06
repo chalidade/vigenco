@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-qr-en",
+  "title": "Covatom guide · Invite with a QR code",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Covatom guide: inviting someone with a QR code.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tap the QR icon at the top of the home screen. My QR shows a code with your name.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Your friend opens the same screen, taps Scan, and points the camera at your code.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "They check the name and tap Join. Only join people you know who are right there with you.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Next up: Group chat and private messages. Every guide is at covatom dot com slash guides.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

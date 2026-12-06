@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-status-en",
+  "title": "Covatom guide · My status",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Covatom guide: sharing your status.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Your status sits at the top of the home screen. Tap Safe, Need help, or Injured.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "From the chat, tap plus, then Status, choose one, and tap Share status.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Everyone sees it next to your name, with your battery.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Next up: Emergency SMS contacts. Every guide is at covatom dot com slash guides.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

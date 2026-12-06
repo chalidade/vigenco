@@ -1,0 +1,38 @@
+{
+  "id": "covatom-guide-install-id",
+  "title": "Panduan Covatom · Pasang dan buka pertama",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: pasang dan buka pertama kali. Tidak sampai satu menit.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Buka Covatom, lalu ketuk Mulai. Bahasanya mengikuti bahasa HP kamu.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tulis nama yang dikenal keluargamu. Nama ini yang dilihat semua anggota grup.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Izinkan perangkat sekitar, lokasi, dan notifikasi. Semuanya dipakai di HP kamu saja, tidak ada yang dikirim ke server.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Selesai. Beranda sudah siap, ada status kamu, grup, dan daftar Siap Siaga.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Buat atau gabung grup. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

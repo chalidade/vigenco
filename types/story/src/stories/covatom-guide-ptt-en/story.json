@@ -1,0 +1,30 @@
+{
+  "id": "covatom-guide-ptt-en",
+  "title": "Covatom guide · Walkie-talkie",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Covatom guide: the walkie-talkie.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "In the group chat, press and hold the blue button at the bottom right.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Talk while you hold it. When you let go, the whole group hears you, and sees who is talking.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Next up: Call mode. Every guide is at covatom dot com slash guides.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

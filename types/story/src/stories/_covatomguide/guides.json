@@ -1,0 +1,2740 @@
+{
+ "install": {
+  "color": null,
+  "shot": "7a-sambutan",
+  "title": {
+   "en": "Install and first open",
+   "id": "Pasang dan buka pertama"
+  },
+  "sub": {
+   "en": "Three short steps, then you are ready",
+   "id": "Tiga langkah singkat, lalu siap dipakai"
+  },
+  "next": {
+   "en": "Create or join a group",
+   "id": "Buat atau gabung grup"
+  },
+  "steps": [
+   {
+    "shot": "7a-sambutan",
+    "tip": false,
+    "title": {
+     "en": "Tap Start",
+     "id": "Ketuk Mulai"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 2303,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "7-isi-nama-pertama-kali",
+    "tip": false,
+    "title": {
+     "en": "Type your name",
+     "id": "Isi nama kamu"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 963,
+      "at": 0.2,
+      "hold": 0,
+      "r": null
+     },
+     {
+      "x": 590,
+      "y": 2295,
+      "at": 0.75,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1060,
+      "at": 0.3,
+      "text": {
+       "en": "Your name",
+       "id": "Nama kamu"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "7b-izin",
+    "tip": false,
+    "title": {
+     "en": "Allow three permissions",
+     "id": "Beri tiga izin"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 990,
+      "y": 692,
+      "at": 0.3,
+      "hold": 0,
+      "r": null
+     },
+     {
+      "x": 990,
+      "y": 966,
+      "at": 0.5,
+      "hold": 0,
+      "r": null
+     },
+     {
+      "x": 990,
+      "y": 1241,
+      "at": 0.7,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "6-layar-awal",
+    "tip": false,
+    "title": {
+     "en": "You are in",
+     "id": "Selesai"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1242,
+      "at": 0.45,
+      "text": {
+       "en": "Readiness checklist",
+       "id": "Daftar Siap Siaga"
+      },
+      "place": "above",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "group": {
+  "color": null,
+  "shot": "1-cari-perangkat",
+  "title": {
+   "en": "Create or join a group",
+   "id": "Buat atau gabung grup"
+  },
+  "sub": {
+   "en": "Phones nearby, one tap to connect",
+   "id": "HP di sekitar, sekali ketuk tersambung"
+  },
+  "next": {
+   "en": "Invite with a QR code",
+   "id": "Ajak lewat QR"
+  },
+  "steps": [
+   {
+    "shot": "6-layar-awal",
+    "tip": false,
+    "title": {
+     "en": "Tap Connect phones",
+     "id": "Ketuk Hubungkan HP"
+    },
+    "color": null,
+    "zoom": [
+     900,
+     813,
+     1.3,
+     0.1
+    ],
+    "taps": [
+     {
+      "x": 982,
+      "y": 813,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "1-cari-perangkat",
+    "tip": false,
+    "title": {
+     "en": "Invite the phones you see",
+     "id": "Ajak HP yang muncul"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 994,
+      "y": 1788,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 800,
+      "at": 0.2,
+      "text": {
+       "en": "Phones nearby",
+       "id": "HP di sekitar"
+      },
+      "place": "above",
+      "color": null,
+      "until": 0.42
+     }
+    ]
+   },
+   {
+    "shot": "2-grup-dan-chat",
+    "tip": false,
+    "title": {
+     "en": "They accept, and you are a group",
+     "id": "Mereka terima, jadilah grup"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 440,
+      "y": 130,
+      "at": 0.35,
+      "text": {
+       "en": "4 people, 3 safe",
+       "id": "4 orang, 3 aman"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "qr": {
+  "color": null,
+  "shot": "53-qr-saya",
+  "title": {
+   "en": "Invite with a QR code",
+   "id": "Ajak lewat QR"
+  },
+  "sub": {
+   "en": "Bring a friend in by scanning",
+   "id": "Ajak teman cukup dengan scan"
+  },
+  "next": {
+   "en": "Group chat and private messages",
+   "id": "Chat grup dan pesan pribadi"
+  },
+  "steps": [
+   {
+    "shot": "53-qr-saya",
+    "tip": false,
+    "title": {
+     "en": "Show your QR code",
+     "id": "Tunjukkan QR kamu"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 586,
+      "y": 1611,
+      "at": 0.35,
+      "text": {
+       "en": "Your code",
+       "id": "Kode kamu"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "65-pindai-qr",
+    "tip": false,
+    "title": {
+     "en": "Your friend scans it",
+     "id": "Teman memindai"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 857,
+      "y": 255,
+      "at": 0.3,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "64-gabung-grup",
+    "tip": false,
+    "title": {
+     "en": "Check the name, then Join",
+     "id": "Cek namanya, lalu Gabung"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 794,
+      "y": 2401,
+      "at": 0.55,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   }
+  ]
+ },
+ "chat": {
+  "color": null,
+  "shot": "2-grup-dan-chat",
+  "title": {
+   "en": "Group chat and private messages",
+   "id": "Chat grup dan pesan pribadi"
+  },
+  "sub": {
+   "en": "To everyone, or just the two of you",
+   "id": "Ke semua orang, atau berdua saja"
+  },
+  "next": {
+   "en": "Walkie-talkie",
+   "id": "Walkie-talkie"
+  },
+  "steps": [
+   {
+    "shot": "2-grup-dan-chat",
+    "tip": false,
+    "title": {
+     "en": "Type to the whole group",
+     "id": "Tulis ke semua anggota"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 283,
+      "y": 2464,
+      "at": 0.4,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 283,
+      "y": 2380,
+      "at": 0.45,
+      "text": {
+       "en": "Type here",
+       "id": "Ketik di sini"
+      },
+      "place": "above",
+      "color": null,
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "49-anggota-grup",
+    "tip": false,
+    "title": {
+     "en": "Tap a member",
+     "id": "Ketuk nama anggota"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 303,
+      "y": 1210,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "22-pesan-pribadi",
+    "tip": false,
+    "title": {
+     "en": "Only the two of you",
+     "id": "Hanya kalian berdua"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 380,
+      "at": 0.35,
+      "text": {
+       "en": "Encrypted",
+       "id": "Terenkripsi"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "ptt": {
+  "color": null,
+  "shot": "13b-walkie-talkie",
+  "title": {
+   "en": "Walkie-talkie",
+   "id": "Walkie-talkie"
+  },
+  "sub": {
+   "en": "Hold the button to talk to everyone",
+   "id": "Tahan tombol untuk bicara ke semua"
+  },
+  "next": {
+   "en": "Call mode",
+   "id": "Mode telepon"
+  },
+  "steps": [
+   {
+    "shot": "2-grup-dan-chat",
+    "tip": false,
+    "title": {
+     "en": "Hold the blue button",
+     "id": "Tahan tombol biru"
+    },
+    "color": null,
+    "zoom": [
+     1000,
+     2400,
+     1.4,
+     0.05
+    ],
+    "taps": [
+     {
+      "x": 1073,
+      "y": 2464,
+      "at": 0.35,
+      "hold": 2,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "13b-walkie-talkie",
+    "tip": false,
+    "title": {
+     "en": "Speak, then let go",
+     "id": "Bicara, lalu lepas"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 1914,
+      "at": 0.3,
+      "hold": 3,
+      "r": 200
+     }
+    ],
+    "notes": []
+   }
+  ]
+ },
+ "call": {
+  "color": null,
+  "shot": "13-mode-telepon",
+  "title": {
+   "en": "Call mode",
+   "id": "Mode telepon"
+  },
+  "sub": {
+   "en": "Hands-free, the mic stays on",
+   "id": "Lepas tangan, mikrofon terus menyala"
+  },
+  "next": {
+   "en": "Voice messages",
+   "id": "Pesan suara"
+  },
+  "steps": [
+   {
+    "shot": "2-grup-dan-chat",
+    "tip": false,
+    "title": {
+     "en": "Tap the phone icon",
+     "id": "Ketuk ikon telepon"
+    },
+    "color": null,
+    "zoom": [
+     849,
+     86,
+     1.5,
+     0.05
+    ],
+    "taps": [
+     {
+      "x": 849,
+      "y": 86,
+      "at": 0.4,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "13-mode-telepon",
+    "tip": false,
+    "title": {
+     "en": "Just talk",
+     "id": "Langsung bicara"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 845,
+      "y": 86,
+      "at": 0.7,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 480,
+      "at": 0.3,
+      "text": {
+       "en": "Who is talking",
+       "id": "Siapa yang bicara"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "voice": {
+  "color": null,
+  "shot": "31-pesan-suara",
+  "title": {
+   "en": "Voice messages",
+   "id": "Pesan suara"
+  },
+  "sub": {
+   "en": "Record up to a minute",
+   "id": "Rekam sampai satu menit"
+  },
+  "next": {
+   "en": "Photos, videos and files",
+   "id": "Foto, video, dan file"
+  },
+  "steps": [
+   {
+    "shot": "50-menu-plus",
+    "tip": false,
+    "title": {
+     "en": "Tap +, then Voice message",
+     "id": "Ketuk +, lalu Pesan suara"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 986,
+      "y": 2323,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "32-merekam-pesan-suara",
+    "tip": false,
+    "title": {
+     "en": "Record, then send",
+     "id": "Rekam, lalu kirim"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 1085,
+      "y": 2472,
+      "at": 0.7,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 354,
+      "y": 2420,
+      "at": 0.25,
+      "text": {
+       "en": "Up to 1:00",
+       "id": "Maksimal 1:00"
+      },
+      "place": "above",
+      "color": null,
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "31-pesan-suara",
+    "tip": false,
+    "title": {
+     "en": "Everyone can play it",
+     "id": "Semua bisa memutar"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 519,
+      "y": 1674,
+      "at": 0.5,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   }
+  ]
+ },
+ "photo": {
+  "color": null,
+  "shot": "14-kirim-foto",
+  "title": {
+   "en": "Photos, videos and files",
+   "id": "Foto, video, dan file"
+  },
+  "sub": {
+   "en": "Show what you see",
+   "id": "Kirim apa yang kamu lihat"
+  },
+  "next": {
+   "en": "Announcements",
+   "id": "Pengumuman"
+  },
+  "steps": [
+   {
+    "shot": "14-kirim-foto",
+    "tip": false,
+    "title": {
+     "en": "Tap the camera",
+     "id": "Ketuk kamera"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 912,
+      "y": 2464,
+      "at": 0.35,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 413,
+      "y": 1619,
+      "at": 0.6,
+      "text": {
+       "en": "Photo sent",
+       "id": "Foto terkirim"
+      },
+      "place": "above",
+      "color": null,
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "15-kirim-video",
+    "tip": false,
+    "title": {
+     "en": "Short videos too",
+     "id": "Video pendek juga bisa"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1700,
+      "at": 0.35,
+      "text": {
+       "en": "Video",
+       "id": "Video"
+      },
+      "place": "above",
+      "color": null,
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "51-kirim-file",
+    "tip": false,
+    "title": {
+     "en": "Documents and files",
+     "id": "Dokumen dan file"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 440,
+      "y": 1662,
+      "at": 0.35,
+      "text": {
+       "en": "PDF, up to 8 MB",
+       "id": "PDF, maks. 8 MB"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "announce": {
+  "color": null,
+  "shot": "21-terkirim-dan-pengumuman-terlewat",
+  "title": {
+   "en": "Announcements",
+   "id": "Pengumuman"
+  },
+  "sub": {
+   "en": "Important news, pinned above the chat",
+   "id": "Kabar penting di atas chat"
+  },
+  "next": {
+   "en": "Send an SOS",
+   "id": "Kirim SOS"
+  },
+  "steps": [
+   {
+    "shot": "50-menu-plus",
+    "tip": false,
+    "title": {
+     "en": "Tap +, then Announce",
+     "id": "Ketuk +, lalu Pengumuman"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 456,
+      "y": 2040,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "10-tulis-pengumuman",
+    "tip": false,
+    "title": {
+     "en": "Write it and pin it",
+     "id": "Tulis dan sematkan"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 1772,
+      "at": 0.2,
+      "hold": 0,
+      "r": null
+     },
+     {
+      "x": 1014,
+      "y": 2189,
+      "at": 0.5,
+      "hold": 0,
+      "r": null
+     },
+     {
+      "x": 590,
+      "y": 2401,
+      "at": 0.8,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "21-terkirim-dan-pengumuman-terlewat",
+    "tip": false,
+    "title": {
+     "en": "See who got it",
+     "id": "Lihat siapa yang menerima"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 550,
+      "y": 520,
+      "at": 0.3,
+      "text": {
+       "en": "Received by",
+       "id": "Terkirim ke"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     },
+     {
+      "x": 590,
+      "y": 1700,
+      "at": 0.6,
+      "text": {
+       "en": "Missed, delivered later",
+       "id": "Terlewat, tetap sampai"
+      },
+      "place": "above",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "sos": {
+  "color": "sos",
+  "shot": "60-menu-darurat",
+  "title": {
+   "en": "Send an SOS",
+   "id": "Kirim SOS"
+  },
+  "sub": {
+   "en": "No signal, no internet, no credit needed",
+   "id": "Tanpa sinyal, tanpa internet, tanpa pulsa"
+  },
+  "next": {
+   "en": "My status",
+   "id": "Status saya"
+  },
+  "steps": [
+   {
+    "shot": "60-menu-darurat",
+    "tip": false,
+    "title": {
+     "en": "Hold SOS for 3 seconds",
+     "id": "Tahan SOS 3 detik"
+    },
+    "color": null,
+    "zoom": [
+     590,
+     2300,
+     1.45,
+     0.05
+    ],
+    "taps": [
+     {
+      "x": 586,
+      "y": 2374,
+      "at": 0.3,
+      "hold": 3,
+      "r": 120
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "3b-sos-layar-penuh",
+    "tip": false,
+    "title": {
+     "en": "The whole group is alerted",
+     "id": "Seluruh grup langsung tahu"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 589,
+      "y": 1250,
+      "at": 0.25,
+      "text": {
+       "en": "Distance and direction",
+       "id": "Jarak dan arah"
+      },
+      "place": "below",
+      "color": "#fff",
+      "until": 0.55
+     },
+     {
+      "x": 246,
+      "y": 1400,
+      "at": 0.6,
+      "text": {
+       "en": "Your battery",
+       "id": "Baterai kamu"
+      },
+      "place": "below",
+      "color": "#fff",
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "5-kompas",
+    "tip": false,
+    "title": {
+     "en": "Friends follow the compass",
+     "id": "Teman ikuti kompas"
+    },
+    "color": null,
+    "zoom": [
+     590,
+     700,
+     1.3,
+     0.15
+    ],
+    "taps": [],
+    "notes": [
+     {
+      "x": 197,
+      "y": 480,
+      "at": 0.4,
+      "text": {
+       "en": "Points to you",
+       "id": "Menunjuk ke kamu"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "29-sos-tombol-volume",
+    "tip": true,
+    "title": {
+     "en": "Volume button, 5 times",
+     "id": "Tombol volume 5 kali"
+    },
+    "color": "amber",
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 1864,
+      "at": 0.75,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 500,
+      "at": 0.45,
+      "text": {
+       "en": "5 seconds to cancel",
+       "id": "5 detik untuk batal"
+      },
+      "place": "above",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "4-sos-sendiri-dan-terputus",
+    "tip": false,
+    "title": {
+     "en": "Cancel when you are safe",
+     "id": "Batalkan kalau sudah aman"
+    },
+    "color": null,
+    "zoom": [
+     940,
+     85,
+     1.5,
+     0.1
+    ],
+    "taps": [
+     {
+      "x": 940,
+      "y": 85,
+      "at": 0.45,
+      "hold": 0,
+      "r": 80
+     }
+    ],
+    "notes": [
+     {
+      "x": 940,
+      "y": 150,
+      "at": 0.5,
+      "text": {
+       "en": "Cancel SOS",
+       "id": "Batalkan SOS"
+      },
+      "place": "below",
+      "color": "green",
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "status": {
+  "color": null,
+  "shot": "9-pilih-status",
+  "title": {
+   "en": "My status",
+   "id": "Status saya"
+  },
+  "sub": {
+   "en": "Safe, need help, or injured",
+   "id": "Aman, butuh bantuan, atau terluka"
+  },
+  "next": {
+   "en": "Emergency SMS contacts",
+   "id": "Kontak darurat dan SMS"
+  },
+  "steps": [
+   {
+    "shot": "6-layar-awal",
+    "tip": false,
+    "title": {
+     "en": "Pick it on the home screen",
+     "id": "Pilih di Beranda"
+    },
+    "color": null,
+    "zoom": [
+     590,
+     601,
+     1.4,
+     0.1
+    ],
+    "taps": [
+     {
+      "x": 185,
+      "y": 601,
+      "at": 0.5,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "9-pilih-status",
+    "tip": false,
+    "title": {
+     "en": "Or from the chat",
+     "id": "Atau dari chat"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 1717,
+      "at": 0.4,
+      "hold": 0,
+      "r": null
+     },
+     {
+      "x": 590,
+      "y": 2401,
+      "at": 0.75,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "49-anggota-grup",
+    "tip": false,
+    "title": {
+     "en": "Everyone sees it",
+     "id": "Semua orang melihat"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 500,
+      "y": 1240,
+      "at": 0.4,
+      "text": {
+       "en": "Need help",
+       "id": "Butuh bantuan"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "contacts": {
+  "color": null,
+  "shot": "11b-menu-keselamatan",
+  "title": {
+   "en": "Emergency SMS contacts",
+   "id": "Kontak darurat dan SMS"
+  },
+  "sub": {
+   "en": "A text with your location, if there is signal",
+   "id": "SMS berisi lokasimu, kalau masih ada sinyal"
+  },
+  "next": {
+   "en": "Medical card",
+   "id": "Kartu medis"
+  },
+  "steps": [
+   {
+    "shot": "11-menu-profil",
+    "tip": false,
+    "title": {
+     "en": "Open Profile, then Safety",
+     "id": "Buka Profil, lalu Keselamatan"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 452,
+      "y": 1112,
+      "at": 0.5,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "11b-menu-keselamatan",
+    "tip": false,
+    "title": {
+     "en": "Tap Change",
+     "id": "Ketuk Ubah"
+    },
+    "color": null,
+    "zoom": [
+     800,
+     1300,
+     1.3,
+     0.05
+    ],
+    "taps": [
+     {
+      "x": 1026,
+      "y": 1277,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "12-kontak-darurat-sms",
+    "tip": false,
+    "title": {
+     "en": "Add up to three numbers",
+     "id": "Isi sampai tiga nomor"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 1324,
+      "at": 0.25,
+      "hold": 0,
+      "r": null
+     },
+     {
+      "x": 829,
+      "y": 1509,
+      "at": 0.7,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   }
+  ]
+ },
+ "medical": {
+  "color": null,
+  "shot": "18-kartu-medis",
+  "title": {
+   "en": "Medical card",
+   "id": "Kartu medis"
+  },
+  "sub": {
+   "en": "Blood type, allergies, medication",
+   "id": "Golongan darah, alergi, obat"
+  },
+  "next": {
+   "en": "Siren and SOS light",
+   "id": "Sirine dan senter SOS"
+  },
+  "steps": [
+   {
+    "shot": "11b-menu-keselamatan",
+    "tip": false,
+    "title": {
+     "en": "Fill in the card",
+     "id": "Isi kartunya"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 586,
+      "y": 869,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "18-kartu-medis",
+    "tip": false,
+    "title": {
+     "en": "Keep it short",
+     "id": "Tulis singkat"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1500,
+      "at": 0.4,
+      "text": {
+       "en": "Sent with SOS or Injured",
+       "id": "Ikut terkirim saat SOS atau Terluka"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "19-sos-dengan-info-medis",
+    "tip": false,
+    "title": {
+     "en": "It goes with your SOS",
+     "id": "Ikut bersama SOS"
+    },
+    "color": null,
+    "zoom": [
+     590,
+     300,
+     1.4,
+     0.1
+    ],
+    "taps": [],
+    "notes": [
+     {
+      "x": 373,
+      "y": 360,
+      "at": 0.35,
+      "text": {
+       "en": "Blood type",
+       "id": "Gol. darah"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "siren": {
+  "color": null,
+  "shot": "20-sirine-dan-senter",
+  "title": {
+   "en": "Siren and SOS light",
+   "id": "Sirine dan senter SOS"
+  },
+  "sub": {
+   "en": "Be heard and be seen",
+   "id": "Biar terdengar dan terlihat"
+  },
+  "next": {
+   "en": "Compass",
+   "id": "Kompas"
+  },
+  "steps": [
+   {
+    "shot": "60-menu-darurat",
+    "tip": false,
+    "title": {
+     "en": "Open Siren & light",
+     "id": "Buka Sirine & senter"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 943,
+      "y": 762,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "20-sirine-dan-senter",
+    "tip": false,
+    "title": {
+     "en": "Turn on what you need",
+     "id": "Nyalakan yang perlu"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 1014,
+      "y": 1179,
+      "at": 0.3,
+      "hold": 0,
+      "r": null
+     },
+     {
+      "x": 1014,
+      "y": 1466,
+      "at": 0.55,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "20-sirine-dan-senter",
+    "tip": false,
+    "title": {
+     "en": "Turn everything off",
+     "id": "Matikan semua"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 2421,
+      "at": 0.5,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   }
+  ]
+ },
+ "compass": {
+  "color": null,
+  "shot": "5-kompas",
+  "title": {
+   "en": "Compass",
+   "id": "Kompas"
+  },
+  "sub": {
+   "en": "Direction and distance to everyone",
+   "id": "Arah dan jarak ke semua orang"
+  },
+  "next": {
+   "en": "Meeting point",
+   "id": "Titik kumpul"
+  },
+  "steps": [
+   {
+    "shot": "5-kompas",
+    "tip": false,
+    "title": {
+     "en": "Open the Compass tab",
+     "id": "Buka tab Kompas"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1060,
+      "at": 0.4,
+      "text": {
+       "en": "You",
+       "id": "Kamu"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "5-kompas",
+    "tip": false,
+    "title": {
+     "en": "Read distance and direction",
+     "id": "Baca jarak dan arah"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 560,
+      "y": 820,
+      "at": 0.25,
+      "text": {
+       "en": "Budi, 252 m",
+       "id": "Budi, 252 m"
+      },
+      "place": "above",
+      "color": null,
+      "until": 0.55
+     },
+     {
+      "x": 590,
+      "y": 2000,
+      "at": 0.55,
+      "text": {
+       "en": "In words",
+       "id": "Dalam kata-kata"
+      },
+      "place": "above",
+      "color": null,
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "24-titik-kumpul-di-kompas",
+    "tip": false,
+    "title": {
+     "en": "Meeting point",
+     "id": "Titik kumpul"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 959,
+      "y": 98,
+      "at": 0.3,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 707,
+      "y": 600,
+      "at": 0.55,
+      "text": {
+       "en": "Meeting point",
+       "id": "Titik kumpul"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "meet": {
+  "color": null,
+  "shot": "23-titik-kumpul",
+  "title": {
+   "en": "Meeting point",
+   "id": "Titik kumpul"
+  },
+  "sub": {
+   "en": "Mark where to gather",
+   "id": "Tandai tempat berkumpul"
+  },
+  "next": {
+   "en": "Offline maps",
+   "id": "Peta offline"
+  },
+  "steps": [
+   {
+    "shot": "50-menu-plus",
+    "tip": false,
+    "title": {
+     "en": "Tap +, then Meeting point",
+     "id": "Ketuk +, lalu Titik kumpul"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 185,
+      "y": 2323,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "25-pilih-titik-kumpul-di-peta",
+    "tip": false,
+    "title": {
+     "en": "Move the map, then Set here",
+     "id": "Geser peta, lalu Tetapkan"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 935,
+      "y": 2464,
+      "at": 0.65,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1277,
+      "at": 0.25,
+      "text": {
+       "en": "The spot",
+       "id": "Tempatnya"
+      },
+      "place": "above",
+      "color": null,
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "23-titik-kumpul",
+    "tip": false,
+    "title": {
+     "en": "Everyone is guided there",
+     "id": "Semua diarahkan ke sana"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 511,
+      "y": 440,
+      "at": 0.35,
+      "text": {
+       "en": "1 of 4 arrived",
+       "id": "1 dari 4 sudah tiba"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "map": {
+  "color": null,
+  "shot": "16-peta-offline",
+  "title": {
+   "en": "Offline maps",
+   "id": "Peta offline"
+  },
+  "sub": {
+   "en": "Download the area while you have internet",
+   "id": "Unduh area sekitar selagi ada internet"
+  },
+  "next": {
+   "en": "Find family",
+   "id": "Cari keluarga"
+  },
+  "steps": [
+   {
+    "shot": "60-menu-darurat",
+    "tip": false,
+    "title": {
+     "en": "Open Offline map",
+     "id": "Buka Peta offline"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 334,
+      "y": 1450,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "16-peta-offline",
+    "tip": false,
+    "title": {
+     "en": "Download nearby map",
+     "id": "Unduh peta sekitar"
+    },
+    "color": null,
+    "zoom": [
+     800,
+     2400,
+     1.3,
+     0.05
+    ],
+    "taps": [
+     {
+      "x": 904,
+      "y": 2464,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "16-peta-offline",
+    "tip": false,
+    "title": {
+     "en": "Use it without signal",
+     "id": "Pakai tanpa sinyal"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 413,
+      "y": 1200,
+      "at": 0.35,
+      "text": {
+       "en": "Sari",
+       "id": "Sari"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "find": {
+  "color": null,
+  "shot": "42-cari-keluarga",
+  "title": {
+   "en": "Find family",
+   "id": "Cari keluarga"
+  },
+  "sub": {
+   "en": "Spread a missing person's details",
+   "id": "Sebarkan data orang hilang"
+  },
+  "next": {
+   "en": "Roll call",
+   "id": "Absen"
+  },
+  "steps": [
+   {
+    "shot": "50-menu-plus",
+    "tip": false,
+    "title": {
+     "en": "Tap +, then Find family",
+     "id": "Ketuk +, lalu Cari keluarga"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 723,
+      "y": 2040,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "43-daftar-pencarian",
+    "tip": false,
+    "title": {
+     "en": "New search",
+     "id": "Buat pencarian"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 2405,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "42-cari-keluarga",
+    "tip": false,
+    "title": {
+     "en": "Mark them found",
+     "id": "Tandai ditemukan"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 2040,
+      "at": 0.6,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1600,
+      "at": 0.25,
+      "text": {
+       "en": "Missing person",
+       "id": "Orang dicari"
+      },
+      "place": "above",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "rollcall": {
+  "color": null,
+  "shot": "39-hasil-absen",
+  "title": {
+   "en": "Roll call",
+   "id": "Absen"
+  },
+  "sub": {
+   "en": "Who is safe, and who has not answered",
+   "id": "Siapa aman, siapa belum jawab"
+  },
+  "next": {
+   "en": "People nearby",
+   "id": "Orang di sekitar"
+  },
+  "steps": [
+   {
+    "shot": "50-menu-plus",
+    "tip": false,
+    "title": {
+     "en": "Tap +, then Roll call",
+     "id": "Ketuk +, lalu Absen"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 990,
+      "y": 2040,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "38-absen",
+    "tip": false,
+    "title": {
+     "en": "Everyone answers",
+     "id": "Semua menjawab"
+    },
+    "color": null,
+    "zoom": [
+     590,
+     1800,
+     1.3,
+     0.1
+    ],
+    "taps": [
+     {
+      "x": 236,
+      "y": 1871,
+      "at": 0.5,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "39-hasil-absen",
+    "tip": false,
+    "title": {
+     "en": "See who is missing",
+     "id": "Lihat yang belum jawab"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 197,
+      "y": 2189,
+      "at": 0.35,
+      "text": {
+       "en": "Not answered",
+       "id": "Belum menjawab"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "nearby": {
+  "color": null,
+  "shot": "55-bluetooth-tanpa-wifi",
+  "title": {
+   "en": "People nearby",
+   "id": "Orang di sekitar"
+  },
+  "sub": {
+   "en": "Talk to phones around you, no group needed",
+   "id": "Bicara dengan HP sekitar, tanpa grup"
+  },
+  "next": {
+   "en": "Find someone",
+   "id": "Cari korban"
+  },
+  "steps": [
+   {
+    "shot": "58-daftar-chat",
+    "tip": false,
+    "title": {
+     "en": "Open People nearby",
+     "id": "Buka Orang di sekitar"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 275,
+      "y": 1474,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "55-bluetooth-tanpa-wifi",
+    "tip": false,
+    "title": {
+     "en": "Send a public message",
+     "id": "Kirim pesan publik"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 511,
+      "y": 2460,
+      "at": 0.35,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 700,
+      "at": 0.5,
+      "text": {
+       "en": "From a stranger nearby",
+       "id": "Dari orang di sekitar"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "57-pesan-pribadi-bluetooth",
+    "tip": false,
+    "title": {
+     "en": "Tap a name for a private message",
+     "id": "Ketuk nama untuk pesan pribadi"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 570,
+      "y": 330,
+      "at": 0.35,
+      "text": {
+       "en": "Only Sari can read it",
+       "id": "Hanya Sari yang bisa baca"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "victim": {
+  "color": null,
+  "shot": "65-cari-korban-panas",
+  "title": {
+   "en": "Find someone",
+   "id": "Cari korban"
+  },
+  "sub": {
+   "en": "Warmer as you get closer",
+   "id": "Makin dekat, makin panas"
+  },
+  "next": {
+   "en": "Simple mode for seniors",
+   "id": "Mode lansia"
+  },
+  "steps": [
+   {
+    "shot": "60-menu-darurat",
+    "tip": false,
+    "title": {
+     "en": "Open Find someone",
+     "id": "Buka Cari korban"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 354,
+      "y": 2016,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "64-cari-korban",
+    "tip": false,
+    "title": {
+     "en": "Pick a name",
+     "id": "Pilih nama"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 303,
+      "y": 1867,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "65-cari-korban-panas",
+    "tip": false,
+    "title": {
+     "en": "Walk slowly, watch the colour",
+     "id": "Jalan pelan, lihat warnanya"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1700,
+      "at": 0.35,
+      "text": {
+       "en": "Hot: very close",
+       "id": "Panas: sangat dekat"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "senior": {
+  "color": null,
+  "shot": "40-mode-lansia",
+  "title": {
+   "en": "Simple mode for seniors",
+   "id": "Mode lansia"
+  },
+  "sub": {
+   "en": "Three big buttons",
+   "id": "Tiga tombol besar"
+  },
+  "next": {
+   "en": "Bridge",
+   "id": "Jembatan"
+  },
+  "steps": [
+   {
+    "shot": "62c-aplikasi",
+    "tip": false,
+    "title": {
+     "en": "Turn on Simple mode",
+     "id": "Nyalakan Mode lansia"
+    },
+    "color": null,
+    "zoom": [
+     800,
+     900,
+     1.3,
+     0.05
+    ],
+    "taps": [
+     {
+      "x": 1010,
+      "y": 798,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "40-mode-lansia",
+    "tip": false,
+    "title": {
+     "en": "Three big buttons",
+     "id": "Tiga tombol besar"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 523,
+      "at": 0.25,
+      "text": {
+       "en": "SOS",
+       "id": "SOS"
+      },
+      "place": "below",
+      "color": "#fff",
+      "until": 0.45
+     },
+     {
+      "x": 590,
+      "y": 869,
+      "at": 0.45,
+      "text": {
+       "en": "I'm safe",
+       "id": "Saya aman"
+      },
+      "place": "below",
+      "color": "#fff",
+      "until": 0.65
+     },
+     {
+      "x": 590,
+      "y": 1183,
+      "at": 0.65,
+      "text": {
+       "en": "Hold to talk",
+       "id": "Tahan untuk bicara"
+      },
+      "place": "below",
+      "color": "#fff",
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "41-mode-lansia-ada-sos",
+    "tip": false,
+    "title": {
+     "en": "An SOS is impossible to miss",
+     "id": "SOS tidak mungkin terlewat"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 935,
+      "y": 98,
+      "at": 0.75,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 436,
+      "at": 0.3,
+      "text": {
+       "en": "Sari needs help",
+       "id": "Sari minta tolong"
+      },
+      "place": "below",
+      "color": "#fff",
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "bridge": {
+  "color": null,
+  "shot": "48-grup-lewat-jembatan",
+  "title": {
+   "en": "Bridge",
+   "id": "Jembatan"
+  },
+  "sub": {
+   "en": "A phone in the middle passes messages on",
+   "id": "HP di tengah meneruskan pesan"
+  },
+  "next": {
+   "en": "Laptop and iPhone in a browser",
+   "id": "Laptop dan iPhone lewat browser"
+  },
+  "steps": [
+   {
+    "shot": "61-saran-jembatan-bluetooth",
+    "tip": false,
+    "title": {
+     "en": "Tap Be a bridge",
+     "id": "Ketuk Jadi jembatan"
+    },
+    "color": null,
+    "zoom": [
+     590,
+     400,
+     1.3,
+     0.05
+    ],
+    "taps": [
+     {
+      "x": 236,
+      "y": 523,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "17-jadi-jembatan",
+    "tip": false,
+    "title": {
+     "en": "Stand in the middle",
+     "id": "Berdiri di tengah"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 829,
+      "y": 1812,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "48-grup-lewat-jembatan",
+    "tip": false,
+    "title": {
+     "en": "Both groups see each other",
+     "id": "Kedua grup saling melihat"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 393,
+      "y": 340,
+      "at": 0.35,
+      "text": {
+       "en": "Via the bridge",
+       "id": "Lewat jembatan"
+      },
+      "place": "below",
+      "color": "#fff",
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "browser": {
+  "color": null,
+  "shot": "54-buka-untuk-browser",
+  "title": {
+   "en": "Laptop and iPhone in a browser",
+   "id": "Laptop dan iPhone lewat browser"
+  },
+  "sub": {
+   "en": "Join the group without the app",
+   "id": "Ikut grup tanpa aplikasi"
+  },
+  "next": {
+   "en": "Long range",
+   "id": "Jarak jauh"
+  },
+  "steps": [
+   {
+    "shot": "62-lanjutan",
+    "tip": false,
+    "title": {
+     "en": "Open to laptops & iPhones",
+     "id": "Buka untuk laptop & iPhone"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 558,
+      "y": 460,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "54-buka-untuk-browser",
+    "tip": false,
+    "title": {
+     "en": "Scan two codes",
+     "id": "Pindai dua kode"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1045,
+      "at": 0.25,
+      "text": {
+       "en": "1. Wi-Fi",
+       "id": "1. Wi-Fi"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": 0.55
+     },
+     {
+      "x": 590,
+      "y": 1949,
+      "at": 0.55,
+      "text": {
+       "en": "2. Page",
+       "id": "2. Halaman"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "54-buka-untuk-browser",
+    "tip": false,
+    "title": {
+     "en": "Type a name, then Join",
+     "id": "Isi nama, lalu Masuk"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 2480,
+      "at": 0.35,
+      "text": {
+       "en": "3. Name, then Join",
+       "id": "3. Isi nama, lalu Masuk"
+      },
+      "place": "above",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "far": {
+  "color": null,
+  "shot": "26-jarak-jauh",
+  "title": {
+   "en": "Long range",
+   "id": "Jarak jauh"
+  },
+  "sub": {
+   "en": "Bluetooth, post Wi-Fi and LoRa radio",
+   "id": "Bluetooth, Wi-Fi posko, dan radio LoRa"
+  },
+  "next": {
+   "en": "Disaster and first-aid guides",
+   "id": "Panduan bencana dan P3K"
+  },
+  "steps": [
+   {
+    "shot": "62-lanjutan",
+    "tip": false,
+    "title": {
+     "en": "Open Long range",
+     "id": "Buka Jarak jauh"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 558,
+      "y": 845,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "26-jarak-jauh",
+    "tip": false,
+    "title": {
+     "en": "Post Wi-Fi",
+     "id": "Wi-Fi posko"
+    },
+    "color": null,
+    "zoom": [
+     590,
+     1300,
+     1.25,
+     0.1
+    ],
+    "taps": [],
+    "notes": [
+     {
+      "x": 393,
+      "y": 1258,
+      "at": 0.35,
+      "text": {
+       "en": "Group code",
+       "id": "Kode grup"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "27-pesan-lewat-lora",
+    "tip": false,
+    "title": {
+     "en": "LoRa radio",
+     "id": "Radio LoRa"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 550,
+      "y": 2000,
+      "at": 0.35,
+      "text": {
+       "en": "Via LoRa, 2.4 km",
+       "id": "Lewat LoRa, 2,4 km"
+      },
+      "place": "above",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "guides": {
+  "color": null,
+  "shot": "33-panduan-bencana-dan-p3k",
+  "title": {
+   "en": "Disaster and first-aid guides",
+   "id": "Panduan bencana dan P3K"
+  },
+  "sub": {
+   "en": "Readable with no internet",
+   "id": "Bisa dibaca tanpa internet"
+  },
+  "next": {
+   "en": "Battery saver",
+   "id": "Mode hemat baterai"
+  },
+  "steps": [
+   {
+    "shot": "60-menu-darurat",
+    "tip": false,
+    "title": {
+     "en": "Open Guides",
+     "id": "Buka Panduan"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 884,
+      "y": 1450,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "33-panduan-bencana-dan-p3k",
+    "tip": false,
+    "title": {
+     "en": "Pick a topic",
+     "id": "Pilih topik"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 865,
+      "y": 1615,
+      "at": 0.6,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 275,
+      "y": 520,
+      "at": 0.3,
+      "text": {
+       "en": "Disasters",
+       "id": "Bencana"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "34-panduan-rjp",
+    "tip": false,
+    "title": {
+     "en": "Follow the steps",
+     "id": "Ikuti langkahnya"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 860,
+      "at": 0.35,
+      "text": {
+       "en": "Step by step",
+       "id": "Langkah demi langkah"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "battery": {
+  "color": null,
+  "shot": "30-mode-hemat-baterai",
+  "title": {
+   "en": "Battery saver",
+   "id": "Mode hemat baterai"
+  },
+  "sub": {
+   "en": "Last longer on one charge",
+   "id": "Lebih awet dalam sekali cas"
+  },
+  "next": {
+   "en": "Get ready checklist",
+   "id": "Daftar Siap Siaga"
+  },
+  "steps": [
+   {
+    "shot": "60-menu-darurat",
+    "tip": false,
+    "title": {
+     "en": "Switch on Battery saver",
+     "id": "Nyalakan Mode hemat baterai"
+    },
+    "color": null,
+    "zoom": [
+     800,
+     1710,
+     1.3,
+     0.05
+    ],
+    "taps": [
+     {
+      "x": 1014,
+      "y": 1710,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "30-mode-hemat-baterai",
+    "tip": false,
+    "title": {
+     "en": "Or let it turn on by itself",
+     "id": "Atau biar menyala sendiri"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 1014,
+      "y": 1910,
+      "at": 0.5,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1990,
+      "at": 0.55,
+      "text": {
+       "en": "On at 10%",
+       "id": "Menyala di 10%"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "30-mode-hemat-baterai",
+    "tip": false,
+    "title": {
+     "en": "Allow it in the background",
+     "id": "Izinkan di latar"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 405,
+      "y": 472,
+      "at": 0.4,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   }
+  ]
+ },
+ "ready": {
+  "color": null,
+  "shot": "46-siap-siaga",
+  "title": {
+   "en": "Get ready checklist",
+   "id": "Daftar Siap Siaga"
+  },
+  "sub": {
+   "en": "What to prepare today",
+   "id": "Yang perlu disiapkan hari ini"
+  },
+  "next": {
+   "en": "Install and first open",
+   "id": "Pasang dan buka pertama"
+  },
+  "steps": [
+   {
+    "shot": "11-menu-profil",
+    "tip": false,
+    "title": {
+     "en": "Open Get ready",
+     "id": "Buka Siap Siaga"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 593,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 963,
+      "y": 650,
+      "at": 0.25,
+      "text": {
+       "en": "22% ready",
+       "id": "22% siap"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": 0.42
+     }
+    ]
+   },
+   {
+    "shot": "46-siap-siaga",
+    "tip": false,
+    "title": {
+     "en": "Work through the list",
+     "id": "Kerjakan daftarnya"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 774,
+      "at": 0.4,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 236,
+      "y": 1753,
+      "at": 0.55,
+      "text": {
+       "en": "Outside the phone",
+       "id": "Di luar HP"
+      },
+      "place": "above",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   }
+  ]
+ }
+}

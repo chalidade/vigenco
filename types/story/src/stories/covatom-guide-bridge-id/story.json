@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-bridge-id",
+  "title": "Panduan Covatom · Jembatan",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: jembatan, untuk menjangkau lebih jauh.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Saat ada orang di luar jangkauan grup, aplikasi menyarankan jembatan. Ketuk Jadi jembatan.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Ketuk Mulai, lalu letakkan HP ini di tengah, di antara kedua grup.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Sekarang kedua grup saling berbagi pesan, bahkan SOS pun ikut menyeberang.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Laptop dan iPhone lewat browser. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

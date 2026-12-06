@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-browser-id",
+  "title": "Panduan Covatom · Laptop dan iPhone lewat browser",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: ikut dari browser laptop atau iPhone.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di HP Android, buka Profil, Lanjutan, lalu ketuk Buka untuk laptop dan iPhone.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Laptop atau iPhone memindai kode Wi-Fi dulu, lalu kode halaman.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Isi nama di halamannya lalu masuk. Browser menjadi anggota biasa di grup.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Jarak jauh. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

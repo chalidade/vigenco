@@ -1,0 +1,42 @@
+{
+  "id": "covatom-guide-sos-id",
+  "title": "Panduan Covatom · Kirim SOS",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: cara kirim SOS. Bisa tanpa sinyal, tanpa internet, dan tanpa pulsa.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tekan dan tahan tombol merah SOS di bawah selama tiga detik, sampai lingkarannya penuh. Ketuk sebentar tidak mengirim apa pun, jadi aman di saku.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Semua HP di grup langsung berbunyi alarm, lengkap dengan jarak, arah, dan sisa baterai kamu.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Teman yang menolong ketuk Arahkan, dan kompas langsung menunjuk ke kamu. Jaraknya terus berkurang saat mereka mendekat.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tidak sempat buka layar? Tekan tombol volume lima kali dalam tiga detik. Masih ada lima detik untuk membatalkan.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau sudah aman, ketuk Batalkan SOS di atas, supaya grup tahu.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Status saya. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "covatom-guide-sos-en",
+  "title": "Covatom guide · Send an SOS",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Covatom guide: how to send an SOS. It works with no signal, no internet and no credit.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Press and hold the red SOS button at the bottom for three seconds, until the ring fills. A quick tap sends nothing, so it is safe in your pocket.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Every phone in your group sounds an alarm right away, and shows how far you are, which way to go, and how much battery you have left.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Your friends tap Guide me, and the compass points straight at you. The distance counts down as they get closer.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "No time to unlock the screen? Press a volume button five times within three seconds. You get five seconds to cancel.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Once you are safe, tap Cancel SOS at the top, so the group knows.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Next up: My status. Every guide is at covatom dot com slash guides.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}
