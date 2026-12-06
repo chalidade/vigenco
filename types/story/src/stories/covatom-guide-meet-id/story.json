@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-meet-id",
+  "title": "Panduan Covatom · Titik kumpul",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: menentukan titik kumpul.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di chat, ketuk tanda plus, lalu Titik kumpul.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Geser peta sampai tanda silang tepat di tempatnya, lalu ketuk Tetapkan di sini.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Titik kumpul tampil di atas chat dan di kompas, beserta jumlah orang yang sudah tiba.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Peta offline. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

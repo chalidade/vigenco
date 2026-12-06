@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-far-id",
+  "title": "Panduan Covatom · Jarak jauh",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: jarak jauh, untuk menjangkau lebih dari seratus meter.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Buka Profil, Lanjutan, lalu Jarak jauh.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di Wi-Fi posko atau gedung, grup mendapat kode enam angka. Bacakan supaya yang lain bisa bergabung.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Dengan alat LoRa tersambung, pesan dan SOS sampai ke grup yang jauhnya beberapa kilometer.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Panduan bencana dan P3K. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-victim-id",
+  "title": "Panduan Covatom · Cari korban",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: mencari korban.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di tab Darurat, ketuk Cari korban.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Pilih orangnya. Yang sedang SOS ada paling atas.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Jalan pelan beberapa langkah. Makin panas berarti makin dekat. Putar badan pelan, ikuti arah yang paling panas.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Mode lansia. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

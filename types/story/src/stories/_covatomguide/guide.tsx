@@ -4,11 +4,11 @@
 // actions as fractions of its own length, so the same picture fits either language's narration.
 // Not a story itself (no story.json). Screenshots live in public/_covatomguide/ (copied from the app repo's
 // docs/screenshots, which are in Indonesian; the English films say what to tap in English on top).
-import type { FC, ReactNode } from "react";
+import type { CSSProperties, FC, ReactNode } from "react";
 import { AbsoluteFill, Img, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import type { SceneProps, Word } from "../../lib/Story";
 import { tween, wave } from "../../lib/kit";
-import { C, Canvas, Chip, Mark, Txt, fontFamily } from "../_covatomblog/parts";
+import { C, fontFamily } from "../_covatomblog/parts";
 
 export type L = Record<string, string>;
 const pop = (f: number, t: number, len = 12) => tween(f, t, t + len, 0, 1);
@@ -193,7 +193,8 @@ export const intro = (o: { eyebrow: string; title: string; sub: string; shot: st
         </div>
       </div>
       <AbsoluteFill style={{ background: `linear-gradient(180deg, transparent 1450px, ${C.night}f2 1610px)` }} />
-      <AbsoluteFill style={{ top: 170, alignItems: "center", fontFamily, fontWeight: 800, textAlign: "center" }}>
+      <AbsoluteFill style={{ top: 110, alignItems: "center", fontFamily, fontWeight: 800, textAlign: "center" }}>
+        <LogoMark size={110} style={{ opacity: a, marginBottom: 28 }} />
         <div style={{ opacity: a, color: color, fontSize: 40, letterSpacing: 6 }}>{o.eyebrow}</div>
         <div style={{ opacity: b, transform: `scale(${0.85 + 0.15 * b})`, color: "#fff", fontSize: 150, lineHeight: 1, marginTop: 24 }}>{o.title}</div>
         <div style={{ opacity: c, color: "#dfe6ff", fontSize: 50, lineHeight: 1.15, marginTop: 30, maxWidth: 900 }}>{o.sub}</div>
@@ -203,22 +204,31 @@ export const intro = (o: { eyebrow: string; title: string; sub: string; shot: st
   );
 };
 
-/** Closing card: the Covatom mark, the next guide, and where to find all of them. */
+/** The Covatom logo: the CO mark on its navy disc, and the wordmark drawn for dark backgrounds. */
+const LogoMark: FC<{ size: number; style?: CSSProperties }> = ({ size, style }) => (
+  <Img src={staticFile("_covatomguide/covatom-mark.png")} style={{ width: size, height: size, borderRadius: "50%", boxShadow: `0 0 0 3px #ffffff22, 0 20px 60px rgba(0,0,0,.5), 0 0 120px ${C.teal}55`, ...style }} />
+);
+const Wordmark: FC<{ width: number; style?: CSSProperties }> = ({ width, style }) => (
+  <Img src={staticFile("_covatomguide/covatom-logotype-on-dark.svg")} style={{ width, height: width * 276 / 1453.81, ...style }} />
+);
+
+/** Closing card: the Covatom logo, the next guide, and where to find all of them. */
 export const outro = (o: { next: string; nextTitle: string; url: string }): FC<SceneProps> => ({ frames, words, lead }) => {
   const f = useCurrentFrame(), T = useT(frames);
   const { fps } = useVideoConfig();
   const mark = spring({ frame: f - 4, fps, config: { damping: 13 } });
+  const a = pop(f, 12, 14), b = pop(f, 20, 14), c = pop(f, T(0.25), 14), d = pop(f, T(0.35), 14);
   return (
     <AbsoluteFill>
       <Backdrop />
-      <Canvas>
-        <Mark x={540} y={560} s={0.95} p={Math.max(0, mark)} />
-        <Txt x={540} y={860} size={140} opacity={pop(f, 10)} stroke>Covatom</Txt>
-        <Txt x={540} y={940} size={56} color={C.teal} opacity={pop(f, 18)} stroke>Connecting in Crisis</Txt>
-        <Txt x={540} y={1130} size={40} color={C.grey} opacity={pop(f, T(0.25))}>{o.next}</Txt>
-        <Txt x={540} y={1210} size={66} opacity={pop(f, T(0.25) + 6)}>{o.nextTitle}</Txt>
-        <Chip x={540} y={1360} p={pop(f, T(0.35))} label={o.url} color={C.teal} w={520} size={40} dark />
-      </Canvas>
+      <AbsoluteFill style={{ alignItems: "center", fontFamily, fontWeight: 800, textAlign: "center" }}>
+        <LogoMark size={300} style={{ marginTop: 300, transform: `scale(${Math.max(0, mark)})` }} />
+        <Wordmark width={620} style={{ marginTop: 70, opacity: a, transform: `translateY(${(1 - a) * 20}px)` }} />
+        <div style={{ marginTop: 34, color: C.teal, fontSize: 52, opacity: b }}>Connecting in Crisis</div>
+        <div style={{ marginTop: 130, color: C.grey, fontSize: 40, opacity: c }}>{o.next}</div>
+        <div style={{ marginTop: 10, color: "#fff", fontSize: 64, opacity: c, maxWidth: 960, lineHeight: 1.1 }}>{o.nextTitle}</div>
+        <div style={{ marginTop: 56, opacity: d, transform: `scale(${0.8 + 0.2 * d})`, background: C.teal, color: C.ink, fontSize: 42, padding: "14px 40px", borderRadius: 60 }}>{o.url}</div>
+      </AbsoluteFill>
       <Captions words={words} lead={lead} />
     </AbsoluteFill>
   );

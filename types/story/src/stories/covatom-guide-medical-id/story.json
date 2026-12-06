@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-medical-id",
+  "title": "Panduan Covatom · Kartu medis",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: kartu medis.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Buka Profil, Keselamatan, lalu ketuk Isi kartu medis.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tulis yang perlu diketahui penolong: golongan darah, alergi, penyakit, obat, dan siapa yang dihubungi.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Saat kamu kirim SOS, grup langsung melihat ringkasannya.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Sirine dan senter SOS. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

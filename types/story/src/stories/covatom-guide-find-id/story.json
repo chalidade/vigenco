@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-find-id",
+  "title": "Panduan Covatom · Cari keluarga",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: cari keluarga.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di chat, ketuk tanda plus, lalu Cari keluarga.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Ketuk Buat pencarian, lalu tulis nama, pakaian, dan tempat terakhir terlihat.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kartunya menyebar dari grup ke grup. Yang menemukan cukup ketuk Sudah ditemukan.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Absen. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

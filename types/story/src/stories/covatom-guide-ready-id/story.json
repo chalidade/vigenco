@@ -1,0 +1,30 @@
+{
+  "id": "covatom-guide-ready-id",
+  "title": "Panduan Covatom · Daftar Siap Siaga",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: daftar Siap Siaga.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kartu di atas profil menunjukkan seberapa siap kamu. Ketuk kartunya.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Setiap item di aplikasi membuka layar yang tepat. Yang di luar HP, centang sendiri.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Pasang dan buka pertama. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

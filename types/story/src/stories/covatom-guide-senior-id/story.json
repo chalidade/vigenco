@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-senior-id",
+  "title": "Panduan Covatom · Mode lansia",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: mode lansia, untuk orang tua dan kakek nenek.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Buka Profil, Aplikasi, lalu nyalakan Mode lansia.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tiga tombol besar: SOS, Saya aman, dan Tahan untuk bicara. Tidak ada yang lain untuk dipelajari.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "SOS dari keluarga tampil merah di atas. Mode lengkap mengembalikan tampilan biasa.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Jembatan. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

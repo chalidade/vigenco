@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-rollcall-id",
+  "title": "Panduan Covatom · Absen",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: absen.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di chat, ketuk tanda plus, lalu Absen.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kartu muncul di semua HP. Sekali ketuk untuk menjawab: Aman, Butuh bantuan, atau Terluka.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kamu langsung melihat jawabannya, dan siapa yang belum menjawab.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Orang di sekitar. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

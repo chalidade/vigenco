@@ -1,0 +1,30 @@
+{
+  "id": "covatom-guide-ptt-id",
+  "title": "Panduan Covatom · Walkie-talkie",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: walkie-talkie.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di chat grup, tekan dan tahan tombol biru di kanan bawah.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Bicara selama ditahan. Begitu dilepas, seluruh grup mendengar, dan tahu siapa yang sedang bicara.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Mode telepon. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

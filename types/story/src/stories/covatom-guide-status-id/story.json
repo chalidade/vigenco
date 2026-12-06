@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-status-id",
+  "title": "Panduan Covatom · Status saya",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: membagikan status kamu.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Status kamu ada di atas beranda. Ketuk Aman, Butuh bantuan, atau Terluka.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Dari chat, ketuk plus, lalu Status, pilih salah satu, dan ketuk Bagikan status.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Semua orang melihatnya di samping namamu, beserta baterai kamu.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Kontak darurat dan SMS. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

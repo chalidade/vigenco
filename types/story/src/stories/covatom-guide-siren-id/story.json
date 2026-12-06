@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-siren-id",
+  "title": "Panduan Covatom · Sirine dan senter SOS",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: sirine dan senter SOS.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di tab Darurat, ketuk Sirine dan senter.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Nyalakan sirine, senter SOS, atau keduanya. Bisa dipakai tanpa grup dan tanpa sinyal.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Setelah ditemukan, ketuk Matikan semua dan tutup.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Kompas. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

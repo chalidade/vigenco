@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-photo-id",
+  "title": "Panduan Covatom · Foto, video, dan file",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: kirim foto, video, dan file.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Ketuk kamera di samping kotak pesan. Ambil atau pilih foto, lalu terkirim ke grup.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Video pendek juga bisa, dengan cara yang sama. Buat singkat saja.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Dokumen sampai delapan megabyte juga bisa dikirim, misalnya denah evakuasi.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Pengumuman. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

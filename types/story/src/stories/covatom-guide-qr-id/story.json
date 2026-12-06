@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-qr-id",
+  "title": "Panduan Covatom · Ajak lewat QR",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: mengajak teman lewat QR.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Ketuk ikon QR di atas beranda. QR saya menampilkan kode dengan nama kamu.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Teman membuka layar yang sama, ketuk Pindai, lalu arahkan kamera ke kode kamu.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Dia mengecek namanya, lalu ketuk Gabung. Gabung hanya dengan orang yang kamu kenal dan ada di dekatmu.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Chat grup dan pesan pribadi. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

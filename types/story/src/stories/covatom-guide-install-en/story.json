@@ -1,0 +1,38 @@
+{
+  "id": "covatom-guide-install-en",
+  "title": "Covatom guide · Install and first open",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Covatom guide: installing and opening the app for the first time. It takes under a minute.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Open Covatom and tap Start. The language follows your phone.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Type the name your family knows you by. Everyone in the group sees it.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Allow nearby devices, location and notifications. They stay on your phone, nothing goes to a server.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "That's it. Your home screen is ready, with your status, your groups, and a checklist to get prepared.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Next up: Create or join a group. Every guide is at covatom dot com slash guides.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}
