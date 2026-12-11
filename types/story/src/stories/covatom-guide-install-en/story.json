@@ -18,7 +18,7 @@
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {
-      "narration": "Type the name your family knows you by. Everyone in the group sees it.",
+      "narration": "Type the name your family knows you by, then pick a username, so friends can find you.",
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {
@@ -26,7 +26,11 @@
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {
-      "narration": "That's it. Your home screen is ready, with your status, your groups, and a checklist to get prepared.",
+      "narration": "Covatom helps only when your people have it too. Share your link on WhatsApp, or let them scan your code.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "That's it. Your chat list is ready, with your contact card and three ways to add friends.",
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {

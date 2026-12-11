@@ -18,7 +18,7 @@
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {
-      "narration": "Tulis nama yang dikenal keluargamu. Nama ini yang dilihat semua anggota grup.",
+      "narration": "Tulis nama yang dikenal keluargamu, lalu pilih username, supaya teman bisa menemukanmu.",
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {
@@ -26,7 +26,11 @@
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {
-      "narration": "Selesai. Beranda sudah siap, ada status kamu, grup, dan daftar Siap Siaga.",
+      "narration": "Covatom baru berguna kalau orang terdekatmu juga pasang. Bagikan link lewat WhatsApp, atau minta mereka scan kode kamu.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Selesai. Daftar chat sudah siap, ada kartu kontakmu dan tiga cara menambah teman.",
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {

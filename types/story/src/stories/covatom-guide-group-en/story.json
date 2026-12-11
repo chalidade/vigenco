@@ -14,7 +14,11 @@
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {
-      "narration": "On the home screen, tap Connect phones. Wi-Fi and location must be on, but you need no internet.",
+      "narration": "On the chat list, tap the blue pencil at the bottom right.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tap New group, then Phones here, no signal. Wi-Fi and location must be on, but you need no internet.",
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {
