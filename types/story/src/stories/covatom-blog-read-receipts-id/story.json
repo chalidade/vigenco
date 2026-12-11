@@ -1,0 +1,25 @@
+{
+  "id": "covatom-blog-read-receipts-id",
+  "title": "Covatom · Centang dua dan tanda dibaca",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Saat kamu kirim pesan ke kontak jauh, Covatom memberi tahu kapan pesannya sampai. Centang dua artinya sampai.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tanda dibaca juga menunjukkan kapan pesannya dibuka. Berguna saat darurat, tapi juga memberi tahu kapan kamu melihat HP. Bisa dimatikan, dan tanda sampai tetap terkirim.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "HP-mu, pilihanmu. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-earthquake-en",
+  "title": "Covatom · Earthquake preparedness checklist",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "An earthquake gives no warning. When it hits, drop, cover and hold on. Afterwards, the network often goes quiet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "So prepare before. Secure heavy furniture, agree on a meeting point, and put Covatom on every phone.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "If someone is trapped or hurt, one SOS tells everyone nearby where they are, with no signal.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Prepare today. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

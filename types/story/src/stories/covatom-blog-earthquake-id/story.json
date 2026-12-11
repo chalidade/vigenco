@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-earthquake-id",
+  "title": "Covatom · Persiapan menghadapi gempa bumi",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Gempa datang tanpa aba-aba. Saat terjadi, merunduk, lindungi kepala, dan bertahan. Setelahnya, jaringan sering lumpuh.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Jadi siapkan dari sekarang. Ikat lemari yang berat, sepakati titik kumpul, dan pasang Covatom di semua HP keluarga.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau ada yang terjebak atau terluka, satu SOS memberi tahu semua orang di dekatnya, tanpa sinyal.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Siapkan hari ini. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

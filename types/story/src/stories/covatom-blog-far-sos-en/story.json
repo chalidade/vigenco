@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-far-sos-en",
+  "title": "Covatom · Sending an SOS to family in another city",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Press SOS, and everyone in your group nearby hears the alarm, with your distance and direction.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "With internet, the far contacts you picked get it too, with your location and a Google Maps link.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "And if there's no internet, the people around you still get it, phone to phone.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Pick your SOS contacts today. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

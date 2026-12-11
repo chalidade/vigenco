@@ -1,0 +1,25 @@
+{
+  "id": "covatom-blog-read-receipts-en",
+  "title": "Covatom · Read receipts and delivered ticks",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "When you message a far contact, Covatom tells you when it arrives. Two ticks means delivered.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Read receipts also show when they opened it. Useful in an emergency, but they tell people when you looked at your phone. You can switch them off, and delivered ticks still go out.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Your phone, your choice. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

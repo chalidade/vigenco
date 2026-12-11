@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-walkie-modes-id",
+  "title": "Covatom · Walkie-talkie lewat udara atau lewat internet",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Walkie-talkie di Covatom bisa jalan dua cara. Lewat udara, orang di dekatmu langsung dengar, tanpa jaringan apa pun.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Lewat internet, kontak jauh dengar suaramu satu sampai tiga detik kemudian. Kira-kira sepertiga mega per menit.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tidak ada sinyal? Pakai jalur udara. Keluarga di kota lain? Pakai internet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tahan untuk bicara. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

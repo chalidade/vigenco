@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-far-sos-id",
+  "title": "Covatom · Kirim SOS ke keluarga di kota lain",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Tekan SOS, dan semua anggota grup di dekatmu mendengar alarmnya, lengkap dengan jarak dan arah.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau ada internet, kontak jauh yang kamu pilih juga menerimanya, dengan lokasimu dan link Google Maps.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau internet tidak ada, orang di sekitarmu tetap menerimanya, dari HP ke HP.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Pilih penerima SOS-mu hari ini. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

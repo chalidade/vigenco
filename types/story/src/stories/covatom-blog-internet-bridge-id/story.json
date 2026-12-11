@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-internet-bridge-id",
+  "title": "Covatom · Satu HP di pengungsian punya internet",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Di pengungsian setelah bencana, kebanyakan HP tidak dapat sinyal. Pesan ke keluarga cuma tertahan.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tapi kalau ada satu HP di dekatmu yang punya internet, Covatom menitipkan pesan singkatmu ke HP itu lewat Bluetooth.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "HP itu meneruskannya lewat relay Nostr, dalam keadaan terkunci. HP itu dan relay tidak bisa membacanya.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Satu koneksi, satu pengungsian tetap terhubung. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}
