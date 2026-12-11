@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-no-phone-number-id",
+  "title": "Covatom · Chat tanpa nomor HP",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Kebanyakan aplikasi chat minta nomor HP dulu. Covatom cuma minta nama, dan username kalau kamu mau.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Pesan jarak jauh lewat relay Nostr dalam keadaan terkunci. Relay tidak pernah lihat nomor HP, karena memang tidak ada.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Untuk yang dekat, lebih simpel lagi. Ketuk ajak, dan HP di sekitarmu jadi satu grup. Tanpa akun, tanpa server.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Aman, tanpa harus menyerahkan nomormu. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

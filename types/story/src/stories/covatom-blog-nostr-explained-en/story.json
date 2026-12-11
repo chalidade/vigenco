@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-nostr-explained-en",
+  "title": "Covatom · What is Nostr, in plain words",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Nostr is an open network of relays, run by many different people. Covatom uses them as couriers, to reach family in another city.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Before a message leaves your phone, it is sealed for one person. No phone number, no account. The relay only passes it on.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "And when there is no internet at all, the near path still works, phone to phone.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Install it, and add one far contact today. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

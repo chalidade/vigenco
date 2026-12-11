@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-walkie-modes-en",
+  "title": "Covatom · Walkie-talkie over the air or over the internet",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Covatom's walkie-talkie works two ways. Over the air, people close by hear you right away, with no network at all.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Over the internet, a far contact hears you a second or three later. About a third of a megabyte a minute.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "No signal? Use the air. Family in another city? Use the internet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Hold to talk. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

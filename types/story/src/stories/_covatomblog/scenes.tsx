@@ -587,3 +587,253 @@ export const finale = (L: L): FC<SceneProps> => ({ frames }) => {
     </Canvas>
   );
 };
+
+// ---------------------------------------------------------------- the far path (internet, through Nostr relays)
+
+const RELAYS: [number, number][] = [[230, 720], [540, 560], [850, 720]];
+
+/** A relay: a small box in the sky with blinking lights. */
+const Relay: FC<{ x: number; y: number; p: number; f: number; i: number; hot?: boolean }> = ({ x, y, p, f, i, hot }) => (
+  <g transform={`translate(${x} ${y}) scale(${0.5 + 0.5 * p})`} opacity={p}>
+    <circle r={110} fill="url(#tealGlow)" opacity={hot ? 0.5 : 0.2} />
+    <rect x={-70} y={-44} width={140} height={88} rx={18} fill="#1a2350" stroke={hot ? C.teal : "#3a4a80"} strokeWidth={5} />
+    {[0, 1, 2].map((k) => <circle key={k} cx={-38 + k * 26} cy={-12} r={7} fill={k === (Math.floor(f / 10) + i) % 3 ? C.green : "#3a4a80"} />)}
+    <rect x={-44} y={12} width={88} height={10} rx={5} fill="#3a4a80" />
+  </g>
+);
+
+/** What travels: a sealed letter, an SOS, or a voice clip. */
+const Packet: FC<{ kind: string; f: number }> = ({ kind, f }) => {
+  if (kind === "sos") return <g><circle r={44} fill={C.sos} /><Txt x={0} y={11} size={30}>SOS</Txt></g>;
+  if (kind === "voice") return (
+    <g>
+      <rect x={-64} y={-36} width={128} height={72} rx={36} fill={C.teal} />
+      {[0, 1, 2, 3, 4].map((k) => { const h = 14 + Math.abs(wave(f, 22, 18, k * 5)); return <rect key={k} x={-42 + k * 19} y={-h / 2} width={10} height={h} rx={5} fill={C.ink} />; })}
+    </g>
+  );
+  return (
+    <g>
+      <rect x={-56} y={-38} width={112} height={76} rx={10} fill={C.cream} />
+      <path d="M-56 -34 L0 8 L56 -34" stroke="#b9b3a0" strokeWidth={6} fill="none" />
+      <g transform="translate(34 24)">
+        <circle r={24} fill={C.teal} />
+        <rect x={-11} y={-4} width={22} height={18} rx={4} fill="#fff" />
+        <path d="M-7 -4 V-10 A7 7 0 0 1 7 -10 V-4" stroke="#fff" strokeWidth={4} fill="none" />
+      </g>
+    </g>
+  );
+};
+
+/** Two people in two cities; a sealed packet goes up to the relays and down to the other phone. L.kind: msg, sos or voice. */
+export const far = (L: L): FC<SceneProps> => ({ frames }) => {
+  const f = useCurrentFrame(), T = useT(frames);
+  const kind = L.kind || "msg";
+  const tRel = T(0.08), tUp = T(0.25), tTop = T(0.45), tDown = T(0.5), tIn = T(0.7), tEnd = T(0.76);
+  const pA: [number, number] = [300, 1420], pB: [number, number] = [780, 1420], top = RELAYS[1];
+  const up = tween(f, tUp, tTop, 0, 1), down = tween(f, tDown, tIn, 0, 1);
+  const pos: [number, number] = f < tDown
+    ? [pA[0] + (top[0] - pA[0]) * up, pA[1] + (top[1] - pA[1]) * up]
+    : [top[0] + (pB[0] - top[0]) * down, top[1] + (pB[1] - top[1]) * down];
+  const red = kind === "sos";
+  return (
+    <Canvas>
+      <Sky id="fa1" top="#070d26" bottom="#1b2b5e" />
+      <Stars opacity={0.8} n={60} maxY={0.5} />
+      {[[0, 1], [1, 2], [0, 2]].map(([a, b], k) => (
+        <Link key={k} a={RELAYS[a]} b={RELAYS[b]} p={tween(f, tRel + k * 6, tRel + k * 6 + 20, 0, 1)} color="#3a4a80" width={4} spark={(f + k * 20) / 50} />
+      ))}
+      {RELAYS.map(([x, y], i) => <Relay key={i} x={x} y={y} p={pop(f, tRel + i * 5, 16)} f={f} i={i} hot={i === 1 && f > tUp && f < tIn + 10} />)}
+      {/* home: low houses on the left */}
+      {[[70, 1330, 150], [230, 1360, 120], [380, 1340, 110]].map(([x, y, w], i) => (
+        <g key={i}>
+          <rect x={x} y={y} width={w} height={180} fill="#18244a" />
+          <path d={`M${x - 14} ${y} L${x + w / 2} ${y - 70} L${x + w + 14} ${y}Z`} fill="#121c3c" />
+          <rect x={x + w / 2 - 18} y={y + 50} width={36} height={40} fill="#ffd36b" opacity={0.85} />
+        </g>
+      ))}
+      {/* the other city: towers on the right */}
+      {[[600, 1100, 110], [720, 980, 130], [860, 1060, 100], [970, 1160, 110]].map(([x, y, w], i) => (
+        <g key={i}>
+          <rect x={x} y={y} width={w} height={1520 - y} fill="#16204a" />
+          {Array.from({ length: 6 }, (_, r) => [0, 1].map((c) => (
+            <rect key={`${r}-${c}`} x={x + 20 + c * (w / 2 - 6)} y={y + 30 + r * 60} width={22} height={30} fill="#ffd36b" opacity={rand(i * 40 + r * 2 + c) < 0.45 ? 0.8 : 0.12} />
+          )))}
+        </g>
+      ))}
+      <rect y={1520} width={W} height={H} fill="#0a1230" />
+      <Link a={pA} b={top} p={tween(f, tUp - 16, tUp, 0, 1)} color={red ? C.sos : C.teal} width={5} />
+      <Link a={top} b={pB} p={tween(f, tDown - 10, tDown + 6, 0, 1)} color={red ? C.sos : C.teal} width={5} />
+      {f >= tUp && f < tIn && <g transform={`translate(${pos[0]} ${pos[1]})`}><Packet kind={kind} f={f} /></g>}
+      {f >= tIn && <Ripples x={pB[0]} y={pB[1]} start={tIn} color={red ? C.sos : C.teal} max={200} period={36} n={2} width={6} />}
+      <Person x={230} y={1600} s={0.72} {...PEOPLE[0]} lift={tween(f, 0, tUp - 10, 0.3, 1)} glow={red ? C.sos : C.teal} mood={red ? "worried" : "calm"} />
+      <Person x={850} y={1600} s={0.72} {...PEOPLE[3]} flip phase={20} lift={tween(f, tIn - 10, tIn + 10, 0.2, 1)} mood={f > tIn ? (red ? "worried" : "happy") : "calm"} glow={f > tIn && red ? C.sos : C.teal} />
+      <Txt x={230} y={1700} size={40} opacity={pop(f, 6)} stroke>{L.cityA}</Txt>
+      <Txt x={850} y={1700} size={40} opacity={pop(f, 10)} stroke>{L.cityB}</Txt>
+      {red && (() => {
+        const p = pop(f, tEnd, 16);
+        return <g opacity={p} transform={`translate(540 ${960 + (1 - p) * 60})`}>
+          <rect x={-300} y={-70} width={600} height={140} rx={30} fill="#f4f6ff" />
+          <g transform="translate(-230 22)"><path d="M0 0 C-30 -34 -30 -66 0 -66 C30 -66 30 -34 0 0Z" fill={C.sos} /><circle cy={-44} r={10} fill="#fff" /></g>
+          <Txt x={-170} y={-8} size={38} anchor="start" color="#101828">{L.mapTitle}</Txt>
+          <Txt x={-170} y={40} size={30} anchor="start" color="#3a62c8">{L.mapLink}</Txt>
+        </g>;
+      })()}
+      <Chip x={540} y={200} p={pop(f, tRel + 6)} label={L.farTop} color={C.teal} w={460} size={42} dark />
+      <Chip x={540} y={320} p={pop(f, tEnd + 8)} label={L.farEnd} color={red ? C.sos : C.cyan} w={460} size={38} dark={!red} />
+    </Canvas>
+  );
+};
+
+/** Making a contact: an @username instead of a phone number, then a QR to scan. */
+export const username = (L: L): FC<SceneProps> => ({ frames }) => {
+  const f = useCurrentFrame(), T = useT(frames);
+  const tType = T(0.08), tStrike = T(0.42), tQr = T(0.6);
+  const handle = L.handle || "rina";
+  const typed = handle.slice(0, Math.floor(tween(f, tType, T(0.3), 0, handle.length)));
+  const strike = tween(f, tStrike, tStrike + 14, 0, 1), qr = pop(f, tQr, 16);
+  return (
+    <Canvas>
+      <Sky id="un1" top="#0b1433" bottom="#18285a" />
+      <Motes color={C.teal} opacity={0.25} n={22} />
+      <Phone id="un" x={540} y={1060} s={1.15} glow="tealGlow">
+        <Txt x={30} y={80} size={34} anchor="start">{L.unTitle}</Txt>
+        <Txt x={30} y={150} size={20} anchor="start" color="#8a96c6">USERNAME</Txt>
+        <rect x={24} y={166} width={300} height={66} rx={16} fill="#16214a" stroke={C.teal} strokeWidth={3} />
+        <Txt x={44} y={211} size={32} anchor="start" color="#8a96c6">@</Txt>
+        <Txt x={74} y={211} size={32} anchor="start">{typed}{f < T(0.32) && Math.floor(f / 10) % 2 ? "|" : ""}</Txt>
+        <g opacity={0.9}>
+          <rect x={24} y={262} width={300} height={66} rx={16} fill="#121a3a" />
+          <Txt x={44} y={306} size={28} anchor="start" color="#6b77a6">+62 812 •••• ••••</Txt>
+          <line x1={34} y1={296} x2={34 + 280 * strike} y2={296} stroke={C.sos} strokeWidth={7} strokeLinecap="round" />
+        </g>
+        <g opacity={qr} transform={`translate(174 ${520 + (1 - qr) * 30})`}>
+          <rect x={-110} y={-110} width={220} height={220} rx={18} fill="#fff" />
+          {Array.from({ length: 81 }, (_, k) => {
+            const r = Math.floor(k / 9), c = k % 9;
+            const corner = (r < 3 && c < 3) || (r < 3 && c > 5) || (r > 5 && c < 3);
+            return (corner || rand(k + 3) < 0.5) && <rect key={k} x={-90 + c * 20} y={-90 + r * 20} width={19} height={19} fill={C.ink} />;
+          })}
+        </g>
+        <Txt x={174} y={680} size={24} color="#9aa3c8" opacity={qr}>{L.qr}</Txt>
+      </Phone>
+      <Chip x={540} y={190} p={pop(f, tStrike + 6)} label={L.noPhone} color={C.teal} w={460} size={42} dark />
+      <Chip x={540} y={310} p={pop(f, tQr + 4)} label={L.noEmail} color={C.cyan} w={420} size={40} dark />
+    </Canvas>
+  );
+};
+
+/** Ticks on a far message: sent, delivered, read; then read receipts are switched off. */
+export const ticks = (L: L): FC<SceneProps> => ({ frames }) => {
+  const f = useCurrentFrame(), T = useT(frames);
+  const tDel = T(0.18), tRead = T(0.36), tToggle = T(0.55), tOff = T(0.64), tNext = T(0.74);
+  const off = tween(f, tOff, tOff + 10, 0, 1);
+  const bubble = (y: number, text: string, status: string, color: string, p: number) => {
+    const w = Math.min(300, 40 + text.length * 15);
+    return <g opacity={p} transform={`translate(0 ${(1 - p) * 30})`}>
+      <rect x={328 - w} y={y} width={w} height={64} rx={22} fill={C.teal} />
+      <Txt x={308} y={y + 42} size={26} anchor="end" color={C.ink}>{text}</Txt>
+      <Txt x={316} y={y + 96} size={24} anchor="end" color={color}>{status}</Txt>
+    </g>;
+  };
+  const s1 = f < tDel ? `✓ ${L.sentW}` : f < tRead ? `✓✓ ${L.deliveredW}` : `✓✓ ${L.readW}`;
+  const c1 = f < tRead ? "#9aa3c8" : C.cyan;
+  return (
+    <Canvas>
+      <Sky id="tk1" top="#0b1433" bottom="#152452" />
+      <Motes color={C.cyan} opacity={0.2} n={20} />
+      <Phone id="tk" x={540} y={1080} s={1.15}>
+        <rect width={348} height={96} fill="#18224a" />
+        <circle cx={46} cy={58} r={24} fill={C.amber} />
+        <Txt x={84} y={66} size={28} anchor="start">{L.contact}</Txt>
+        {bubble(160, L.msg, s1, c1, pop(f, 4, 10))}
+        {bubble(330, L.msg3, `✓✓ ${L.deliveredW}`, "#9aa3c8", pop(f, tNext, 10))}
+        <g opacity={pop(f, tToggle, 12)} transform="translate(0 560)">
+          <rect x={16} y={0} width={316} height={80} rx={20} fill="#16214a" />
+          <Txt x={36} y={50} size={24} anchor="start">{L.rrLabel}</Txt>
+          <rect x={250} y={22} width={66} height={36} rx={18} fill={off > 0.5 ? "#3a4570" : C.teal} />
+          <circle cx={268 + 30 * (1 - off)} cy={40} r={14} fill="#fff" />
+        </g>
+      </Phone>
+      <Chip x={540} y={200} p={pop(f, 8)} label={L.ticksTop} color={C.teal} w={460} size={42} dark />
+      <Chip x={540} y={320} p={pop(f, tNext + 6)} label={L.ticksEnd} color={C.cyan} w={460} size={36} dark />
+    </Canvas>
+  );
+};
+
+/** A shelter: most phones have no internet, one does, and it carries everyone's short texts out to the relays. */
+export const bridge = (L: L): FC<SceneProps> => ({ frames }) => {
+  const f = useCurrentFrame(), T = useT(frames);
+  const tNet = T(0.12), tBt = T(0.3), tOut = T(0.62), tEnd = T(0.75);
+  const ppl = [{ x: 140, y: 1560 }, { x: 340, y: 1600 }, { x: 560, y: 1570 }, { x: 870, y: 1590 }];
+  const heads = ppl.map((p) => [p.x + 40, p.y - 300] as [number, number]);
+  const br = heads[3], sky: [number, number] = [880, 420];
+  const out = tween(f, tOut, tOut + 30, 0, 1);
+  return (
+    <Canvas>
+      <Sky id="br1" top="#070d26" bottom="#162452" />
+      <Stars opacity={0.6} n={40} maxY={0.25} />
+      <Relay x={sky[0]} y={sky[1]} p={pop(f, tOut - 16, 16)} f={f} i={0} hot={f > tOut} />
+      <path d="M40 760 L540 520 L1040 760 V1520 H40Z" fill="#141d42" stroke="#22306a" strokeWidth={10} />
+      <circle cx={540} cy={1200} r={520} fill="url(#warmGlow)" opacity={0.18} />
+      <rect y={1520} width={W} height={H} fill="#0a1230" />
+      {[0, 1, 2].map((i) => (
+        <g key={i}>
+          <Link a={heads[i]} b={i === 2 ? br : heads[i + 1]} p={tween(f, tBt + i * 8, tBt + i * 8 + 16, 0, 1)} color={C.violet} width={5} spark={(f + i * 14) / 30} />
+          {f > tBt + 16 + i * 10 && f < tOut && (() => {
+            const t = ((f - tBt - 16 - i * 10) % 40) / 40, a = heads[i], b = br;
+            return <rect x={a[0] + (b[0] - a[0]) * t - 22} y={a[1] + (b[1] - a[1]) * t - 14} width={44} height={28} rx={10} fill="#fff" opacity={0.9} />;
+          })()}
+        </g>
+      ))}
+      <Link a={br} b={sky} p={tween(f, tOut - 6, tOut + 10, 0, 1)} color={C.teal} width={6} />
+      {f > tOut && out < 1 && <g transform={`translate(${br[0] + (sky[0] - br[0]) * out} ${br[1] + (sky[1] - br[1]) * out}) scale(0.8)`}><Packet kind="msg" f={f} /></g>}
+      {ppl.map((p, i) => (
+        <Person key={i} x={p.x} y={p.y} s={0.58} {...PEOPLE[i]} flip={i === 3} phase={i * 17} lift={0.9}
+          glow={i === 3 ? C.amber : C.violet} mood={f > tEnd ? "happy" : "calm"} />
+      ))}
+      <g opacity={pop(f, tNet)} transform={`translate(${br[0]} ${br[1] - 130})`}>
+        <circle r={46} fill={C.amber} opacity={0.25} />
+        <circle r={34} fill="none" stroke={C.amber} strokeWidth={6} />
+        <ellipse rx={14} ry={34} fill="none" stroke={C.amber} strokeWidth={5} />
+        <line x1={-34} y1={0} x2={34} y2={0} stroke={C.amber} strokeWidth={5} />
+      </g>
+      <Chip x={420} y={200} p={pop(f, tNet + 6)} label={L.br1} color={C.amber} w={560} size={40} dark />
+      <Chip x={420} y={320} p={pop(f, tEnd)} label={L.br2} color={C.teal} w={560} size={40} dark />
+    </Canvas>
+  );
+};
+
+/** Two ways to talk: over the air to someone nearby, instantly; over the internet to someone far, a moment later. */
+export const walkie = (L: L): FC<SceneProps> => ({ frames }) => {
+  const f = useCurrentFrame(), T = useT(frames);
+  const tAir = T(0.1), tNet = T(0.45), tUp = T(0.52), tDown = T(0.66), tHeard = T(0.8);
+  const relay: [number, number] = [540, 1380], a: [number, number] = [250, 1650], b: [number, number] = [830, 1650];
+  const up = tween(f, tUp, tDown, 0, 1), down = tween(f, tDown, tHeard, 0, 1);
+  const pos: [number, number] = f < tDown ? [a[0] + (relay[0] - a[0]) * up, a[1] + (relay[1] - a[1]) * up] : [relay[0] + (b[0] - relay[0]) * down, relay[1] + (b[1] - relay[1]) * down];
+  return (
+    <Canvas>
+      <Sky id="wk1" top="#0a1234" bottom="#16255a" />
+      <Stars opacity={0.5} n={30} maxY={0.2} />
+      {/* top: over the air */}
+      <Chip x={540} y={130} p={pop(f, tAir - 4)} label={L.wkAir} color={C.cyan} w={480} size={42} dark />
+      <Txt x={540} y={240} size={34} color="#c8d2f4" opacity={pop(f, tAir + 6)} stroke>{L.wkAirSub}</Txt>
+      <Ripples x={420} y={620} start={tAir + 6} color={C.cyan} max={180} period={30} n={3} width={6} />
+      <Ripples x={680} y={620} start={tAir + 14} color={C.cyan} max={120} period={30} n={2} width={4} />
+      <Person x={360} y={900} s={0.6} {...PEOPLE[1]} lift={1} glow={C.cyan} mood="happy" />
+      <Person x={740} y={900} s={0.6} {...PEOPLE[2]} flip phase={15} lift={0.6} glow={C.cyan} mood="happy" />
+      <rect x={0} y={958} width={W} height={6} fill="#2a3870" />
+      {/* bottom: over the internet */}
+      <g opacity={pop(f, tNet - 10, 16)}>
+        <Chip x={540} y={1060} p={pop(f, tNet - 4)} label={L.wkNet} color={C.teal} w={480} size={42} dark />
+        <Txt x={540} y={1170} size={34} color="#c8d2f4" opacity={pop(f, tNet + 6)} stroke>{L.wkNetSub}</Txt>
+        <Relay x={relay[0]} y={relay[1]} p={pop(f, tNet)} f={f} i={1} hot={f > tUp && f < tHeard} />
+        <Link a={a} b={relay} p={tween(f, tUp - 10, tUp, 0, 1)} color={C.teal} width={4} />
+        <Link a={relay} b={b} p={tween(f, tDown - 6, tDown + 4, 0, 1)} color={C.teal} width={4} />
+        {f >= tUp && f < tHeard && <g transform={`translate(${pos[0]} ${pos[1]}) scale(0.8)`}><Packet kind="voice" f={f} /></g>}
+        {f >= tHeard && <Ripples x={b[0]} y={b[1]} start={tHeard} color={C.teal} max={140} period={30} n={2} width={5} />}
+      </g>
+      <Person x={200} y={1810} s={0.5} {...PEOPLE[0]} lift={tween(f, tNet, tUp, 0.2, 1)} />
+      <Person x={880} y={1810} s={0.5} {...PEOPLE[3]} flip phase={30} lift={0.5} mood={f > tHeard ? "happy" : "calm"} />
+    </Canvas>
+  );
+};

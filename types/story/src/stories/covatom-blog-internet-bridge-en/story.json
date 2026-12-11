@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-internet-bridge-en",
+  "title": "Covatom · When one phone in the shelter has internet",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "In a shelter after a disaster, most phones have no signal. Messages to family just sit there.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "But if one phone nearby has internet, Covatom hands your short texts to it over Bluetooth.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "That phone sends them on through Nostr relays, sealed, so neither it nor the relays can read them.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "One connection, a whole shelter in touch. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

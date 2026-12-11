@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-nostr-explained-id",
+  "title": "Covatom · Apa itu Nostr, dengan bahasa sederhana",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Nostr itu jaringan terbuka berisi banyak relay, yang dijalankan banyak orang berbeda. Covatom memakainya sebagai kurir, untuk menjangkau keluarga di kota lain.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Sebelum pesan keluar dari HP, pesannya dikunci untuk satu orang saja. Tanpa nomor HP, tanpa akun. Relay cuma meneruskan.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau internet sama sekali tidak ada, jalur dekat tetap jalan, dari HP ke HP.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Pasang, lalu tambahkan satu kontak jauh hari ini. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}
