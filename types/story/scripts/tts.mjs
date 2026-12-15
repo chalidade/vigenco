@@ -85,7 +85,18 @@ for (const [i, scene] of story.scenes.entries()) {
   let words = prev[i]?.key === key && fs.existsSync(path.join(outDir, name)) ? prev[i].words : null;
   const cached = !!words;
   if (!words) {
-    const r = await tts.say(scene.narration, i);
+    // The voice services occasionally drop a connection mid-sentence: retry with a fresh connection.
+    let r;
+    for (let attempt = 1; ; attempt++) {
+      try { r = await tts.say(scene.narration, i); if (!r.words.length) throw new Error("no word timings"); break; }
+      catch (e) {
+        if (attempt >= 4) throw e;
+        console.log(`scene ${i + 1}: ${e.message.split("\n")[0]}; retrying (${attempt}/3)`);
+        try { tts.close(); } catch {}
+        await new Promise((res) => setTimeout(res, 1500 * attempt));
+        tts = await ENGINES[engine]();
+      }
+    }
     if (!r.words.length) throw new Error(`scene ${i + 1}: TTS returned no word timings`);
     fs.writeFileSync(path.join(outDir, name), r.audio);
     words = r.words;
