@@ -34,23 +34,29 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 2
 
       - name: Pick jobs
         id: pick
         shell: bash
+        # Inputs reach the script as environment variables, never pasted into it, so a job name
+        # cannot run as shell code.
+        env:
+          JOB: ${{ inputs.job }}
+          QUALITY: ${{ inputs.quality }}
+          BEFORE: ${{ github.event.before }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            if [ "${{ inputs.job }}" = "all" ]; then
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            if [ "$JOB" = "all" ]; then
               files=$(ls jobs/*.json)
             else
-              files="${{ inputs.job }}"
+              files="$JOB"
             fi
-            quality="${{ inputs.quality }}"
+            quality="$QUALITY"
           else
-            before="${{ github.event.before }}"
+            before="$BEFORE"
             if [ -z "$before" ] || [ "$before" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$before" 2>/dev/null; then
               files=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'jobs/*.json' || true)
             else
@@ -63,7 +69,7 @@ jobs:
           echo "quality=$quality" >> "$GITHUB_OUTPUT"
           echo "Jobs to render: ${files:-none}"
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         if: steps.pick.outputs.files != ''
         with:
           node-version: 22
@@ -71,12 +77,14 @@ jobs:
 
       - name: Install
         if: steps.pick.outputs.files != ''
+        env:
+          FILES: ${{ steps.pick.outputs.files }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           npm ci --no-audit --no-fund
           npx playwright install --with-deps chromium
           # story jobs render with the Remotion app in types/story
-          for f in ${{ steps.pick.outputs.files }}; do
+          for f in $FILES; do
             if [ -f "$f" ] && [ "$(node -p "require('./$f').type")" = "story" ]; then
               npm ci --prefix types/story --no-audit --no-fund; break
             fi
@@ -89,18 +97,19 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
           EDGE_VOICE: ${{ vars.EDGE_VOICE }}
+          FILES: ${{ steps.pick.outputs.files }}
+          Q: ${{ steps.pick.outputs.quality }}
         run: |
           mkdir -p out
-          for f in ${{ steps.pick.outputs.files }}; do
+          for f in $FILES; do
             [ -f "$f" ] || { echo "skip: $f not found"; continue; }
-            q="${{ steps.pick.outputs.quality }}"
-            node bin/vigenco.mjs render "$f" ${q:+--quality $q} --storyboard
+            node bin/vigenco.mjs render "$f" ${Q:+--quality "$Q"} --storyboard
           done
           ls -lh out
 
       - name: Upload videos
         if: steps.pick.outputs.files != ''
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: videos-${{ github.run_number }}
           path: |
@@ -113,9 +122,10 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
+          FILES: ${{ steps.pick.outputs.files }}
         run: |
           # a story job also gets a release video-<story id>, so it shows in the page's gallery
-          for f in ${{ steps.pick.outputs.files }}; do
+          for f in $FILES; do
             [ -f "$f" ] || continue
             [ "$(node -p "require('./$f').type")" = "story" ] || continue
             name=$(basename "$f" .json); id=$(node -p "require('./$f').story")
