@@ -27,33 +27,39 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 2
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
       - name: Which folders
         id: dirs
         shell: bash
+        # The folder reaches the script as an environment variable, never pasted into it.
+        env:
+          DIR: ${{ inputs.dir }}
         run: |
-          if [ -n "${{ inputs.dir }}" ]; then echo "list=${{ inputs.dir }}" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ -n "$DIR" ]; then echo "list=$DIR" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "list=$(git diff --name-only HEAD~1 HEAD -- 'voiceover/*/lines.json' | xargs -r -n1 dirname | sort -u | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
       - name: Make the voices
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+          LIST: ${{ steps.dirs.outputs.list }}
         shell: bash
         run: |
-          for d in ${{ steps.dirs.outputs.list }}; do
+          for d in $LIST; do
             [[ "$d" =~ ^voiceover/[a-z0-9-]+$ ]] || { echo "skip $d"; continue; }
             node bin/voiceover.mjs "$d"
           done
       - name: Save to the repo
         shell: bash
+        env:
+          LIST: ${{ steps.dirs.outputs.list }}
         run: |
           git config user.name "vigenco-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add voiceover
-          git commit -m "Voice over: ${{ steps.dirs.outputs.list }}" || exit 0
+          git commit -m "Voice over: $LIST" || exit 0
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 3; done
