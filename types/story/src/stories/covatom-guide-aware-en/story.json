@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-aware-en",
+  "title": "Covatom guide · Connect phones over Wi‑Fi",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Covatom guide: connecting phones nearby over Wi-Fi, with no internet.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Open Connect phones. People nearby over Wi-Fi come first. Tap Connect.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "The other phone asks once. Known contacts get in without a question.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "The bar at the top says how you reach them. Over Wi-Fi, photos and the walkie work too.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Next up: Invite with a QR code. Every guide is at covatom dot com slash guides.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "covatom-guide-aware-id",
+  "title": "Panduan Covatom · Sambung HP lewat Wi‑Fi",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: menyambungkan HP di sekitar lewat Wi-Fi, tanpa internet.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Buka Hubungkan HP. Orang di sekitar lewat Wi-Fi muncul paling atas. Ketuk Sambung.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "HP lain ditanya sekali. Kontak yang sudah dikenal masuk tanpa pertanyaan.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Bar di atas menunjukkan jalurnya. Lewat Wi-Fi, foto dan walkie juga bisa.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Ajak lewat QR. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

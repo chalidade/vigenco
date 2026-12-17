@@ -1,0 +1,42 @@
+{
+  "id": "covatom-guide-tour-id",
+  "title": "Panduan Covatom · Tur pemakaian dan Cova",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "scenes": [
+    {
+      "narration": "Panduan Covatom: tur pemakaian, dan Cova, teman latihanmu.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Layar digelapkan dan satu tombol disorot. Ketuk Lanjut, atau lewati turnya.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Cova, teman latihanmu, ada di atas daftar chat. Cova hanya ada di HP kamu.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Ketik apa saja, dan Cova membalas. Lalu ketuk Latihan SOS.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tahan tombol merah tiga detik. Ini hanya latihan, tidak ada yang dibangunkan.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Lupa caranya? Buka Profil, lalu Tur pemakaian.",
+      "visual": "See _covatomguide/films.ts for the scene used here."
+    },
+    {
+      "narration": "Berikutnya: Buat atau gabung grup. Semua panduan ada di covatom titik com.",
+      "visual": "See _covatomguide/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

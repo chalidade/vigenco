@@ -14,27 +14,23 @@
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {
-      "narration": "Open Covatom and tap Start. The language follows your phone.",
-      "visual": "See _covatomguide/films.ts for the scene used here."
-    },
-    {
       "narration": "Type the name your family knows you by, then pick a username, so friends can find you.",
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {
-      "narration": "Allow nearby devices, location and notifications. They stay on your phone, nothing goes to a server.",
+      "narration": "Pick what you will use it for. Not sure? Keep Simple chat. You can change it later in Profile.",
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {
-      "narration": "Covatom helps only when your people have it too. Share your link on WhatsApp, or let them scan your code.",
+      "narration": "Tap Set it all up, then allow each one. They stay on your phone, nothing goes to a server.",
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {
-      "narration": "That's it. Your chat list is ready, with your contact card and three ways to add friends.",
+      "narration": "A short tour shows you around, one button at a time. Tap Next, or skip it.",
       "visual": "See _covatomguide/films.ts for the scene used here."
     },
     {
-      "narration": "Next up: Create or join a group. Every guide is at covatom dot com slash guides.",
+      "narration": "Next up: Pick a mode. Every guide is at covatom dot com slash guides.",
       "visual": "See _covatomguide/films.ts for the scene used here.",
       "pause": 1.6
     }
