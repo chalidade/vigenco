@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-camping-kids-en",
+  "title": "Covatom · Camping with kids and no signal",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "The campsite has no signal, and the children love the edge of the trees.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "When you arrive, tap Invite and the family joins one group. No account, no internet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Set the tent as the meeting point, and a roll call shows who is back before dark.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "If anyone gets hurt, hold SOS for three seconds, and every phone shows where they are.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Set it up before you pack the tent. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

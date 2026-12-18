@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-go-bag-en",
+  "title": "Covatom · What to put in an emergency go-bag",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Your go-bag: water and food, a torch and a whistle, a charged power bank, and Covatom already set up.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Because when the power goes and the network jams, a phone with nothing to connect to is just a torch.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "With Covatom, your family's phones join one group and keep talking, with no internet and no SIM.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Pack it today, and check it every few months. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

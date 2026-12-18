@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-typhoon-en",
+  "title": "Covatom · A communication checklist for storm season",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "A big storm is coming tonight. The wind, the rain and the power cuts will test every phone.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Before it hits: switch on warnings, charge everything, download the offline map, and put Covatom on every phone.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Make one group while everyone is together. It keeps working with no tower and no signal.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "If someone gets hurt, hold SOS for three seconds, and the whole group sees where they are.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Get ready while the sky is clear. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

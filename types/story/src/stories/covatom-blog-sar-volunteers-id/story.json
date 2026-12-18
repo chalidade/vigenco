@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-sar-volunteers-id",
+  "title": "Covatom · Komunikasi untuk relawan SAR",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Setelah bencana, jaringan mati tepat saat tim mulai bergerak.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Dengan Covatom, tim dan posko tetap tersambung lewat Wi-Fi, Bluetooth, dan LoRa, di seluruh area.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Relawan mengirim laporan atau Saya aman dalam beberapa ketukan. Koordinator melihat siapa yang sudah lapor, dan siapa yang belum kabar.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau ada relawan dalam bahaya, satu SOS sampai ke seluruh tim, lengkap dengan jarak dan arah.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Latihan sekali sebelum kejadian sungguhan. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

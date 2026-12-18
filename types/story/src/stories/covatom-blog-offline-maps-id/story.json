@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-offline-maps-id",
+  "title": "Covatom · Peta offline untuk daerah tanpa sinyal",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Jalan bercabang, sinyal hilang, dan peta di HP-mu berubah abu-abu.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Jadi unduh areanya selagi masih ada internet. Di Covatom, sekitar tiga kilometer di sekitarmu tersimpan di HP.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Nanti, tanpa sinyal sama sekali, peta tetap terbuka, dan kompas menunjukkan posisi setiap teman.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Sepuluh menit sebelum berangkat menghemat satu jam memanggil-manggil nama. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

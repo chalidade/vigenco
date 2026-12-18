@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-sos-no-signal-en",
+  "title": "Covatom · How to send an SOS without cell service",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "No service. Your message will not send, and someone needs help now.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "With Covatom, hold SOS for three seconds. Every phone in the group sounds, with your distance, direction and battery.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "It travels phone to phone over Wi-Fi and Bluetooth, and over LoRa at a post, with no tower at all.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Set it up with the people you travel with. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}
