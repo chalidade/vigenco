@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-flood-en",
+  "title": "Covatom · Staying in touch when the water rises",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "The water is rising, the power is out, and the tower down the road has gone quiet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "But phones running Covatom still find each other, roof to roof, with no internet and no credit.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "If someone is trapped, hold SOS for three seconds. Everyone sees how far away they are, and in which direction.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "When the water goes down, a roll call shows who is safe and who has not answered yet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Set it up before the rainy season. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

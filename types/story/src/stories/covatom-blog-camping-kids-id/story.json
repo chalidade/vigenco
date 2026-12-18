@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-camping-kids-id",
+  "title": "Covatom · Kemah bersama anak tanpa sinyal",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Bumi perkemahan tanpa sinyal, dan anak-anak senang sekali main ke pinggir hutan.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Begitu sampai, ketuk Ajak dan seluruh keluarga masuk satu grup. Tanpa akun, tanpa internet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Jadikan tenda titik kumpul, dan Absen menunjukkan siapa yang sudah kembali sebelum gelap.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau ada yang terluka, tahan SOS tiga detik, dan setiap HP tahu posisinya.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Siapkan sebelum mengemas tenda. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

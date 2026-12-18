@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-flood-id",
+  "title": "Covatom · Tetap terhubung saat banjir",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Air terus naik, listrik padam, dan BTS di ujung jalan ikut mati.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tapi HP yang memasang Covatom tetap saling menemukan, dari atap ke atap, tanpa internet dan tanpa pulsa.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau ada yang terjebak, tahan SOS tiga detik. Semua orang tahu jaraknya dan ke arah mana.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Setelah air surut, Absen menunjukkan siapa yang aman dan siapa yang belum menjawab.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Siapkan sebelum musim hujan. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

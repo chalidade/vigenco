@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-sar-volunteers-en",
+  "title": "Covatom · Communication for search and rescue volunteers",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "After a disaster the network is down just as the teams go out.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "With Covatom, teams and the post stay linked over Wi-Fi, Bluetooth and LoRa, across the whole area.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Volunteers send a report or I'm safe in a few taps. The coordinator sees who has checked in, and who has no word yet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "If a volunteer is in danger, one SOS reaches the whole team, with distance and direction.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Practise once before the real thing. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

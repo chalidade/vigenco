@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-typhoon-id",
+  "title": "Covatom · Daftar persiapan komunikasi saat cuaca ekstrem",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Peringatan cuaca ekstrem malam ini. Angin, hujan, dan listrik padam akan menguji setiap HP.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Sebelum badai: pantau BMKG, isi semua daya, unduh peta offline, dan pasang Covatom di semua HP.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Buat satu grup selagi semua berkumpul. Grup itu tetap jalan tanpa BTS dan tanpa sinyal.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau ada yang terluka, tahan SOS tiga detik, dan seluruh grup tahu posisinya.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Siapkan selagi langit cerah. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

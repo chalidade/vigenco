@@ -3,7 +3,7 @@
 // and builds its scenes here, so both languages share the same pictures.
 import type { FC } from "react";
 import type { SceneProps } from "../../lib/Story";
-import { blackout, bridge, crowd, failed, far, finale, group, home, layers, mesh, quake, rollcall, sos, ticks, trail, username, valley, walkie, type L } from "./scenes";
+import { blackout, bridge, crowd, failed, far, finale, flood, group, home, layers, mesh, offmap, quake, rollcall, sos, ticks, trail, username, valley, walkie, type L } from "./scenes";
 
 const TEXT: Record<"en" | "id", L> = {
   en: {
@@ -16,9 +16,10 @@ const TEXT: Record<"en" | "id", L> = {
     c1: "No internet", c2: "No SIM credit", c3: "No cell tower",
     wifi: "50–100 m · voice, photos, chat", bt: "relays SOS and short texts", lora: "up to several kilometres",
     gtitle: "Emergency group", invite: "Invite", connected: "4 phones connected", a: "No account", b: "No server",
-    press: "Press once", received: "SOS sent to the group", meters: "metres", distance: "distance", north: "N", direction: "direction", battery: "battery",
+    press: "Hold for 3 seconds", received: "SOS sent to the group", meters: "metres", distance: "distance", north: "N", direction: "direction", battery: "battery",
     title1: "Roll call", title2: "Compass & map", n1: "Dad", n2: "Mum", n3: "Dika", n4: "Grandma", safe: "Safe", hurt: "Injured", noAnswer: "No answer",
     line: "Free for everyone · no account · no server",
+    floodHead: "The water is rising", mapHead: "Download it first", omTitle: "Offline map", mapDl: "Downloading map",
     cityA: "Home", cityB: "Another city", farTop: "Open Nostr relays", farEnd: "Sealed: relays can't read it",
     mapTitle: "SOS · Rina", mapLink: "Open in Google Maps",
     unTitle: "Who are you?", handle: "rina", qr: "or scan my QR", noPhone: "No phone number", noEmail: "No email, no account",
@@ -37,9 +38,10 @@ const TEXT: Record<"en" | "id", L> = {
     c1: "Tanpa internet", c2: "Tanpa pulsa", c3: "Tanpa BTS",
     wifi: "50–100 m · suara, foto, chat", bt: "estafet SOS & pesan singkat", lora: "hingga beberapa kilometer",
     gtitle: "Grup Darurat", invite: "Ajak", connected: "4 HP terhubung", a: "Tanpa akun", b: "Tanpa server",
-    press: "Tekan sekali", received: "SOS diterima grup", meters: "meter", distance: "jarak", north: "U", direction: "arah", battery: "baterai",
+    press: "Tahan 3 detik", received: "SOS diterima grup", meters: "meter", distance: "jarak", north: "U", direction: "arah", battery: "baterai",
     title1: "Absen", title2: "Kompas & Peta", n1: "Ayah", n2: "Ibu", n3: "Dika", n4: "Nenek", safe: "Aman", hurt: "Terluka", noAnswer: "Belum jawab",
     line: "Gratis untuk warga · tanpa akun · tanpa server",
+    floodHead: "Air terus naik", mapHead: "Unduh dulu petanya", omTitle: "Peta offline", mapDl: "Mengunduh peta",
     cityA: "Rumah", cityB: "Kota lain", farTop: "Relay Nostr terbuka", farEnd: "Terkunci: relay tak bisa baca",
     mapTitle: "SOS · Rina", mapLink: "Buka di Google Maps",
     unTitle: "Siapa namamu?", handle: "rina", qr: "atau pindai QR-ku", noPhone: "Tanpa nomor HP", noEmail: "Tanpa email, tanpa akun",
@@ -74,6 +76,20 @@ const FILMS: Record<string, Recipe> = {
   earthquake: { scenes: [quake, home, sos, finale],
     en: { title: "Before the quake", i1: "Bolt heavy furniture", i2: "Drop, cover, hold on", i3: "Meeting point", i4: "Covatom on every phone" },
     id: { title: "Sebelum gempa", i1: "Ikat lemari berat", i2: "Merunduk, lindungi kepala", i3: "Titik kumpul", i4: "Covatom di semua HP" } },
+  flood: { scenes: [flood, mesh, sos, rollcall, finale] },
+  typhoon: { scenes: [flood, home, (L) => group({ ...L, title: L.gtitle }), sos, finale],
+    en: { floodHead: "Storm warning tonight", title: "Before the storm", i1: "Warnings on", i2: "Phones charged", i3: "Offline map", i4: "Covatom on every phone" },
+    id: { floodHead: "Peringatan cuaca ekstrem", title: "Sebelum badai", i1: "Pantau BMKG", i2: "HP terisi penuh", i3: "Peta offline", i4: "Covatom di semua HP" } },
+  "go-bag": { scenes: [home, blackout, (L) => group({ ...L, title: L.gtitle }), finale],
+    en: { title: "The go-bag", i1: "Water and food", i2: "Torch and whistle", i3: "Power bank", i4: "Covatom set up" },
+    id: { title: "Tas siaga", i1: "Air dan makanan", i2: "Senter dan peluit", i3: "Power bank", i4: "Covatom siap" } },
+  "offline-maps": { scenes: [trail, offmap, rollcall, finale], text: FRIENDS },
+  "sos-no-signal": { scenes: [failed, sos, layers, finale] },
+  "camping-kids": { scenes: [trail, (L) => group({ ...L, title: L.gtitle }), rollcall, sos, finale],
+    en: { n1: "Mum", n2: "Dad", n3: "Ayu", n4: "Bima" }, id: { n1: "Ibu", n2: "Ayah", n3: "Ayu", n4: "Bima" } },
+  "sar-volunteers": { scenes: [quake, valley, rollcall, sos, finale],
+    en: { title1: "Team check-in", n1: "Team 1", n2: "Team 2", n3: "Team 3", n4: "Team 4", hurt: "Casualties", noAnswer: "No word" },
+    id: { title1: "Lapor tim", n1: "Tim 1", n2: "Tim 2", n3: "Tim 3", n4: "Tim 4", hurt: "Ada korban", noAnswer: "Belum kabar" } },
 };
 
 export const build = (key: string, lang: "en" | "id"): FC<SceneProps>[] => {

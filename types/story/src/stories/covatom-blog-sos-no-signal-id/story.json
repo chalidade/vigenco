@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-sos-no-signal-id",
+  "title": "Covatom · Cara kirim SOS tanpa sinyal",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Tidak ada layanan. Pesanmu gagal terkirim, padahal ada yang butuh pertolongan sekarang.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Dengan Covatom, tahan SOS tiga detik. Semua HP di grup berbunyi, lengkap dengan jarak, arah, dan baterai kamu.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "SOS berjalan dari HP ke HP lewat Wi-Fi dan Bluetooth, dan lewat LoRa di posko, tanpa BTS sama sekali.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Siapkan bersama orang-orang yang bepergian denganmu. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

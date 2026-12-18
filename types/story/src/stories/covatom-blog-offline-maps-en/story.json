@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-offline-maps-en",
+  "title": "Covatom · Offline maps for places with no signal",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "The road forks, the signal drops, and the map on your phone turns grey.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "So download the area while you still have internet. In Covatom, it saves about three kilometres around you.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Later, with no signal at all, the map still opens, and the compass shows where every friend is.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Ten minutes before the trip saves an hour of shouting names. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

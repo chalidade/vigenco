@@ -837,3 +837,85 @@ export const walkie = (L: L): FC<SceneProps> => ({ frames }) => {
     </Canvas>
   );
 };
+
+// ---------------------------------------------------------------- added for the December weather and outdoor posts
+
+/** Rain at night, the water climbs up the houses and the tower goes dark; two rooftops keep talking. */
+export const flood = (L: L): FC<SceneProps> => ({ frames }) => {
+  const f = useCurrentFrame(), T = useT(frames);
+  const tRise = T(0.05), tDark = T(0.35), tLink = T(0.62);
+  const level = tween(f, tRise, T(0.55), 1640, 1230);
+  const roofs = [{ x: 250, y: 1080 }, { x: 800, y: 1020 }];
+  return (
+    <Canvas>
+      <Sky id="fl1" top="#060b20" bottom="#18234c" />
+      <Stars opacity={0.25} n={20} maxY={0.2} />
+      {Array.from({ length: 70 }, (_, i) => {
+        const x = rand(i) * 1180, y = ((rand(i + 70) * H + f * 38) % (H + 200)) - 100;
+        return <line key={i} x1={x} y1={y} x2={x - 14} y2={y + 52} stroke="#c9d6ff" strokeWidth={3} opacity={0.3} />;
+      })}
+      <Tower x={980} y={1240} s={0.8} cross={tween(f, tDark, tDark + 14, 0, 1)} />
+      {roofs.map((r, i) => (
+        <g key={i}>
+          <rect x={r.x - 190} y={r.y} width={380} height={700} fill="#1b2550" />
+          <path d={`M${r.x - 220} ${r.y} L${r.x} ${r.y - 170} L${r.x + 220} ${r.y}Z`} fill="#141d3d" />
+          <rect x={r.x - 120} y={r.y + 70} width={80} height={90} fill="#ffd36b" opacity={f < tDark + i * 8 ? 0.85 : 0.08} />
+          <rect x={r.x + 40} y={r.y + 70} width={80} height={90} fill="#ffd36b" opacity={f < tDark + 12 + i * 8 ? 0.85 : 0.08} />
+        </g>
+      ))}
+      <rect y={level} width={W} height={H} fill="#24406e" opacity={0.92} />
+      {Array.from({ length: 9 }, (_, i) => (
+        <path key={i} d={`M${i * 130 + wave(f, 20, 50, i * 9)} ${level + 30 + (i % 3) * 40} q30 -12 60 0`} stroke="#9cc2ff" strokeWidth={5} fill="none" opacity={0.4} />
+      ))}
+      <rect y={level} width={W} height={6} fill="#9cc2ff" opacity={0.5} />
+      <Link a={[roofs[0].x + 40, roofs[0].y - 300]} b={[roofs[1].x - 20, roofs[1].y - 300]} p={tween(f, tLink, tLink + 20, 0, 1)} width={6} spark={f / 36} />
+      <Person x={roofs[0].x} y={roofs[0].y - 90} s={0.5} {...PEOPLE[0]} lift={tween(f, tLink - 20, tLink, 0.2, 0.9)} mood={f > tLink ? "happy" : "worried"} />
+      <Person x={roofs[1].x} y={roofs[1].y - 90} s={0.5} {...PEOPLE[3]} flip lift={tween(f, tLink - 14, tLink + 6, 0.2, 0.9)} mood={f > tLink ? "happy" : "worried"} />
+      <Head f={f} t={4} text={L.floodHead} y={230} size={72} />
+      <Chip x={540} y={360} p={pop(f, tLink + 16)} label={L.chip} color={C.teal} w={460} size={40} dark />
+    </Canvas>
+  );
+};
+
+/** A phone downloads the map around it while online, then the bars go and the map still opens, with friends on it. */
+export const offmap = (L: L): FC<SceneProps> => ({ frames }) => {
+  const f = useCurrentFrame(), T = useT(frames);
+  const tDl = T(0.1), tDone = T(0.4), tOff = T(0.52), tPins = T(0.68);
+  const pct = Math.round(tween(f, tDl, tDone, 0, 100));
+  const bars = Math.round(4 - tween(f, tOff, tOff + 20, 0, 4));
+  const shown = pop(f, tDone, 16);
+  return (
+    <Canvas>
+      <Sky id="om1" top="#08102a" bottom="#16264f" />
+      <Stars opacity={0.5} n={30} maxY={0.3} />
+      <Head f={f} t={2} text={L.mapHead} y={220} size={70} />
+      <Phone id="om" x={540} y={1000} s={1.05} glow="tealGlow" screen="#14233a">
+        <rect width={348} height={96} fill="#18224a" />
+        <Txt x={30} y={60} size={28} anchor="start">{L.omTitle}</Txt>
+        <Bars x={276} y={60} n={bars} color={bars === 0 ? C.sos : "#fff"} />
+        <g opacity={0.25 + 0.75 * shown}>
+          {[[0, 180, 348, 230], [0, 420, 348, 380], [120, 96, 90, 728], [250, 96, 300, 728], [0, 600, 348, 640]].map(([x1, y1, x2, y2], i) => (
+            <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke="#2a3d5e" strokeWidth={i % 2 ? 18 : 26} />
+          ))}
+          <path d="M0 300 Q120 260 200 330 T348 300 V360 Q260 400 180 380 T0 360Z" fill="#1d4a6a" />
+        </g>
+        {f < tDone + 10 && <g opacity={1 - shown}>
+          <rect x={44} y={560} width={260} height={110} rx={24} fill="#0f1636" stroke={C.teal} strokeWidth={3} />
+          <Txt x={174} y={604} size={24}>{L.mapDl}</Txt>
+          <rect x={70} y={626} width={208} height={18} rx={9} fill="#26305a" />
+          <rect x={70} y={626} width={208 * pct / 100} height={18} rx={9} fill={C.teal} />
+        </g>}
+        {[[60, 220, C.green], [290, 520, C.green], [190, 660, C.amber]].map(([x, y, c], i) => (
+          <g key={i} transform={`translate(${x} ${(y as number) - pop(f, tPins + i * 6) * 10})`} opacity={pop(f, tPins + i * 6)}>
+            <path d="M0 0 C-22 -26 -22 -50 0 -50 C22 -50 22 -26 0 0Z" fill={c as string} />
+            <circle cy={-34} r={7} fill="#14233a" />
+          </g>
+        ))}
+        <circle cx={174} cy={460} r={26 + wave(f, 8, 30)} fill={C.cyan} opacity={0.3 * shown} />
+        <circle cx={174} cy={460} r={14} fill={C.teal} stroke="#fff" strokeWidth={4} opacity={shown} />
+      </Phone>
+      <Chip x={540} y={1560} p={pop(f, tOff + 10)} label={L.noSignal} color={C.sos} w={420} size={40} />
+      <Chip x={540} y={1680} p={pop(f, tPins + 10)} label="Offline ✓" color={C.teal} w={320} size={40} dark />
+    </Canvas>
+  );
+};

@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-go-bag-id",
+  "title": "Covatom · Isi tas siaga bencana",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Tas siagamu: air dan makanan, senter dan peluit, power bank penuh, dan Covatom yang sudah siap.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Karena saat listrik padam dan sinyal penuh sesak, HP yang tidak bisa tersambung ke apa pun cuma jadi senter.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Dengan Covatom, HP keluarga bergabung dalam satu grup dan tetap bisa ngobrol, tanpa internet dan tanpa kartu SIM.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Siapkan hari ini, dan cek isinya tiap beberapa bulan. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}
