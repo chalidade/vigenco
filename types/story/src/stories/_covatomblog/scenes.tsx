@@ -914,8 +914,8 @@ export const offmap = (L: L): FC<SceneProps> => ({ frames }) => {
         <circle cx={174} cy={460} r={26 + wave(f, 8, 30)} fill={C.cyan} opacity={0.3 * shown} />
         <circle cx={174} cy={460} r={14} fill={C.teal} stroke="#fff" strokeWidth={4} opacity={shown} />
       </Phone>
-      <Chip x={540} y={1560} p={pop(f, tOff + 10)} label={L.noSignal} color={C.sos} w={420} size={40} />
-      <Chip x={540} y={1680} p={pop(f, tPins + 10)} label="Offline ✓" color={C.teal} w={320} size={40} dark />
+      {f < tPins + 6 && <Chip x={540} y={340} p={pop(f, tOff + 10)} label={L.noSignal} color={C.sos} w={420} size={40} />}
+      <Chip x={540} y={340} p={pop(f, tPins + 6)} label="Offline ✓" color={C.teal} w={320} size={40} dark />
     </Canvas>
   );
 };
