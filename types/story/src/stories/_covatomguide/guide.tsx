@@ -24,7 +24,7 @@ const Backdrop: FC<{ tint?: string }> = ({ tint = C.teal }) => (
 );
 
 /** Karaoke captions in the band under the phone (the shared ones sit where the phone is). */
-const Captions: FC<{ words: Word[]; lead: number }> = ({ words, lead }) => {
+export const Captions: FC<{ words: Word[]; lead: number }> = ({ words, lead }) => {
   const { fps } = useVideoConfig();
   const t = useCurrentFrame() / fps - lead;
   const groups: Word[][] = [];

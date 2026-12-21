@@ -1,0 +1,55 @@
+{
+  "id": "covatom-segment-hiking-en",
+  "title": "Covatom guide · Hikers",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "captions": false,
+  "music": "_covatomsegment/bed.mp3",
+  "scenes": [
+    {
+      "narration": "On the trail, the signal disappears as soon as you enter the forest. The fog comes down, and a group can split up.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "A Covatom guide for hikers: keeping the group together on the mountain.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Pick Hiking mode, then your role. The leader sees everyone's status, and hikers get one big SOS button.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Before you start, while you still have signal, download the map of the trail.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "On the trail, the leader opens the Compass, and sees how far away each hiker is, and in which direction.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "At every post, do a roll call. Anyone who hasn't answered shows up straight away.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "On a long trip, switch on Battery saver from the start, so your phone lasts until you're back down.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Left behind or hurt? Hold SOS for three seconds. The leader sees how far you are, and which way.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Before you climb: download the map at the bottom, do a roll call at every post, and switch on battery saver from the start.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Install Covatom now, while you still have signal, and ask your family to install it too. Every guide is at covatom dot com slash guides.",
+      "visual": "See the films.ts named in index.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

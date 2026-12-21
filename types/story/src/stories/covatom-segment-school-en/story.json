@@ -1,0 +1,51 @@
+{
+  "id": "covatom-segment-school-en",
+  "title": "Covatom guide · Students and school trips",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "captions": false,
+  "music": "_covatomsegment/bed.mp3",
+  "scenes": [
+    {
+      "narration": "A school trip to the beach: dozens of pupils, a weak signal, and one of them can easily wander off.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "A Covatom guide for schools: keeping a class together on a trip.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Before you leave, the teacher makes the class group. Pupils just scan the QR code on the teacher's phone.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "At every stop, the teacher starts a roll call. Each pupil answers with one tap.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "The teacher sees straight away who is safe, and who hasn't answered yet.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "A pupil who gets lost opens the Compass. It points to the meeting point and to the teacher.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "In an emergency, hold SOS for three seconds. The teacher and the whole class know at once.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "For every trip: the class group before you leave, a roll call at every stop, and the meeting point on the compass.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Install Covatom now, while you still have signal, and ask your family to install it too. Every guide is at covatom dot com slash guides.",
+      "visual": "See the films.ts named in index.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

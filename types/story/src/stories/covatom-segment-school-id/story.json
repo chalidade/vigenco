@@ -1,0 +1,51 @@
+{
+  "id": "covatom-segment-school-id",
+  "title": "Panduan Covatom · Pelajar dan rombongan sekolah",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "music": "_covatomsegment/bed.mp3",
+  "scenes": [
+    {
+      "narration": "Study tour ke pantai: puluhan siswa, sinyal lemah, dan satu anak bisa saja terpisah dari rombongan.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Panduan Covatom untuk sekolah: menjaga rombongan kelas saat perjalanan.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Sebelum berangkat, guru membuat grup kelas. Siswa cukup memindai QR dari HP guru.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Di setiap tempat, guru memulai absen. Setiap siswa menjawab dengan sekali ketuk.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Guru langsung melihat siapa yang aman, dan siapa yang belum menjawab.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Siswa yang terpisah membuka Kompas. Panahnya menunjuk ke titik kumpul dan ke guru.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau darurat, tahan SOS tiga detik. Guru dan seluruh kelas langsung tahu.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Untuk setiap perjalanan: grup kelas sebelum berangkat, absen di setiap tempat, dan titik kumpul di kompas.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Pasang Covatom sekarang, selagi masih ada sinyal, dan ajak keluarga ikut memasang. Semua panduan ada di covatom titik com.",
+      "visual": "See the films.ts named in index.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,1231 @@
+{
+ "s-disaster": {
+  "color": "sos",
+  "shot": "60-menu-darurat",
+  "eyebrow": {
+   "en": "COVATOM FOR RESIDENTS",
+   "id": "COVATOM UNTUK WARGA"
+  },
+  "title": {
+   "en": "SOS in a disaster",
+   "id": "SOS saat bencana"
+  },
+  "sub": {
+   "en": "When an earthquake or flood takes the signal",
+   "id": "Saat gempa atau banjir memutus sinyal"
+  },
+  "recap": {
+   "title": {
+    "en": "Get ready today",
+    "id": "Siapkan dari sekarang"
+   },
+   "items": [
+    {
+     "en": "Install it on every phone",
+     "id": "Pasang di semua HP keluarga"
+    },
+    {
+     "en": "Try SOS once, in airplane mode",
+     "id": "Coba SOS sekali, mode pesawat"
+    },
+    {
+     "en": "Agree on a meeting point",
+     "id": "Sepakati titik kumpul"
+    }
+   ]
+  },
+  "film": [
+   {
+    "k": "anim",
+    "scene": "quake",
+    "text": {},
+    "friends": false
+   },
+   {
+    "k": "anim",
+    "scene": "failed",
+    "text": {},
+    "friends": false
+   },
+   {
+    "k": "intro"
+   },
+   {
+    "k": "step",
+    "shot": "60-menu-darurat",
+    "tip": false,
+    "title": {
+     "en": "Hold SOS for 3 seconds",
+     "id": "Tahan SOS 3 detik"
+    },
+    "color": null,
+    "zoom": [
+     590,
+     2300,
+     1.45,
+     0.05
+    ],
+    "taps": [
+     {
+      "x": 586,
+      "y": 2374,
+      "at": 0.3,
+      "hold": 3,
+      "r": 120
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "29-sos-tombol-volume",
+    "tip": true,
+    "title": {
+     "en": "Volume button, 5 times",
+     "id": "Tombol volume 5 kali"
+    },
+    "color": "amber",
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 1864,
+      "at": 0.75,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 500,
+      "at": 0.45,
+      "text": {
+       "en": "5 seconds to cancel",
+       "id": "5 detik untuk batal"
+      },
+      "place": "above",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "anim",
+    "scene": "sos",
+    "text": {},
+    "friends": false
+   },
+   {
+    "k": "step",
+    "shot": "3b-sos-layar-penuh",
+    "tip": false,
+    "title": {
+     "en": "Your group sees where you are",
+     "id": "Grup tahu kamu di mana"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 589,
+      "y": 1250,
+      "at": 0.2,
+      "text": {
+       "en": "Distance and direction",
+       "id": "Jarak dan arah"
+      },
+      "place": "below",
+      "color": "#fff",
+      "until": 0.55
+     },
+     {
+      "x": 246,
+      "y": 1400,
+      "at": 0.6,
+      "text": {
+       "en": "Your battery",
+       "id": "Baterai kamu"
+      },
+      "place": "below",
+      "color": "#fff",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "step",
+    "shot": "5-kompas",
+    "tip": false,
+    "title": {
+     "en": "Help follows the compass",
+     "id": "Penolong ikuti kompas"
+    },
+    "color": null,
+    "zoom": [
+     590,
+     700,
+     1.3,
+     0.15
+    ],
+    "taps": [],
+    "notes": [
+     {
+      "x": 197,
+      "y": 480,
+      "at": 0.4,
+      "text": {
+       "en": "Points to you",
+       "id": "Menunjuk ke kamu"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "step",
+    "shot": "9-pilih-status",
+    "tip": false,
+    "title": {
+     "en": "Say how you are",
+     "id": "Kabarkan kondisimu"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 585,
+      "y": 1967,
+      "at": 0.35,
+      "hold": 0,
+      "r": null
+     },
+     {
+      "x": 585,
+      "y": 2400,
+      "at": 0.75,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "4-sos-sendiri-dan-terputus",
+    "tip": false,
+    "title": {
+     "en": "Cancel when you are safe",
+     "id": "Batalkan kalau sudah aman"
+    },
+    "color": null,
+    "zoom": [
+     940,
+     85,
+     1.5,
+     0.1
+    ],
+    "taps": [
+     {
+      "x": 940,
+      "y": 85,
+      "at": 0.45,
+      "hold": 0,
+      "r": 80
+     }
+    ],
+    "notes": [
+     {
+      "x": 940,
+      "y": 150,
+      "at": 0.5,
+      "text": {
+       "en": "Cancel SOS",
+       "id": "Batalkan SOS"
+      },
+      "place": "below",
+      "color": "green",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "recap"
+   },
+   {
+    "k": "close"
+   }
+  ]
+ },
+ "s-blackout": {
+  "color": "amber",
+  "shot": "30-mode-hemat-baterai",
+  "eyebrow": {
+   "en": "COVATOM IN A DISASTER AREA",
+   "id": "COVATOM DI DAERAH BENCANA"
+  },
+  "title": {
+   "en": "Power cut and no signal",
+   "id": "Listrik mati dan tanpa sinyal"
+  },
+  "sub": {
+   "en": "Stay in touch when the power and signal are gone",
+   "id": "Tetap terhubung saat listrik dan sinyal hilang"
+  },
+  "recap": {
+   "title": {
+    "en": "When the power goes",
+    "id": "Saat listrik padam"
+   },
+   "items": [
+    {
+     "en": "Battery saver from the start",
+     "id": "Hemat baterai sejak awal"
+    },
+    {
+     "en": "Walkie-talkie for people nearby",
+     "id": "Walkie-talkie untuk yang dekat"
+    },
+    {
+     "en": "One phone with internet: the bridge",
+     "id": "Satu HP berinternet jadi jembatan"
+    }
+   ]
+  },
+  "film": [
+   {
+    "k": "anim",
+    "scene": "blackout",
+    "text": {},
+    "friends": false
+   },
+   {
+    "k": "intro"
+   },
+   {
+    "k": "step",
+    "shot": "60-menu-darurat",
+    "tip": false,
+    "title": {
+     "en": "Switch on Battery saver",
+     "id": "Nyalakan Mode hemat baterai"
+    },
+    "color": null,
+    "zoom": [
+     800,
+     1710,
+     1.3,
+     0.05
+    ],
+    "taps": [
+     {
+      "x": 1014,
+      "y": 1710,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "30-mode-hemat-baterai",
+    "tip": false,
+    "title": {
+     "en": "Or let it turn on by itself",
+     "id": "Atau biar menyala sendiri"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 1014,
+      "y": 1910,
+      "at": 0.5,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1990,
+      "at": 0.55,
+      "text": {
+       "en": "On at 10%",
+       "id": "Menyala di 10%"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "anim",
+    "scene": "walkie",
+    "text": {},
+    "friends": false
+   },
+   {
+    "k": "step",
+    "shot": "13b-walkie-talkie",
+    "tip": false,
+    "title": {
+     "en": "Hold to talk",
+     "id": "Tahan untuk bicara"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 1802,
+      "at": 0.25,
+      "hold": 2,
+      "r": 150
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "2-grup-dan-chat",
+    "tip": false,
+    "title": {
+     "en": "Announcements stay on top",
+     "id": "Pengumuman tetap di atas"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1353,
+      "at": 0.3,
+      "text": {
+       "en": "Announcement",
+       "id": "Pengumuman Pak RT"
+      },
+      "place": "above",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "anim",
+    "scene": "bridge",
+    "text": {},
+    "friends": false
+   },
+   {
+    "k": "step",
+    "shot": "17-jadi-jembatan",
+    "tip": false,
+    "title": {
+     "en": "One phone becomes the bridge",
+     "id": "Satu HP jadi jembatan"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 830,
+      "y": 1688,
+      "at": 0.6,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "45-panduan-listrik-padam",
+    "tip": false,
+    "title": {
+     "en": "Guides with no internet",
+     "id": "Panduan tanpa internet"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 300,
+      "y": 1170,
+      "at": 0.35,
+      "text": {
+       "en": "During the power cut",
+       "id": "Saat padam"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "recap"
+   },
+   {
+    "k": "close"
+   }
+  ]
+ },
+ "s-kids": {
+  "color": "teal",
+  "shot": "67-jaga-anak-lansia",
+  "eyebrow": {
+   "en": "COVATOM FOR PARENTS",
+   "id": "COVATOM UNTUK ORANG TUA"
+  },
+  "title": {
+   "en": "Toddlers and young children",
+   "id": "Balita dan anak kecil"
+  },
+  "sub": {
+   "en": "A small tag in your child's bag",
+   "id": "Gantungan kecil di tas anak"
+  },
+  "recap": {
+   "title": {
+    "en": "Before you go out",
+    "id": "Sebelum keluar rumah"
+   },
+   "items": [
+    {
+     "en": "A tag on your child's bag",
+     "id": "Gantungan di tas anak"
+    },
+    {
+     "en": "Ring if it drifts away: on",
+     "id": "Bunyikan kalau menjauh: nyala"
+    },
+    {
+     "en": "Remember what they are wearing",
+     "id": "Ingat baju yang dipakai"
+    }
+   ]
+  },
+  "film": [
+   {
+    "k": "anim",
+    "scene": "market",
+    "text": {
+     "en": {
+      "mkHead": "A busy market",
+      "mkAlert": "Adik is drifting away",
+      "mkAlertSub": "Tag out of reach",
+      "mkSearch": "Phones nearby help look"
+     },
+     "id": {
+      "mkHead": "Pasar yang ramai",
+      "mkAlert": "Adik menjauh",
+      "mkAlertSub": "Gantungan di luar jangkauan",
+      "mkSearch": "HP sekitar ikut mencari"
+     }
+    },
+    "friends": false
+   },
+   {
+    "k": "intro"
+   },
+   {
+    "k": "step",
+    "shot": "63-menu-darurat-bluetooth",
+    "tip": false,
+    "title": {
+     "en": "Open Look after children",
+     "id": "Buka Jaga anak & lansia"
+    },
+    "color": null,
+    "zoom": [
+     590,
+     2050,
+     1.3,
+     0.1
+    ],
+    "taps": [
+     {
+      "x": 300,
+      "y": 2128,
+      "at": 0.6,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "67-jaga-anak-lansia",
+    "tip": false,
+    "title": {
+     "en": "Add the tag",
+     "id": "Tambah gantungan"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 600,
+      "y": 2028,
+      "at": 0.5,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "67-jaga-anak-lansia",
+    "tip": false,
+    "title": {
+     "en": "Ring when it drifts away",
+     "id": "Bunyikan kalau menjauh"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 1015,
+      "y": 2258,
+      "at": 0.5,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 2180,
+      "at": 0.6,
+      "text": {
+       "en": "About 10–30 m",
+       "id": "Sekitar 10–30 m"
+      },
+      "place": "above",
+      "color": "teal",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "step",
+    "shot": "90-pantau-keluarga",
+    "tip": false,
+    "title": {
+     "en": "Mark it lost",
+     "id": "Tandai hilang"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 560,
+      "y": 905,
+      "at": 0.35,
+      "text": {
+       "en": "Lost: other phones help look",
+       "id": "Hilang: HP lain ikut mencari"
+      },
+      "place": "below",
+      "color": "sos",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "step",
+    "shot": "42-cari-keluarga",
+    "tip": false,
+    "title": {
+     "en": "Spread what they look like",
+     "id": "Sebarkan ciri-cirinya"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1800,
+      "at": 0.35,
+      "text": {
+       "en": "Seen by the whole group",
+       "id": "Terlihat seluruh grup"
+      },
+      "place": "above",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "recap"
+   },
+   {
+    "k": "close"
+   }
+  ]
+ },
+ "s-school": {
+  "color": "teal",
+  "shot": "38-absen",
+  "eyebrow": {
+   "en": "COVATOM FOR SCHOOLS",
+   "id": "COVATOM UNTUK SEKOLAH"
+  },
+  "title": {
+   "en": "Students and school trips",
+   "id": "Pelajar dan rombongan sekolah"
+  },
+  "sub": {
+   "en": "For pupils, teachers and scout leaders",
+   "id": "Untuk siswa, guru, dan pembina"
+  },
+  "recap": {
+   "title": {
+    "en": "For every trip",
+    "id": "Untuk setiap perjalanan"
+   },
+   "items": [
+    {
+     "en": "Class group before you leave",
+     "id": "Grup kelas sebelum berangkat"
+    },
+    {
+     "en": "Roll call at every stop",
+     "id": "Absen di setiap tempat"
+    },
+    {
+     "en": "Meeting point on the compass",
+     "id": "Titik kumpul di kompas"
+    }
+   ]
+  },
+  "film": [
+   {
+    "k": "anim",
+    "scene": "school",
+    "text": {
+     "en": {
+      "scHead": "School trip to the beach",
+      "scWeak": "Weak signal",
+      "scCount": "23 of 24 answered",
+      "scCountSub": "Roll call · 1 not answered"
+     },
+     "id": {
+      "scHead": "Study tour ke pantai",
+      "scWeak": "Sinyal lemah",
+      "scCount": "23 dari 24 menjawab",
+      "scCountSub": "Absen · 1 belum menjawab"
+     }
+    },
+    "friends": false
+   },
+   {
+    "k": "intro"
+   },
+   {
+    "k": "step",
+    "shot": "53-qr-saya",
+    "tip": false,
+    "title": {
+     "en": "One QR for the whole class",
+     "id": "Satu QR untuk satu kelas"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 1480,
+      "at": 0.35,
+      "text": {
+       "en": "Scan to join",
+       "id": "Pindai untuk gabung"
+      },
+      "place": "above",
+      "color": "teal",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "step",
+    "shot": "38-absen",
+    "tip": false,
+    "title": {
+     "en": "Roll call at every stop",
+     "id": "Absen di setiap tempat"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 230,
+      "y": 1880,
+      "at": 0.55,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "39-hasil-absen",
+    "tip": false,
+    "title": {
+     "en": "See who has not answered",
+     "id": "Lihat yang belum menjawab"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 300,
+      "y": 2205,
+      "at": 0.4,
+      "text": {
+       "en": "Not answered",
+       "id": "Belum menjawab"
+      },
+      "place": "above",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "step",
+    "shot": "24-titik-kumpul-di-kompas",
+    "tip": false,
+    "title": {
+     "en": "Lost? Follow the compass",
+     "id": "Terpisah? Ikuti kompas"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 710,
+      "y": 390,
+      "at": 0.35,
+      "text": {
+       "en": "Meeting point",
+       "id": "Titik kumpul"
+      },
+      "place": "below",
+      "color": "amber",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "step",
+    "shot": "108-sos-tahan-3-detik",
+    "tip": false,
+    "title": {
+     "en": "In an emergency, SOS",
+     "id": "Kalau darurat, SOS"
+    },
+    "color": "sos",
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 1630,
+      "at": 0.3,
+      "hold": 3,
+      "r": 200
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "recap"
+   },
+   {
+    "k": "close"
+   }
+  ]
+ },
+ "s-hiking": {
+  "color": "green",
+  "shot": "5-kompas",
+  "eyebrow": {
+   "en": "COVATOM FOR HIKERS",
+   "id": "COVATOM UNTUK PENDAKI"
+  },
+  "title": {
+   "en": "Hikers",
+   "id": "Pendaki gunung"
+  },
+  "sub": {
+   "en": "For hikers and group leaders",
+   "id": "Untuk pendaki dan ketua rombongan"
+  },
+  "recap": {
+   "title": {
+    "en": "Before you climb",
+    "id": "Sebelum mendaki"
+   },
+   "items": [
+    {
+     "en": "Download the map at the bottom",
+     "id": "Unduh peta di bawah"
+    },
+    {
+     "en": "Roll call at every post",
+     "id": "Absen di setiap pos"
+    },
+    {
+     "en": "Battery saver from the start",
+     "id": "Hemat baterai sejak awal"
+    }
+   ]
+  },
+  "film": [
+   {
+    "k": "anim",
+    "scene": "trail",
+    "text": {},
+    "friends": true
+   },
+   {
+    "k": "intro"
+   },
+   {
+    "k": "step",
+    "shot": "96-pilih-mode",
+    "tip": false,
+    "title": {
+     "en": "Pick Hiking mode",
+     "id": "Pilih mode Pendakian"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 310,
+      "y": 1390,
+      "at": 0.4,
+      "hold": 0,
+      "r": null
+     },
+     {
+      "x": 590,
+      "y": 2418,
+      "at": 0.85,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "16-peta-offline",
+    "tip": false,
+    "title": {
+     "en": "Download the map at the bottom",
+     "id": "Unduh peta di bawah"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 910,
+      "y": 2463,
+      "at": 0.55,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "5-kompas",
+    "tip": false,
+    "title": {
+     "en": "Everyone on the compass",
+     "id": "Semua anggota di kompas"
+    },
+    "color": null,
+    "zoom": [
+     590,
+     700,
+     1.3,
+     0.15
+    ],
+    "taps": [],
+    "notes": [
+     {
+      "x": 197,
+      "y": 480,
+      "at": 0.4,
+      "text": {
+       "en": "Distance and direction",
+       "id": "Jarak dan arah"
+      },
+      "place": "below",
+      "color": "green",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "anim",
+    "scene": "rollcall",
+    "text": {},
+    "friends": true
+   },
+   {
+    "k": "step",
+    "shot": "30-mode-hemat-baterai",
+    "tip": false,
+    "title": {
+     "en": "Make the battery last",
+     "id": "Buat baterai awet"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 1010,
+      "y": 1720,
+      "at": 0.5,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "108-sos-tahan-3-detik",
+    "tip": false,
+    "title": {
+     "en": "Left behind or hurt? SOS",
+     "id": "Tertinggal atau cedera? SOS"
+    },
+    "color": "sos",
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 1630,
+      "at": 0.3,
+      "hold": 3,
+      "r": 200
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "recap"
+   },
+   {
+    "k": "close"
+   }
+  ]
+ },
+ "s-seniors": {
+  "color": "teal",
+  "shot": "40-mode-lansia",
+  "eyebrow": {
+   "en": "COVATOM FOR OLDER PEOPLE",
+   "id": "COVATOM UNTUK LANSIA"
+  },
+  "title": {
+   "en": "Older people",
+   "id": "Lansia"
+  },
+  "sub": {
+   "en": "Three big buttons, nothing to learn",
+   "id": "Tiga tombol besar, tanpa perlu belajar"
+  },
+  "recap": {
+   "title": {
+    "en": "Set it up together",
+    "id": "Siapkan bersama"
+   },
+   "items": [
+    {
+     "en": "Switch on Simple mode",
+     "id": "Nyalakan Mode lansia"
+    },
+    {
+     "en": "Try each button once",
+     "id": "Coba setiap tombol sekali"
+    },
+    {
+     "en": "Add them to the family group",
+     "id": "Masukkan ke grup keluarga"
+    }
+   ]
+  },
+  "film": [
+   {
+    "k": "anim",
+    "scene": "grandma",
+    "text": {
+     "en": {
+      "gmHead": "Grandma, home alone",
+      "gmHello": "Hello, Grandma",
+      "gmSafe": "I'm safe",
+      "gmAlert": "Grandma needs help",
+      "gmAlertSub": "80 m away · battery 61%"
+     },
+     "id": {
+      "gmHead": "Nenek sendirian di rumah",
+      "gmHello": "Halo, Nenek",
+      "gmSafe": "Saya aman",
+      "gmAlert": "Nenek minta tolong",
+      "gmAlertSub": "80 m dari sini · baterai 61%"
+     }
+    },
+    "friends": false
+   },
+   {
+    "k": "intro"
+   },
+   {
+    "k": "step",
+    "shot": "62c-aplikasi",
+    "tip": false,
+    "title": {
+     "en": "Switch on Simple mode",
+     "id": "Nyalakan Mode lansia"
+    },
+    "color": null,
+    "zoom": [
+     800,
+     900,
+     1.3,
+     0.05
+    ],
+    "taps": [
+     {
+      "x": 1010,
+      "y": 798,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "40-mode-lansia",
+    "tip": false,
+    "title": {
+     "en": "Need help? Hold SOS",
+     "id": "Butuh tolong? Tahan SOS"
+    },
+    "color": "sos",
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 523,
+      "at": 0.25,
+      "hold": 3,
+      "r": 160
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "40-mode-lansia",
+    "tip": false,
+    "title": {
+     "en": "Safe? Tap I'm safe",
+     "id": "Aman? Ketuk Saya aman"
+    },
+    "color": "green",
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 869,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "40-mode-lansia",
+    "tip": false,
+    "title": {
+     "en": "Want to talk? Hold the button",
+     "id": "Mau bicara? Tahan tombolnya"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 1183,
+      "at": 0.3,
+      "hold": 2,
+      "r": 140
+     }
+    ],
+    "notes": []
+   },
+   {
+    "k": "step",
+    "shot": "41-mode-lansia-ada-sos",
+    "tip": false,
+    "title": {
+     "en": "An SOS is impossible to miss",
+     "id": "SOS tidak mungkin terlewat"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 436,
+      "at": 0.3,
+      "text": {
+       "en": "Sari needs help",
+       "id": "Sari minta tolong"
+      },
+      "place": "below",
+      "color": "#fff",
+      "until": null
+     }
+    ]
+   },
+   {
+    "k": "recap"
+   },
+   {
+    "k": "close"
+   }
+  ]
+ }
+}
