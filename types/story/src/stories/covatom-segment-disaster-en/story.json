@@ -1,0 +1,63 @@
+{
+  "id": "covatom-segment-disaster-en",
+  "title": "Covatom guide · SOS in a disaster",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "captions": false,
+  "music": "_covatomsegment/bed.mp3",
+  "scenes": [
+    {
+      "narration": "An earthquake can strike at any time. After the shaking, the signal often goes too.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Calls don't connect, and messages don't send. But Covatom still works: no signal, no internet, no credit.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "A Covatom guide for residents: how to ask for help in a disaster.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Press and hold the red SOS button for three seconds, until the ring fills. A quick tap sends nothing.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "No time to tap the screen? With Covatom open, press a volume button five times. You get five seconds to cancel.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Every phone in your group with Covatom sounds an alarm right away, even with no signal at all.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "They see your name, how far away you are, which way to go, and how much battery you have left.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Your neighbour taps Guide me. The compass points straight at you, and the distance counts down.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Safe, need help, or injured? Share your status, so the group knows who to help first.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Once you're safe, tap Cancel SOS, so everyone knows you're fine.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Get ready today: install it on every phone in the family, try an SOS once in airplane mode, and agree on a meeting point.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Install Covatom now, while you still have signal, and ask your family to install it too. Every guide is at covatom dot com slash guides.",
+      "visual": "See the films.ts named in index.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "covatom-segment-blackout-id",
+  "title": "Panduan Covatom · Listrik mati dan tanpa sinyal",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "music": "_covatomsegment/bed.mp3",
+  "scenes": [
+    {
+      "narration": "Listrik padam berhari-hari, menara sinyal ikut mati. Baterai HP jadi barang paling berharga.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Panduan Covatom: tetap terhubung saat listrik padam dan sinyal hilang.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Pertama, hemat baterai. Di tab Darurat, nyalakan Mode hemat baterai. Chat dan SOS tetap jalan.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Mode bertahan hidup menyalakannya sendiri saat baterai tinggal sepuluh persen.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Untuk bicara dengan orang di dekatmu, pakai walkie-talkie. Tidak perlu sinyal.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Tahan tombol biru, bicara, lalu lepas. Semua anggota grup di dekatmu mendengar.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Pak RT bisa mengirim pengumuman. Pengumuman tersemat di atas chat, jadi tidak ada yang terlewat.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Dan kalau ada satu HP yang masih dapat internet, pesan semua orang bisa ikut dititipkan.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau ada satu HP yang masih punya internet, HP itu bisa jadi jembatan. Ketuk Mulai.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Dan panduan bencana bisa dibuka tanpa internet, termasuk cara aman saat listrik padam.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Saat listrik padam: hemat baterai sejak awal, walkie-talkie untuk yang dekat, dan satu HP berinternet jadi jembatan.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Pasang Covatom sekarang, selagi masih ada sinyal, dan ajak keluarga ikut memasang. Semua panduan ada di covatom titik com.",
+      "visual": "See the films.ts named in index.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

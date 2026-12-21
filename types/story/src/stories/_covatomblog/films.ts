@@ -5,7 +5,7 @@ import type { FC } from "react";
 import type { SceneProps } from "../../lib/Story";
 import { blackout, bridge, crowd, failed, far, finale, flood, group, home, layers, mesh, offmap, quake, rollcall, sos, ticks, trail, username, valley, walkie, type L } from "./scenes";
 
-const TEXT: Record<"en" | "id", L> = {
+export const TEXT: Record<"en" | "id", L> = {
   en: {
     day: "Saturday night", noSignal: "No signal", noSignalSmall: "no signal", contact: "Family", msg: "Are you safe?",
     sending: "sending", failed: "Not sent", noService: "No service", chip: "Phones linked",
@@ -53,7 +53,7 @@ const TEXT: Record<"en" | "id", L> = {
 };
 
 /** Names for a group of friends instead of a family. */
-const FRIENDS = { n1: "Rina", n2: "Budi", n3: "Dika", n4: "Sari" };
+export const FRIENDS = { n1: "Rina", n2: "Budi", n3: "Dika", n4: "Sari" };
 
 type Recipe = { scenes: ((L: L) => FC<SceneProps>)[]; text?: L; en?: L; id?: L };
 const FILMS: Record<string, Recipe> = {

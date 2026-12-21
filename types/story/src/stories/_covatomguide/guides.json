@@ -1,42 +1,22 @@
 {
  "install": {
   "color": null,
-  "shot": "7a-sambutan",
+  "shot": "95-sambutan-dan-nama",
   "title": {
    "en": "Install and first open",
    "id": "Pasang dan buka pertama"
   },
   "sub": {
-   "en": "Three short steps, then you are ready",
-   "id": "Tiga langkah singkat, lalu siap dipakai"
+   "en": "Three short screens, then a short tour",
+   "id": "Tiga layar singkat, lalu tur singkat"
   },
   "next": {
-   "en": "Create or join a group",
-   "id": "Buat atau gabung grup"
+   "en": "Pick a mode",
+   "id": "Pilih mode"
   },
   "steps": [
    {
-    "shot": "7a-sambutan",
-    "tip": false,
-    "title": {
-     "en": "Tap Start",
-     "id": "Ketuk Mulai"
-    },
-    "color": null,
-    "zoom": null,
-    "taps": [
-     {
-      "x": 590,
-      "y": 2303,
-      "at": 0.45,
-      "hold": 0,
-      "r": null
-     }
-    ],
-    "notes": []
-   },
-   {
-    "shot": "7-isi-nama-pertama-kali",
+    "shot": "95-sambutan-dan-nama",
     "tip": false,
     "title": {
      "en": "Your name and username",
@@ -47,80 +27,258 @@
     "taps": [
      {
       "x": 590,
-      "y": 861,
-      "at": 0.2,
+      "y": 1240,
+      "at": 0.25,
       "hold": 0,
       "r": null
      },
      {
       "x": 590,
-      "y": 1116,
+      "y": 1495,
       "at": 0.5,
       "hold": 0,
       "r": null
      },
      {
       "x": 590,
-      "y": 2417,
+      "y": 2415,
       "at": 0.85,
       "hold": 0,
       "r": null
      }
     ],
-    "notes": [
-     {
-      "x": 590,
-      "y": 790,
-      "at": 0.25,
-      "text": {
-       "en": "Your name",
-       "id": "Nama kamu"
-      },
-      "place": "above",
-      "color": null,
-      "until": 0.48
-     },
-     {
-      "x": 590,
-      "y": 1190,
-      "at": 0.52,
-      "text": {
-       "en": "@username",
-       "id": "@username"
-      },
-      "place": "below",
-      "color": null,
-      "until": null
-     }
-    ]
+    "notes": []
    },
    {
-    "shot": "7b-izin",
+    "shot": "96-pilih-mode",
     "tip": false,
     "title": {
-     "en": "Allow three permissions",
-     "id": "Beri tiga izin"
+     "en": "Pick a mode",
+     "id": "Pilih mode"
     },
     "color": null,
     "zoom": null,
     "taps": [
      {
-      "x": 990,
-      "y": 672,
+      "x": 590,
+      "y": 510,
       "at": 0.3,
       "hold": 0,
       "r": null
      },
      {
-      "x": 990,
-      "y": 951,
-      "at": 0.5,
+      "x": 590,
+      "y": 2418,
+      "at": 0.8,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "97-siapkan-semua-izin",
+    "tip": false,
+    "title": {
+     "en": "Set it all up",
+     "id": "Siapkan semua"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 588,
+      "y": 2298,
+      "at": 0.4,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "98-tur-pemakaian",
+    "tip": false,
+    "title": {
+     "en": "Follow the short tour",
+     "id": "Ikuti tur singkat"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 966,
+      "y": 978,
+      "at": 0.6,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   }
+  ]
+ },
+ "modes": {
+  "color": null,
+  "shot": "96-pilih-mode",
+  "title": {
+   "en": "Pick a mode",
+   "id": "Pilih mode"
+  },
+  "sub": {
+   "en": "Seven ways to use one app",
+   "id": "Tujuh cara memakai satu aplikasi"
+  },
+  "next": {
+   "en": "App tour and Cova",
+   "id": "Tur pemakaian dan Cova"
+  },
+  "steps": [
+   {
+    "shot": "103-profil-tur-dan-cadangan",
+    "tip": false,
+    "title": {
+     "en": "Open Profile, then Mode",
+     "id": "Buka Profil, lalu Mode pemakaian"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 573,
+      "y": 1134,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "96-pilih-mode",
+    "tip": false,
+    "title": {
+     "en": "Pick the one that fits",
+     "id": "Pilih yang paling pas"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 510,
+      "at": 0.25,
       "hold": 0,
       "r": null
      },
      {
-      "x": 990,
-      "y": 1234,
+      "x": 300,
+      "y": 795,
+      "at": 0.5,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "104-pilih-mode-peran",
+    "tip": false,
+    "title": {
+     "en": "Team modes ask for your role",
+     "id": "Mode tim menanyakan peranmu"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 380,
+      "y": 1725,
+      "at": 0.35,
+      "hold": 0,
+      "r": null
+     },
+     {
+      "x": 590,
+      "y": 2418,
+      "at": 0.8,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   }
+  ]
+ },
+ "tour": {
+  "color": null,
+  "shot": "98-tur-pemakaian",
+  "title": {
+   "en": "App tour and Cova",
+   "id": "Tur pemakaian dan Cova"
+  },
+  "sub": {
+   "en": "Learn by doing, nothing is sent",
+   "id": "Belajar sambil mencoba, tidak ada yang terkirim"
+  },
+  "next": {
+   "en": "Create or join a group",
+   "id": "Buat atau gabung grup"
+  },
+  "steps": [
+   {
+    "shot": "98-tur-pemakaian",
+    "tip": false,
+    "title": {
+     "en": "Follow the highlighted button",
+     "id": "Ikuti tombol yang disorot"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 966,
+      "y": 978,
+      "at": 0.6,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "100-cova-latihan",
+    "tip": false,
+    "title": {
+     "en": "Say hello to Cova",
+     "id": "Sapa Cova"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 590,
+      "y": 1200,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "101-cova-balas",
+    "tip": false,
+    "title": {
+     "en": "Send a message, then try Practice SOS",
+     "id": "Kirim pesan, lalu coba Latihan SOS"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 216,
+      "y": 2304,
       "at": 0.7,
       "hold": 0,
       "r": null
@@ -129,74 +287,44 @@
     "notes": []
    },
    {
-    "shot": "7c-ajak-1-orang",
+    "shot": "102-latihan-sos",
     "tip": false,
     "title": {
-     "en": "Invite one person",
-     "id": "Ajak 1 orang"
+     "en": "Hold for 3 seconds",
+     "id": "Tahan 3 detik"
     },
     "color": null,
     "zoom": null,
     "taps": [
      {
-      "x": 590,
-      "y": 2300,
-      "at": 0.65,
+      "x": 588,
+      "y": 2208,
+      "at": 0.3,
+      "hold": 3,
+      "r": 120
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "103-profil-tur-dan-cadangan",
+    "tip": false,
+    "title": {
+     "en": "Play the tour again any time",
+     "id": "Ulangi tur kapan saja"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 573,
+      "y": 1329,
+      "at": 0.45,
       "hold": 0,
       "r": null
      }
     ],
-    "notes": [
-     {
-      "x": 590,
-      "y": 1180,
-      "at": 0.3,
-      "text": {
-       "en": "Your @username",
-       "id": "@username kamu"
-      },
-      "place": "below",
-      "color": null,
-      "until": 0.62
-     }
-    ]
-   },
-   {
-    "shot": "6-layar-awal",
-    "tip": false,
-    "title": {
-     "en": "You are in",
-     "id": "Selesai"
-    },
-    "color": null,
-    "zoom": null,
-    "taps": [],
-    "notes": [
-     {
-      "x": 590,
-      "y": 510,
-      "at": 0.3,
-      "text": {
-       "en": "Your contact card",
-       "id": "Kartu kontakmu"
-      },
-      "place": "above",
-      "color": null,
-      "until": 0.6
-     },
-     {
-      "x": 590,
-      "y": 1280,
-      "at": 0.6,
-      "text": {
-       "en": "Add a friend",
-       "id": "Tambah teman"
-      },
-      "place": "above",
-      "color": null,
-      "until": null
-     }
-    ]
+    "notes": []
    }
   ]
  },
@@ -212,8 +340,8 @@
    "id": "HP di sekitar, sekali ketuk tersambung"
   },
   "next": {
-   "en": "Invite with a QR code",
-   "id": "Ajak lewat QR"
+   "en": "Connect phones over Wi‑Fi",
+   "id": "Sambung HP lewat Wi‑Fi"
   },
   "steps": [
    {
@@ -312,6 +440,89 @@
       "text": {
        "en": "4 people, 3 safe",
        "id": "4 orang, 3 aman"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   }
+  ]
+ },
+ "aware": {
+  "color": null,
+  "shot": "109-wifi-aware-hubungkan-hp",
+  "title": {
+   "en": "Connect phones over Wi‑Fi",
+   "id": "Sambung HP lewat Wi‑Fi"
+  },
+  "sub": {
+   "en": "No pop-up, your Wi-Fi stays on",
+   "id": "Tanpa popup, Wi-Fi tetap tersambung"
+  },
+  "next": {
+   "en": "Invite with a QR code",
+   "id": "Ajak lewat QR"
+  },
+  "steps": [
+   {
+    "shot": "109-wifi-aware-hubungkan-hp",
+    "tip": false,
+    "title": {
+     "en": "Find them on the radar",
+     "id": "Temukan di radar"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 940,
+      "y": 1800,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "110-wifi-aware-minta-sambung",
+    "tip": false,
+    "title": {
+     "en": "They accept in the app",
+     "id": "Mereka terima di aplikasi"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 819,
+      "y": 1470,
+      "at": 0.55,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "112-wifi-aware-chat-wifi",
+    "tip": false,
+    "title": {
+     "en": "Photos and walkie in a private chat",
+     "id": "Foto dan walkie di chat pribadi"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [],
+    "notes": [
+     {
+      "x": 590,
+      "y": 250,
+      "at": 0.3,
+      "text": {
+       "en": "Nearby over Wi‑Fi",
+       "id": "Di dekatmu lewat Wi‑Fi"
       },
       "place": "below",
       "color": null,
@@ -2685,8 +2896,8 @@
    "id": "Lebih awet dalam sekali cas"
   },
   "next": {
-   "en": "Get ready checklist",
-   "id": "Daftar Siap Siaga"
+   "en": "Contacts backup",
+   "id": "Cadangan kontak"
   },
   "steps": [
    {
@@ -2766,6 +2977,120 @@
      }
     ],
     "notes": []
+   }
+  ]
+ },
+ "backup": {
+  "color": null,
+  "shot": "103-profil-tur-dan-cadangan",
+  "title": {
+   "en": "Contacts backup",
+   "id": "Cadangan kontak"
+  },
+  "sub": {
+   "en": "For a reinstall or a new phone",
+   "id": "Untuk pasang ulang atau ganti HP"
+  },
+  "next": {
+   "en": "Get ready checklist",
+   "id": "Daftar Siap Siaga"
+  },
+  "steps": [
+   {
+    "shot": "103-profil-tur-dan-cadangan",
+    "tip": false,
+    "title": {
+     "en": "Open Profile, then Contacts backup",
+     "id": "Buka Profil, lalu Cadangan kontak"
+    },
+    "color": null,
+    "zoom": null,
+    "taps": [
+     {
+      "x": 573,
+      "y": 2109,
+      "at": 0.45,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": []
+   },
+   {
+    "shot": "103-profil-tur-dan-cadangan",
+    "tip": false,
+    "title": {
+     "en": "Make a backup file",
+     "id": "Buat file cadangan"
+    },
+    "color": null,
+    "zoom": [
+     590,
+     2109,
+     1.6,
+     0.05
+    ],
+    "taps": [
+     {
+      "x": 573,
+      "y": 2109,
+      "at": 0.3,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 2230,
+      "at": 0.45,
+      "text": {
+       "en": "Make a backup file, with a password",
+       "id": "Buat file cadangan, pakai kata sandi"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
+   },
+   {
+    "shot": "103-profil-tur-dan-cadangan",
+    "tip": false,
+    "title": {
+     "en": "Restore on the new phone",
+     "id": "Pulihkan di HP baru"
+    },
+    "color": null,
+    "zoom": [
+     590,
+     2109,
+     1.6,
+     0.05
+    ],
+    "taps": [
+     {
+      "x": 573,
+      "y": 2109,
+      "at": 0.3,
+      "hold": 0,
+      "r": null
+     }
+    ],
+    "notes": [
+     {
+      "x": 590,
+      "y": 2230,
+      "at": 0.45,
+      "text": {
+       "en": "Restore from a file",
+       "id": "Pulihkan dari file"
+      },
+      "place": "below",
+      "color": null,
+      "until": null
+     }
+    ]
    }
   ]
  },

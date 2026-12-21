@@ -1,0 +1,55 @@
+{
+  "id": "covatom-segment-hiking-id",
+  "title": "Panduan Covatom · Pendaki gunung",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "music": "_covatomsegment/bed.mp3",
+  "scenes": [
+    {
+      "narration": "Di jalur pendakian, sinyal hilang begitu masuk hutan. Kabut turun, dan rombongan bisa terpecah.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Panduan Covatom untuk pendaki: menjaga rombongan tetap utuh di gunung.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Pilih mode Pendakian, lalu peranmu. Ketua melihat status semua orang, dan pendaki mendapat satu tombol SOS besar.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Sebelum naik, selagi masih ada sinyal, unduh peta sekitar jalur.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Di jalur, ketua membuka Kompas, dan melihat jarak serta arah setiap pendaki.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Di setiap pos, lakukan absen. Yang belum menjawab langsung kelihatan.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Untuk perjalanan panjang, nyalakan mode hemat baterai sejak awal, supaya HP awet sampai turun.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Tertinggal atau cedera? Tahan SOS tiga detik. Ketua langsung tahu jarak dan arahmu.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Sebelum mendaki: unduh peta di bawah, absen di setiap pos, dan hemat baterai sejak awal.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Pasang Covatom sekarang, selagi masih ada sinyal, dan ajak keluarga ikut memasang. Semua panduan ada di covatom titik com.",
+      "visual": "See the films.ts named in index.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

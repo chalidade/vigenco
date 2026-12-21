@@ -1,0 +1,51 @@
+{
+  "id": "covatom-segment-seniors-en",
+  "title": "Covatom guide · Older people",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "captions": false,
+  "music": "_covatomsegment/bed.mp3",
+  "scenes": [
+    {
+      "narration": "Grandma lives on her own. One night the rain is heavy, and the water starts coming in. She only needs one button.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "A Covatom guide for older people: three big buttons, nothing to learn.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "A child or grandchild sets it up: open Profile, App, and switch on Simple mode.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Need help? Hold the big red button for three seconds. The whole family knows at once.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Safe? One tap on I'm safe, and the family can stop worrying.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Want to talk? Hold this button, like a walkie-talkie. Let go to listen.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "And when someone in the family needs help, it shows big and red at the top.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Set it up together: switch on simple mode, try each button once, and add them to the family group.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Install Covatom now, while you still have signal, and ask your family to install it too. Every guide is at covatom dot com slash guides.",
+      "visual": "See the films.ts named in index.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

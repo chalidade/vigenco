@@ -1,0 +1,51 @@
+{
+  "id": "covatom-segment-kids-en",
+  "title": "Covatom guide · Toddlers and young children",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "captions": false,
+  "music": "_covatomsegment/bed.mp3",
+  "scenes": [
+    {
+      "narration": "In a busy market, a small child can slip away from your hand in a few seconds.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "A Covatom guide for parents: looking after toddlers and young children in a crowd.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Clip a small Bluetooth tag, like an iTag, to your child's bag. Then open Emergency, Look after children.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Tap Add a tag, hold it near the phone, and give it your child's name.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Switch on Ring if it drifts away. Your phone rings as soon as the tag is out of reach.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Still not found? Mark it lost, and other phones with Covatom nearby help you look.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "With Find family, send what your child is wearing and where they were last seen.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Before you go out: a tag on your child's bag, Ring if it drifts away switched on, and remember what they are wearing.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Install Covatom now, while you still have signal, and ask your family to install it too. Every guide is at covatom dot com slash guides.",
+      "visual": "See the films.ts named in index.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

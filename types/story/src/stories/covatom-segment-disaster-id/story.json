@@ -1,0 +1,63 @@
+{
+  "id": "covatom-segment-disaster-id",
+  "title": "Panduan Covatom · SOS saat bencana",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "music": "_covatomsegment/bed.mp3",
+  "scenes": [
+    {
+      "narration": "Gempa bisa datang kapan saja. Setelah guncangan, sinyal sering ikut hilang.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Telepon tidak tersambung, pesan tidak terkirim. Tapi Covatom tetap jalan: tanpa sinyal, tanpa internet, tanpa pulsa.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Panduan Covatom untuk warga: cara minta tolong saat bencana.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Tekan dan tahan tombol merah SOS selama tiga detik, sampai lingkarannya penuh. Ketuk sebentar tidak mengirim apa pun.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Tidak sempat menyentuh layar? Saat Covatom terbuka, tekan tombol volume lima kali. Masih ada lima detik untuk batal.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Semua HP di grup yang memasang Covatom langsung berbunyi alarm, walau tidak ada sinyal sama sekali.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Mereka melihat nama kamu, jaraknya, arahnya, dan sisa baterai HP kamu.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Tetangga ketuk Arahkan. Kompas menunjuk langsung ke kamu, dan jaraknya terus berkurang.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Aman, butuh bantuan, atau terluka? Bagikan statusmu, supaya grup tahu siapa yang ditolong duluan.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau sudah aman, ketuk Batalkan SOS, supaya semua tahu kamu baik-baik saja.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Siapkan dari sekarang: pasang di semua HP keluarga, coba SOS sekali dalam mode pesawat, dan sepakati titik kumpul.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Pasang Covatom sekarang, selagi masih ada sinyal, dan ajak keluarga ikut memasang. Semua panduan ada di covatom titik com.",
+      "visual": "See the films.ts named in index.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

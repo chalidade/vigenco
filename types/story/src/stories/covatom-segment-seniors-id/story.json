@@ -1,0 +1,51 @@
+{
+  "id": "covatom-segment-seniors-id",
+  "title": "Panduan Covatom · Lansia",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "music": "_covatomsegment/bed.mp3",
+  "scenes": [
+    {
+      "narration": "Nenek tinggal sendiri. Malam itu hujan deras, dan air mulai masuk rumah. Nenek cukup menekan satu tombol.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Panduan Covatom untuk lansia: tiga tombol besar, tanpa perlu belajar.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Anak atau cucu yang menyiapkan: buka Profil, Aplikasi, lalu nyalakan Mode lansia.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Butuh tolong? Tahan tombol merah besar selama tiga detik. Seluruh keluarga langsung tahu.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Sudah aman? Sekali ketuk Saya aman, keluarga pun tenang.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Mau bicara? Tahan tombol ini, seperti walkie-talkie. Lepas untuk mendengar.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Dan kalau ada keluarga yang minta tolong, tampil besar berwarna merah di atas.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Siapkan bersama: nyalakan mode lansia, coba setiap tombol sekali, dan masukkan ke grup keluarga.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Pasang Covatom sekarang, selagi masih ada sinyal, dan ajak keluarga ikut memasang. Semua panduan ada di covatom titik com.",
+      "visual": "See the films.ts named in index.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

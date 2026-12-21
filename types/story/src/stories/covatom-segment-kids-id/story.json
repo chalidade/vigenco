@@ -1,0 +1,51 @@
+{
+  "id": "covatom-segment-kids-id",
+  "title": "Panduan Covatom · Balita dan anak kecil",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "captions": false,
+  "music": "_covatomsegment/bed.mp3",
+  "scenes": [
+    {
+      "narration": "Di pasar yang ramai, anak kecil bisa terlepas dari gandengan hanya dalam beberapa detik.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Panduan Covatom untuk orang tua: menjaga balita dan anak kecil di keramaian.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Pasang gantungan Bluetooth kecil, seperti iTag, di tas anak. Lalu buka Darurat, Jaga anak dan lansia.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Ketuk Tambah gantungan, dekatkan ke HP, lalu beri nama anak.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Nyalakan Bunyikan kalau menjauh. HP langsung berbunyi saat gantungan di luar jangkauan.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Belum ketemu? Tandai hilang, dan HP lain yang memasang Covatom di sekitar ikut membantu mencari.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Lewat Cari keluarga, kirim baju yang dipakai anak dan di mana terakhir terlihat.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Sebelum keluar rumah: gantungan di tas anak, Bunyikan kalau menjauh dinyalakan, dan ingat baju yang dipakai anak.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Pasang Covatom sekarang, selagi masih ada sinyal, dan ajak keluarga ikut memasang. Semua panduan ada di covatom titik com.",
+      "visual": "See the films.ts named in index.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

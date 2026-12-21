@@ -1,0 +1,63 @@
+{
+  "id": "covatom-segment-blackout-en",
+  "title": "Covatom guide · Power cut and no signal",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "captions": false,
+  "music": "_covatomsegment/bed.mp3",
+  "scenes": [
+    {
+      "narration": "The power is out for days, and the phone towers go quiet too. Your battery becomes the most precious thing you have.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "A Covatom guide: staying in touch when the power and the signal are gone.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "First, save your battery. On the Emergency tab, switch on Battery saver. Chat and SOS keep working.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Survival mode turns it on by itself when the battery reaches ten percent.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "To talk to people close by, use the walkie-talkie. No signal needed.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Hold the blue button, talk, then let go. Everyone in the group nearby hears you.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "The head of the street can post an announcement. It stays pinned above the chat, so nobody misses it.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "And when one phone still has internet, everyone's messages can ride along with it.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "If one phone still has internet, it can become the bridge. Tap Start.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "And the guides open with no internet, including what to do safely in a power cut.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "When the power goes: battery saver from the start, the walkie-talkie for people nearby, and one phone with internet as the bridge.",
+      "visual": "See the films.ts named in index.ts for the scene used here."
+    },
+    {
+      "narration": "Install Covatom now, while you still have signal, and ask your family to install it too. Every guide is at covatom dot com slash guides.",
+      "visual": "See the films.ts named in index.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}
