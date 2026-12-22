@@ -1,0 +1,70 @@
+{
+ "id": "covatom-umroh-giliranku",
+ "title": "Covatom · Giliranku (narasi)",
+ "width": 1080,
+ "height": 1920,
+ "engine": "elevenlabs",
+ "voice": "gmnazjXOFoOcWA59sd5m",
+ "language": "id",
+ "voiceSettings": {
+  "stability": 0.38,
+  "similarity_boost": 0.8,
+  "style": 0.35,
+  "use_speaker_boost": true
+ },
+ "pause": 1.0,
+ "scenes": [
+  {
+   "narration": "Ibu hilang.",
+   "visual": "Narration only. The picture is a three.js film cut to this voice."
+  },
+  {
+   "narration": "Di antara jutaan orang.",
+   "visual": "Narration only. The picture is a three.js film cut to this voice."
+  },
+  {
+   "narration": "Dulu, waktu umurku lima tahun, aku yang hilang. Di pasar.",
+   "visual": "Narration only. The picture is a three.js film cut to this voice."
+  },
+  {
+   "narration": "Ibu berlari mencariku. Sandalnya putus, dan Ibu tidak peduli.",
+   "visual": "Narration only. The picture is a three.js film cut to this voice."
+  },
+  {
+   "narration": "Sejak hari itu, Ibu tidak pernah melepas tanganku.",
+   "visual": "Narration only. The picture is a three.js film cut to this voice."
+  },
+  {
+   "narration": "Sekarang, Ibu yang sendirian.",
+   "visual": "Narration only. The picture is a three.js film cut to this voice."
+  },
+  {
+   "narration": "Dan aku, delapan ribu kilometer jauhnya. Aku tidak bisa berlari mencarinya.",
+   "visual": "Narration only. The picture is a three.js film cut to this voice."
+  },
+  {
+   "narration": "Tapi sebelum Ibu berangkat, aku sempat mengajarinya satu hal. Kalau tersesat, tekan ini, Bu.",
+   "visual": "Narration only. The picture is a three.js film cut to this voice."
+  },
+  {
+   "narration": "Tanpa sinyal. Tanpa kuota. Kabarnya sampai ke mutowif.",
+   "visual": "Narration only. The picture is a three.js film cut to this voice."
+  },
+  {
+   "narration": "Dan ada yang datang, menggenggam tangannya.",
+   "visual": "Narration only. The picture is a three.js film cut to this voice."
+  },
+  {
+   "narration": "Dulu, Ibu yang tidak pernah melepas tanganku.",
+   "visual": "Narration only. The picture is a three.js film cut to this voice."
+  },
+  {
+   "narration": "Sekarang, giliranku.",
+   "visual": "Narration only. The picture is a three.js film cut to this voice."
+  },
+  {
+   "narration": "Covatom. Pasang di HP ibumu, sebelum beliau berangkat.",
+   "visual": "Narration only. The picture is a three.js film cut to this voice."
+  }
+ ]
+}
