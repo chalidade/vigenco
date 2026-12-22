@@ -1,0 +1,74 @@
+{
+ "id": "covatom-umroh-ibu-tag",
+ "title": "Covatom · Ibu dan tanda kecil (narasi)",
+ "width": 1080,
+ "height": 1920,
+ "engine": "elevenlabs",
+ "voice": "gmnazjXOFoOcWA59sd5m",
+ "language": "id",
+ "voiceSettings": {
+  "stability": 0.38,
+  "similarity_boost": 0.8,
+  "style": 0.35,
+  "use_speaker_boost": true
+ },
+ "pause": 1.0,
+ "scenes": [
+  {
+   "narration": "Malam ini, ibuku hilang. Di antara jutaan orang.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Ibu tidak bisa pakai HP. Nama hotelnya saja, Ibu lupa.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Dulu, waktu aku kecil, aku juga pernah hilang. Di pasar.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Ibu mencariku sampai suaranya habis. Waktu ketemu, Ibu cuma bilang: Ibu di sini, Nak.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Sekarang, Ibu yang sendirian. Dan aku, delapan ribu kilometer jauhnya.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Tapi waktu Ibu baru tiba, mutowif mengalungkan tanda kecil ini.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Kalau terpisah, tekan ini ya, Bu. Nanti saya yang datang.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Malam itu, Ibu menekannya.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Di HP mutowif, nama Ibu muncul.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Dan beliau benar-benar datang.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Kami di sini, Bu.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Ibu cuma berpesan satu hal. Anakku, jangan sampai khawatir, ya.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Pak Ustaz, terima kasih. Sudah menjaga ibuku, seperti menjaga ibu sendiri.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Covatom. Karena setiap jamaah, adalah ibu seseorang.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  }
+ ]
+}
