@@ -1,0 +1,82 @@
+{
+ "id": "covatom-umroh-ibu-jam",
+ "title": "Covatom · Ibu dan detak jantungnya (narasi)",
+ "width": 1080,
+ "height": 1920,
+ "engine": "elevenlabs",
+ "voice": "gmnazjXOFoOcWA59sd5m",
+ "language": "id",
+ "voiceSettings": {
+  "stability": 0.38,
+  "similarity_boost": 0.8,
+  "style": 0.35,
+  "use_speaker_boost": true
+ },
+ "pause": 1.0,
+ "scenes": [
+  {
+   "narration": "Ini detak jantung ibuku. Malam ini, dia tersesat.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Dulu, sebelum aku lahir, Ibu yang mendengarkan detak jantungku.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Setiap malam. Memastikan, aku baik-baik saja.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Sekarang, Ibu umroh. Sebelum berangkat, aku pasangkan jam ini.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "HP-nya cukup di dalam tas. Ibu tidak perlu menekan apa-apa.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Dari Indonesia, aku bisa melihat detak jantungnya. Juga oksigennya.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Sampai malam itu. Mutowif mengabari: Ibu terpisah dari rombongan.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Aku minta jamnya mengukur. Seratus delapan belas.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Ibu ketakutan. Dan aku, tidak bisa memeluknya.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Tapi aku bisa mencari HP Ibu, dari sini. Lokasinya, aku kirim ke mutowif.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Dan beliau, langsung berlari.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Bu Aminah. Kami di sini, Bu.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Pelan-pelan, detaknya tenang lagi.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Detakku juga.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Dulu, Ibu yang menjaga detak jantungku. Sekarang, giliranku.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Covatom. Sejauh apa pun, detaknya tetap terasa dekat.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  }
+ ]
+}
