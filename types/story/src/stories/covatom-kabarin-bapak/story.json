@@ -1,0 +1,82 @@
+{
+ "id": "covatom-kabarin-bapak",
+ "title": "Covatom · Kabarin kalau sudah sampai (narasi)",
+ "width": 1080,
+ "height": 1920,
+ "engine": "elevenlabs",
+ "voice": "gmnazjXOFoOcWA59sd5m",
+ "language": "id",
+ "voiceSettings": {
+  "stability": 0.38,
+  "similarity_boost": 0.8,
+  "style": 0.35,
+  "use_speaker_boost": true
+ },
+ "pause": 1.0,
+ "scenes": [
+  {
+   "narration": "Bapakku tidak pernah bilang sayang.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Dia cuma bilang: kabarin, kalau sudah sampai.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Setiap malam, lampu teras tidak dia matikan. Sebelum anaknya sampai.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Dan aku, sering lupa ngabarin.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Bapak tidak pernah marah. Dia cuma menunggu. Sampai tertidur di kursi.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Ternyata, sayang itu jarang diucapkan. Kalimatnya lain.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Jangan jauh-jauh dari Ibu, ya.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Mati lampu. Kamu nggak apa-apa, kan?",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Nenek sudah istirahat?",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Kalimat-kalimat kecil itu, sekarang ada yang bantu jaga.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Malam ini, aku lupa lagi. Tapi kali ini, Bapak bisa lihat, aku sudah sampai.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Dan untuk pertama kalinya, lampu teras itu padam lebih awal.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Lalu aku tulis, kalimat yang tidak pernah berani aku ucapkan.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Sudah sampai, Pak. Aku sayang Bapak.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Bapak lama sekali mengetik. Lalu dia balas: Iya. Jangan lupa makan.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Covatom. Kabar kecil, untuk orang yang kamu sayang.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  }
+ ]
+}
