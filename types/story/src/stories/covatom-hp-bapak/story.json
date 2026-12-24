@@ -1,0 +1,71 @@
+{
+ "id": "covatom-hp-bapak",
+ "title": "Covatom · HP Bapak yang hilang (narasi)",
+ "width": 1080,
+ "height": 1920,
+ "engine": "elevenlabs",
+ "voice": "gmnazjXOFoOcWA59sd5m",
+ "language": "id",
+ "voiceSettings": {
+  "stability": 0.38,
+  "similarity_boost": 0.8,
+  "style": 0.35,
+  "use_speaker_boost": true
+ },
+ "pause": 1.0,
+ "scenes": [
+  {
+   "narration": "Bapakku tidak pernah menangis. Sampai HP bututnya hilang.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Kubilang: sudah, Pak. Nanti kubelikan yang baru.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Bapak menggeleng. Di situ, ada suara Ibumu.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Ibu sudah pergi dua tahun lalu. Yang tersisa, cuma satu rekaman suara.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Untung, dulu Bapak pernah mengizinkan aku mencari HP-nya, lewat Covatom.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Ketemu. Satu koma dua kilometer. Baterainya, tinggal enam persen.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Setiap pagi, Bapak pamit ke pasar. Tapi titik itu, bukan di pasar.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Itu, makam Ibu.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Kutekan: bunyikan.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Ternyata, setiap pagi Bapak ke sini. Cuma untuk memutar suara itu.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Pak... pulangnya jangan malam-malam, ya. Ibu tunggu di rumah.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice.",
+   "voice": "I7sakys8pBZ1Z5f0UhT9"
+  },
+  {
+   "narration": "HP bisa dibeli lagi. Suara Ibu, tidak.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  },
+  {
+   "narration": "Covatom. Karena yang hilang, kadang bukan cuma HP.",
+   "visual": "Narration only. The picture is a Blender film cut to this voice."
+  }
+ ]
+}

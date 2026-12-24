@@ -45,12 +45,13 @@ const ENGINES = {
     return {
       key: [story.voice, model, settings],
       async say(text, i) {
-        const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${story.voice}/with-timestamps?output_format=mp3_44100_128`, {
+        const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${scenes[i].voice ?? story.voice}/with-timestamps?output_format=mp3_44100_128`, {
           method: "POST",
           headers: { "xi-api-key": apiKey, "content-type": "application/json" },
-          // neighbouring narration keeps the intonation continuous across scene files
+          // neighbouring narration keeps the intonation continuous across scene files; a scene with its own
+          // "voice" is another person speaking, so it stands alone
           body: JSON.stringify({ text, model_id: model, voice_settings: settings, language_code: story.language,
-            previous_text: scenes[i - 1]?.narration, next_text: scenes[i + 1]?.narration }),
+            ...(scenes[i].voice ? {} : { previous_text: scenes[i - 1]?.narration, next_text: scenes[i + 1]?.narration }) }),
         });
         if (!res.ok) throw new Error(`ElevenLabs ${res.status}: ${await res.text()}`);
         const { audio_base64, alignment: a } = await res.json();
@@ -81,7 +82,7 @@ const scenes = [];
 for (const [i, scene] of story.scenes.entries()) {
   const name = `scene-${String(i + 1).padStart(2, "0")}.mp3`;
   tts ??= await ENGINES[engine]();
-  const key = crypto.createHash("sha1").update(JSON.stringify([engine, tts.key, scene.narration])).digest("hex");
+  const key = crypto.createHash("sha1").update(JSON.stringify([engine, tts.key, scene.narration, ...(scene.voice ? [scene.voice] : [])])).digest("hex");
   let words = prev[i]?.key === key && fs.existsSync(path.join(outDir, name)) ? prev[i].words : null;
   const cached = !!words;
   if (!words) {
