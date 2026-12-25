@@ -927,7 +927,7 @@ export const snow = (L: L): FC<SceneProps> => ({ frames }) => {
   const f = useCurrentFrame(), T = useT(frames);
   const tLost = T(0.3), tLink = T(0.58);
   const bars = Math.round(4 - tween(f, T(0.08), tLost, 0, 4));
-  const skiers = [{ x: 260, y: 1060 }, { x: 600, y: 1260 }, { x: 860, y: 1480 }];
+  const skiers = [{ x: 260, y: 980 }, { x: 600, y: 1160 }, { x: 860, y: 1340 }];
   return (
     <Canvas>
       <Sky id="sn1" top="#0b1433" bottom="#2a3b72" />
@@ -953,7 +953,7 @@ export const snow = (L: L): FC<SceneProps> => ({ frames }) => {
         </g>
       ))}
       <defs><linearGradient id="snFoot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#0b1433" stopOpacity={0} /><stop offset="0.35" stopColor="#0b1433" stopOpacity={0.85} /><stop offset="1" stopColor="#0b1433" stopOpacity={1} /></linearGradient></defs>
-      <rect y={1540} width={W} height={H - 1540} fill="url(#snFoot)" />
+      <rect y={1400} width={W} height={H - 1400} fill="url(#snFoot)" />
       <g transform="translate(700 220)">
         <rect x={-150} y={-60} width={300} height={90} rx={45} fill="#141d45" stroke={bars === 0 ? C.sos : "#3a4a80"} strokeWidth={4} />
         <Bars x={-110} y={0} n={bars} color={bars === 0 ? C.sos : "#fff"} s={1.3} />
