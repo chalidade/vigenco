@@ -952,6 +952,8 @@ export const snow = (L: L): FC<SceneProps> => ({ frames }) => {
           <Person x={h.x} y={h.y} s={0.55} {...PEOPLE[i]} phase={i * 23} lift={tween(f, tLink - 20 + i * 6, tLink + i * 6, 0.2, 0.9)} mood={f > tLink ? "happy" : "worried"} />
         </g>
       ))}
+      <defs><linearGradient id="snFoot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#0b1433" stopOpacity={0} /><stop offset="0.35" stopColor="#0b1433" stopOpacity={0.85} /><stop offset="1" stopColor="#0b1433" stopOpacity={1} /></linearGradient></defs>
+      <rect y={1540} width={W} height={H - 1540} fill="url(#snFoot)" />
       <g transform="translate(700 220)">
         <rect x={-150} y={-60} width={300} height={90} rx={45} fill="#141d45" stroke={bars === 0 ? C.sos : "#3a4a80"} strokeWidth={4} />
         <Bars x={-110} y={0} n={bars} color={bars === 0 ? C.sos : "#fff"} s={1.3} />
