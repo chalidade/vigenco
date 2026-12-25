@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-abroad-id",
+  "title": "Covatom · Ke luar negeri tanpa SIM lokal",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Di luar negeri tanpa SIM lokal, kamu cuma online kalau ada Wi-Fi.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Dengan Wi-Fi hotel, Covatom menyampaikan pesan ke keluarga di rumah lewat relay terbuka, terkunci dari ujung ke ujung.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tambahkan mereka lewat username atau QR. Tidak perlu nomor HP.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di jalan, rombongan tetap tersambung dari HP ke HP. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

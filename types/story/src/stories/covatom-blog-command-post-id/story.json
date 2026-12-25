@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-command-post-id",
+  "title": "Covatom · Cara posko berkoordinasi saat jaringan mati",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Gempa sudah lewat, jaringan ikut hilang. Warga berdatangan ke posko dengan banyak pertanyaan.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom menyambungkan posko dan tim di lapangan, lewat HP, Bluetooth, dan LoRa.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Satu papan pengumuman, laptop yang ikut lewat browser, dan daftar orang hilang.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Laporan per RT menunjukkan siapa yang aman dan siapa yang belum kabar.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

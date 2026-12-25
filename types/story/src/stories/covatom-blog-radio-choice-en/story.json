@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-radio-choice-en",
+  "title": "Covatom · Bluetooth, Wi-Fi or LoRa: which one when",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Wi-Fi carries voice and photos, fifty to a hundred metres. Bluetooth passes short texts and SOS along, phone to phone. LoRa radios reach several kilometres.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom picks the path by itself, so a crowd of phones becomes one network.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "For a post and teams kilometres apart, add a LoRa device.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

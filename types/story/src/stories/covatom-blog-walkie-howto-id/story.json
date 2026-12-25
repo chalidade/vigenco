@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-walkie-howto-id",
+  "title": "Covatom · Walkie-talkie tanpa internet",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Rombongan berpencar, dan sinyal hilang.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "HP yang pakai Covatom tersambung langsung lewat Wi-Fi. Tahan tombol hijau, bicara, lepas, dan semua yang dekat langsung dengar. Kontak jauh juga bisa dengar lewat internet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Tanpa pulsa, tanpa BTS, tanpa bawa HT. Cukup bikin grup sebelum berangkat.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

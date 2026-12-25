@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-ferry-id",
+  "title": "Covatom · Tetap terhubung di kapal laut",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Kapal menjauh dari pantai, sinyal pun habis.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di atas kapal, HP yang pakai Covatom tetap tersambung lewat Wi-Fi dan Bluetooth, tanpa perlu internet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Cari keluarga di dek, tentukan titik kumpul, dan absen sebentar sebelum turun.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-ski-group-en",
+  "title": "Covatom · Finding your group on the mountain",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Halfway down the mountain, your friends are gone, and so is the signal.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "With Covatom, phones on the slope link to each other directly, no network needed.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Chat, a meeting point at the lift, and a compass to each friend.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "If someone falls, one SOS reaches the whole group. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-radio-choice-id",
+  "title": "Covatom · Bluetooth, Wi-Fi, atau LoRa: kapan pakai yang mana",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Wi-Fi membawa suara dan foto, lima puluh sampai seratus meter. Bluetooth mengestafetkan pesan singkat dan SOS dari HP ke HP. Radio LoRa menjangkau beberapa kilometer.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom memilih jalurnya sendiri, jadi HP-HP yang berdekatan menjadi satu jaringan.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau posko dan tim terpisah berkilo-kilometer, tambahkan perangkat LoRa.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}
