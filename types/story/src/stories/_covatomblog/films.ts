@@ -3,7 +3,7 @@
 // and builds its scenes here, so both languages share the same pictures.
 import type { FC } from "react";
 import type { SceneProps } from "../../lib/Story";
-import { blackout, bridge, crowd, failed, far, finale, flood, group, home, layers, mesh, offmap, quake, rollcall, sos, ticks, trail, username, valley, walkie, type L } from "./scenes";
+import { blackout, bridge, crowd, failed, far, finale, flood, group, home, layers, mesh, offmap, quake, rollcall, sea, snow, battery, sos, ticks, trail, username, valley, walkie, type L } from "./scenes";
 
 export const TEXT: Record<"en" | "id", L> = {
   en: {
@@ -90,6 +90,22 @@ const FILMS: Record<string, Recipe> = {
   "sar-volunteers": { scenes: [quake, valley, rollcall, sos, finale],
     en: { title1: "Team check-in", n1: "Team 1", n2: "Team 2", n3: "Team 3", n4: "Team 4", hurt: "Casualties", noAnswer: "No word" },
     id: { title1: "Lapor tim", n1: "Tim 1", n2: "Tim 2", n3: "Tim 3", n4: "Tim 4", hurt: "Ada korban", noAnswer: "Belum kabar" } },
+  "walkie-howto": { scenes: [trail, walkie, (L) => group({ ...L, title: L.gtitle }), finale], text: FRIENDS },
+  "radio-choice": { scenes: [layers, mesh, valley, finale] },
+  "command-post": { scenes: [quake, valley, home, rollcall, finale],
+    en: { title: "At the post", i1: "One announcement board", i2: "Check-in by area", i3: "Laptop joins by browser", i4: "Missing people list",
+      title1: "Area check-in", n1: "Block A", n2: "Block B", n3: "Block C", n4: "Block D", hurt: "Need help", noAnswer: "No word" },
+    id: { title: "Di posko", i1: "Satu papan pengumuman", i2: "Lapor per RT", i3: "Laptop lewat browser", i4: "Daftar orang hilang",
+      title1: "Lapor per RT", n1: "RT 01", n2: "RT 02", n3: "RT 03", n4: "RT 04", hurt: "Butuh bantuan", noAnswer: "Belum kabar" } },
+  "ski-group": { scenes: [snow, (L) => group({ ...L, title: L.gtitle }), sos, finale], text: FRIENDS,
+    en: { gtitle: "Ski group" }, id: { gtitle: "Grup Ski" } },
+  ferry: { scenes: [sea, (L) => group({ ...L, title: L.gtitle }), rollcall, finale], text: FRIENDS,
+    en: { seaLine: "Out at sea, still talking", gtitle: "Ferry group" }, id: { seaLine: "Di tengah laut, tetap ngobrol", gtitle: "Grup Kapal" } },
+  abroad: { scenes: [far, username, (L) => group({ ...L, title: L.gtitle }), finale], text: FRIENDS,
+    en: { cityA: "Abroad", cityB: "Home", gtitle: "Trip group" }, id: { cityA: "Luar negeri", cityB: "Rumah", gtitle: "Grup Jalan-jalan" } },
+  "battery-days": { scenes: [blackout, battery, sos, finale],
+    en: { btHead: "Make it last", bt1: "Battery saver", bt2: "Screen dimmed", bt3: "Other apps closed", d1: "Day 1", d2: "Day 2", d3: "Day 3" },
+    id: { btHead: "Bikin awet", bt1: "Mode hemat baterai", bt2: "Layar diredupkan", bt3: "App lain ditutup", d1: "Hari 1", d2: "Hari 2", d3: "Hari 3" } },
 };
 
 export const build = (key: string, lang: "en" | "id"): FC<SceneProps>[] => {

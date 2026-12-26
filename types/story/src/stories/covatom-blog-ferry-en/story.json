@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-ferry-en",
+  "title": "Covatom · Messaging on ships and ferries",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "The ship leaves the coast, and the bars drop to zero.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "On board, Covatom phones still link to each other over Wi-Fi and Bluetooth, without buying a Wi-Fi package.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Find your family on deck, set a meeting point, and run a quick roll call before landing.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

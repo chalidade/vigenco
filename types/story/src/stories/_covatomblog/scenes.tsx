@@ -919,3 +919,134 @@ export const offmap = (L: L): FC<SceneProps> => ({ frames }) => {
     </Canvas>
   );
 };
+
+// ---------------------------------------------------------------- added for the travel and battery posts (week of 29 Dec)
+
+/** A snowy slope at dusk: skiers spread down the mountain, the bars drop, their phones link up. */
+export const snow = (L: L): FC<SceneProps> => ({ frames }) => {
+  const f = useCurrentFrame(), T = useT(frames);
+  const tLost = T(0.3), tLink = T(0.58);
+  const bars = Math.round(4 - tween(f, T(0.08), tLost, 0, 4));
+  const skiers = [{ x: 260, y: 980 }, { x: 600, y: 1160 }, { x: 860, y: 1340 }];
+  return (
+    <Canvas>
+      <Sky id="sn1" top="#0b1433" bottom="#2a3b72" />
+      <Stars opacity={0.6} n={40} maxY={0.3} />
+      <path d="M0 900 L260 560 L470 760 L700 480 L1080 860 V1920 H0Z" fill="#33467e" />
+      <path d="M200 640 L260 560 L330 650 Z M640 560 L700 480 L770 570 Z" fill="#e8eefa" opacity={0.9} />
+      <path d="M0 980 Q540 820 1080 1060 V1920 H0Z" fill="#c9d6f2" />
+      <path d="M0 1240 Q600 1100 1080 1380 V1920 H0Z" fill="#dfe7f8" />
+      {Array.from({ length: 50 }, (_, i) => {
+        const x = (rand(i) * 1180 + wave(f, 20, 90, i * 7)) % 1100, y = ((rand(i + 50) * H + f * 6) % (H + 100)) - 50;
+        return <circle key={i} cx={x} cy={y} r={3 + rand(i + 9) * 4} fill="#fff" opacity={0.55} />;
+      })}
+      {[[120, 1150], [980, 1260], [1010, 1350]].map(([x, y], i) => (
+        <path key={i} d={`M${x} ${y - 200} l-60 150 h120Z M${x} ${y - 270} l-48 110 h96Z`} fill="#1d3a46" />
+      ))}
+      {[[0, 1], [1, 2]].map(([a, b], i) => (
+        <Link key={i} a={[skiers[a].x, skiers[a].y - 240]} b={[skiers[b].x, skiers[b].y - 240]} p={tween(f, tLink + i * 8, tLink + i * 8 + 18, 0, 1)} width={6} spark={(f + i * 20) / 36} />
+      ))}
+      {skiers.map((h, i) => (
+        <g key={i}>
+          <line x1={h.x - 90} y1={h.y + 6} x2={h.x + 90} y2={h.y + 26} stroke="#2b3566" strokeWidth={10} strokeLinecap="round" />
+          <Person x={h.x} y={h.y} s={0.55} {...PEOPLE[i]} phase={i * 23} lift={tween(f, tLink - 20 + i * 6, tLink + i * 6, 0.2, 0.9)} mood={f > tLink ? "happy" : "worried"} />
+        </g>
+      ))}
+      <defs><linearGradient id="snFoot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#0b1433" stopOpacity={0} /><stop offset="0.35" stopColor="#0b1433" stopOpacity={0.85} /><stop offset="1" stopColor="#0b1433" stopOpacity={1} /></linearGradient></defs>
+      <rect y={1400} width={W} height={H - 1400} fill="url(#snFoot)" />
+      <g transform="translate(700 220)">
+        <rect x={-150} y={-60} width={300} height={90} rx={45} fill="#141d45" stroke={bars === 0 ? C.sos : "#3a4a80"} strokeWidth={4} />
+        <Bars x={-110} y={0} n={bars} color={bars === 0 ? C.sos : "#fff"} s={1.3} />
+        <Txt x={30} y={6} size={32} color={bars === 0 ? C.sos : "#fff"}>{bars === 0 ? L.noService : "4G"}</Txt>
+      </g>
+      <Chip x={300} y={220} p={pop(f, tLink + 10)} label={L.chip} color={C.teal} w={420} size={40} dark />
+    </Canvas>
+  );
+};
+
+/** A ferry at night far from shore: the coast's towers fade behind, the passengers' phones link across the deck. */
+export const sea = (L: L): FC<SceneProps> => ({ frames }) => {
+  const f = useCurrentFrame(), T = useT(frames);
+  const tFade = T(0.12), tLost = T(0.38), tLink = T(0.6);
+  const bars = Math.round(4 - tween(f, tFade, tLost, 0, 4));
+  const shore = tween(f, 0, T(0.5), 0, 260);
+  const bob = wave(f, 8, 70);
+  const pax: [number, number][] = [[330, 1150], [560, 1150], [790, 1150]];
+  return (
+    <Canvas>
+      <Sky id="se1" top="#060b22" bottom="#1a2a5c" />
+      <Stars opacity={0.8} n={70} maxY={0.42} />
+      <circle cx={220} cy={360} r={60} fill="#e8eefa" opacity={0.85} />
+      <g transform={`translate(${-shore} 0)`} opacity={1 - tween(f, tFade, tLost, 0, 0.8)}>
+        <path d="M-40 1010 L60 960 L180 990 L300 950 L380 1010Z" fill="#141d3d" />
+        <Tower x={180} y={980} s={0.5} cross={tween(f, tLost - 10, tLost, 0, 1)} />
+      </g>
+      <rect y={1010} width={W} height={H} fill="#10204a" />
+      {Array.from({ length: 12 }, (_, i) => (
+        <path key={i} d={`M${(i * 97 + f * 2) % 1180 - 50} ${1060 + (i % 4) * 90} q30 -12 60 0`} stroke="#5f7fc0" strokeWidth={4} fill="none" opacity={0.4} />
+      ))}
+      <g transform={`translate(0 ${bob})`}>
+        <path d="M150 1200 H930 L860 1330 H220Z" fill="#e8eefa" />
+        <rect x={200} y={1170} width={680} height={30} fill="#c9d6f2" />
+        <rect x={260} y={1000} width={560} height={170} rx={12} fill="#d6def2" />
+        {[0, 1, 2, 3, 4, 5].map((i) => <rect key={i} x={290 + i * 88} y={1030} width={56} height={44} rx={8} fill="#ffd36b" opacity={0.75} />)}
+        <rect x={600} y={900} width={60} height={100} fill="#c0463a" />
+        <rect x={200} y={1250} width={680} height={14} fill="#c0463a" />
+        {[[0, 1], [1, 2]].map(([a, b], i) => (
+          <Link key={i} a={[pax[a][0], pax[a][1] - 260]} b={[pax[b][0], pax[b][1] - 260]} p={tween(f, tLink + i * 8, tLink + i * 8 + 18, 0, 1)} width={6} spark={(f + i * 20) / 36} />
+        ))}
+      </g>
+      <g transform={`translate(0 ${bob})`}>
+        {pax.map(([x, y], i) => (
+          <Person key={i} x={x} y={y - 160} s={0.42} {...PEOPLE[i + 1]} phase={i * 17} lift={tween(f, tLink - 20 + i * 6, tLink + i * 6, 0.2, 0.9)} mood={f > tLink ? "happy" : "calm"} />
+        ))}
+      </g>
+      <g transform="translate(700 220)">
+        <rect x={-150} y={-60} width={300} height={90} rx={45} fill="#141d45" stroke={bars === 0 ? C.sos : "#3a4a80"} strokeWidth={4} />
+        <Bars x={-110} y={0} n={bars} color={bars === 0 ? C.sos : "#fff"} s={1.3} />
+        <Txt x={30} y={6} size={32} color={bars === 0 ? C.sos : "#fff"}>{bars === 0 ? L.noService : "4G"}</Txt>
+      </g>
+      <Chip x={300} y={220} p={pop(f, tLink + 10)} label={L.chip} color={C.teal} w={420} size={40} dark />
+      <Txt x={540} y={1640} size={46} opacity={pop(f, tLink + 20)} stroke>{L.seaLine}</Txt>
+    </Canvas>
+  );
+};
+
+/** One battery stretched over three days: switches flip on, the drain line flattens, SOS still works. */
+export const battery = (L: L): FC<SceneProps> => ({ frames }) => {
+  const f = useCurrentFrame(), T = useT(frames);
+  const toggles = [L.bt1, L.bt2, L.bt3];
+  const tOn = [T(0.15), T(0.3), T(0.45)], tLine = T(0.55);
+  const pct = Math.round(80 - tween(f, 0, tOn[0], 0, 8) - tween(f, tOn[0], frames, 0, 4));
+  const gx = 160, gw = 760, gy = 1460, gh = 260;
+  const fast = `M${gx} ${gy} L${gx + gw * 0.4} ${gy + gh}`;
+  const slow = `M${gx} ${gy} L${gx + gw} ${gy + gh * 0.85}`;
+  return (
+    <Canvas>
+      <Sky id="bt1" top="#0a1234" bottom="#16255a" />
+      <Stars opacity={0.5} n={30} maxY={0.2} />
+      <Head f={f} t={2} text={L.btHead} y={200} size={68} />
+      <g transform="translate(540 400)">
+        <rect x={-170} y={-80} width={300} height={160} rx={26} fill="none" stroke="#fff" strokeWidth={10} />
+        <rect x={136} y={-34} width={24} height={68} rx={8} fill="#fff" />
+        <rect x={-152} y={-62} width={264 * pct / 100} height={124} rx={14} fill={C.green} />
+        <Txt x={-20} y={26} size={72}>{`${pct}%`}</Txt>
+      </g>
+      {toggles.map((t, i) => {
+        const p = pop(f, tOn[i], 10);
+        return <g key={i} transform={`translate(160 ${660 + i * 150})`} opacity={pop(f, tOn[i] - 14, 12)}>
+          <rect x={0} y={-56} width={760} height={112} rx={28} fill="#e8eefa" />
+          <Txt x={40} y={14} size={40} anchor="start" color="#101828">{t}</Txt>
+          <rect x={590} y={-30} width={120} height={60} rx={30} fill={interpolateColors(p, [0, 1], ["#9aa5c8", C.teal])} />
+          <circle cx={620 + 60 * p} cy={0} r={24} fill="#fff" />
+        </g>;
+      })}
+      <g opacity={pop(f, tLine - 10, 14)}>
+        <line x1={gx} y1={gy + gh} x2={gx + gw} y2={gy + gh} stroke="#3a4a80" strokeWidth={4} />
+        {[L.d1, L.d2, L.d3].map((d, i) => <Txt key={i} x={gx + gw * (i + 0.5) / 3} y={gy + gh + 60} size={34} color="#c8d2f4">{d}</Txt>)}
+        <path d={fast} stroke={C.sos} strokeWidth={8} fill="none" opacity={0.5} strokeDasharray="20 16" />
+        <path d={slow} stroke={C.green} strokeWidth={10} fill="none" strokeLinecap="round" strokeDasharray={900} strokeDashoffset={900 * (1 - tween(f, tLine, tLine + 40, 0, 1))} />
+      </g>
+    </Canvas>
+  );
+};

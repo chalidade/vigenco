@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-walkie-howto-en",
+  "title": "Covatom · Walkie-talkie without internet",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Your group is spread out, and there is no signal.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom phones link straight to each other over Wi-Fi. Hold the green button, talk, let go, and everyone nearby hears you. Far contacts can hear you over the internet too.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "No SIM credit, no tower, no radio to carry. Just make a group before you go.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

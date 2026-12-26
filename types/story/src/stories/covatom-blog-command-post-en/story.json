@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-command-post-en",
+  "title": "Covatom · How a command post coordinates when the network is down",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "The quake has passed, and the network is gone. People come to the post with questions.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom links the post and the teams across the area, with phones, Bluetooth and LoRa.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "One announcement board, a laptop joined through the browser, and a list of missing people.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Check-in by area shows who is safe and who has no word yet.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

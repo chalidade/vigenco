@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-battery-days-en",
+  "title": "Covatom · Keeping your phone alive for days in an emergency",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "The power is out, and your battery is the only light you have.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Turn on battery saver, dim the screen, and close what you do not need. Make every percent count.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom's battery saver mode keeps chat and SOS working while it uses less.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

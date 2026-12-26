@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-abroad-en",
+  "title": "Covatom · Travelling abroad without a local SIM",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Abroad, without a local SIM, you are online only where there is Wi-Fi.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "On hotel Wi-Fi, Covatom reaches family at home through open relays, sealed end to end.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Add them by username or QR. No phone number needed.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Out in the city, your group stays linked phone to phone. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

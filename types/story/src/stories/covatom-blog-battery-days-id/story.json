@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-battery-days-id",
+  "title": "Covatom · Bikin baterai HP awet berhari-hari saat darurat",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Listrik padam, dan baterai HP jadi satu-satunya andalan.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Nyalakan mode hemat baterai, redupkan layar, tutup yang tidak perlu. Jaga setiap persennya.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Mode hemat baterai di Covatom tetap menjaga chat dan SOS jalan, dengan daya lebih sedikit.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

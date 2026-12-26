@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-ski-group-id",
+  "title": "Covatom · Menemukan rombongan di gunung salju",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Di tengah lereng, teman-temanmu tak kelihatan, sinyal pun hilang.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Dengan Covatom, HP di lereng tersambung langsung satu sama lain, tanpa jaringan.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Ada chat, titik kumpul di dekat lift, dan kompas yang menunjuk tiap teman.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau ada yang jatuh, satu SOS sampai ke seluruh rombongan. Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}
