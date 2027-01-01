@@ -1062,8 +1062,8 @@ export const hazard = (L: L): FC<SceneProps> => ({ frames }) => {
   const flick = (i: number) => 0.8 + 0.2 * Math.sin((f + i * 13) / 4);
   // three walkers along a path: up a hill (tsunami) or along a road (fire, volcano)
   const path = kind === "tsunami"
-    ? [[520, 1800, 640, 1500], [640, 1500, 760, 1240], [760, 1240, 880, 990]].map(([x, y, x2, y2]) => [x + walk * (x2 - x), y + walk * (y2 - y)])
-    : [[230, 1560], [470, 1580], [700, 1560]].map(([x, y]) => [x + walk * 160, y]);
+    ? [[520, 1540, 640, 1240], [640, 1240, 760, 980], [760, 980, 880, 730]].map(([x, y, x2, y2]) => [x + walk * (x2 - x), y + walk * (y2 - y)])
+    : [[230, 1370], [470, 1390], [700, 1370]].map(([x, y]) => [x + walk * 160, y]);
   return (
     <Canvas>
       <Sky id={`hz${kind}`} top={kind === "tsunami" ? "#060b22" : "#140a14"} bottom={kind === "tsunami" ? "#1a2a5c" : "#3a1a14"} />
@@ -1072,13 +1072,15 @@ export const hazard = (L: L): FC<SceneProps> => ({ frames }) => {
         <rect y={1180} width={W} height={H} fill="#10204a" />
         <rect y={1180} width={W} height={H} fill="#4a4658" opacity={tween(f, T(0.05), T(0.3), 0, 0.9)} />
         <path d={`M-20 ${1180 - tween(f, T(0.4), T(0.9), 0, 90)} q140 -40 280 0 t280 0 t280 0 t280 0 V1260 H-20Z`} fill="#24406e" opacity={tween(f, T(0.4), T(0.5), 0, 0.9)} />
-        <path d="M380 1920 Q620 1500 800 1000 Q900 780 1080 740 V1920Z" fill="#121d40" />
-        <path d="M460 1920 Q640 1560 760 1240 Q860 980 990 820" stroke="#2b3a6e" strokeWidth={30} fill="none" strokeLinecap="round" />
+        <g transform="translate(0 -260)">
+        <path d="M300 2200 L380 1920 Q620 1500 800 1000 Q900 780 1080 740 V2200Z" fill="#121d40" />
+        <path d="M400 2100 L460 1920 Q640 1560 760 1240 Q860 980 990 820" stroke="#2b3a6e" strokeWidth={30} fill="none" strokeLinecap="round" />
         <g transform="translate(990 820)">
           <circle cy={-90} r={110} fill="url(#tealGlow)" opacity={0.6} />
           <rect x={-4} y={-170} width={8} height={170} fill="#e8eefa" />
           <path d="M4 -170 L90 -145 L4 -120Z" fill={C.teal} />
           <Txt x={0} y={-200} size={44}>20 m</Txt>
+        </g>
         </g>
       </g>}
       {kind === "wildfire" && <g>
@@ -1093,8 +1095,8 @@ export const hazard = (L: L): FC<SceneProps> => ({ frames }) => {
           </g>;
         })}
         {Array.from({ length: 40 }, (_, i) => <circle key={i} cx={(rand(i) * 1100 + f * 2) % 1100} cy={1100 - ((rand(i + 40) * 700 + f * 4) % 800)} r={3} fill="#ffc670" opacity={0.6} />)}
-        <rect y={1400} width={W} height={H} fill="#0c1530" />
-        <rect y={1600} width={W} height={120} fill="#151c33" />
+        <rect y={1150} width={W} height={H} fill="#0c1530" />
+        <rect y={1330} width={W} height={100} fill="#151c33" />
       </g>}
       {kind === "volcano" && <g>
         {Array.from({ length: 12 }, (_, i) => {
@@ -1110,7 +1112,7 @@ export const hazard = (L: L): FC<SceneProps> => ({ frames }) => {
           <g key={i}><rect x={x} y={y - h} width={w} height={h} fill="#1b2550" /><path d={`M${x - 14} ${y - h} L${x + w / 2} ${y - h - 80} L${x + w + 14} ${y - h}Z`} fill="#141d3d" />
             <rect x={x + 40} y={y - h + 40} width={50} height={50} fill="#ffd36b" opacity={0.85} /></g>
         ))}
-        <rect y={1600} width={W} height={120} fill="#151c33" />
+        <rect y={1330} width={W} height={100} fill="#151c33" />
       </g>}
       {[[0, 1], [1, 2]].map(([a, b], i) => (
         <Link key={i} a={[path[a][0], path[a][1] - 240]} b={[path[b][0], path[b][1] - 240]} p={tween(f, tLink + i * 8, tLink + i * 8 + 18, 0, 1)} width={6} spark={(f + i * 20) / 36} />
