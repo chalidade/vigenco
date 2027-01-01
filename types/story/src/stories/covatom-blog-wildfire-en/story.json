@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-wildfire-en",
+  "title": "Covatom · Wildfire evacuation: staying in touch when the towers burn",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "The fire is on the ridge, and the wind is pushing it your way. Leave early.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Towers lose power and calls drop, just when the family is split up.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom links phones directly, over Wi-Fi and Bluetooth, with no tower at all.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "At the meeting place, a roll call shows who is still missing.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

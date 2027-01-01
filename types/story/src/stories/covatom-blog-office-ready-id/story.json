@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-office-ready-id",
+  "title": "Covatom · Siaga bencana untuk usaha kecil dan kantor",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Usaha kecil cukup punya rencana satu halaman: dua titik kumpul, dan satu orang yang menghitung.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Saat bangunan bergoyang, semua keluar, dan sinyal HP susah.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Absen di Covatom menemukan siapa yang belum ada dalam hitungan detik, tanpa sinyal.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

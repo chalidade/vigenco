@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-wildfire-id",
+  "title": "Covatom · Kebakaran hutan dan lahan: evakuasi dan tetap saling kabar",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Api sudah di punggung bukit, dan angin mengarah ke kampung. Pergi lebih awal.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "BTS kehilangan listrik dan telepon putus, tepat saat keluarga terpencar.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom menyambungkan HP langsung lewat Wi-Fi dan Bluetooth, tanpa BTS sama sekali.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di titik kumpul, absen langsung menunjukkan siapa yang belum ada.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

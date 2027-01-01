@@ -3,7 +3,7 @@
 // and builds its scenes here, so both languages share the same pictures.
 import type { FC } from "react";
 import type { SceneProps } from "../../lib/Story";
-import { blackout, bridge, crowd, failed, far, finale, flood, group, home, layers, mesh, offmap, quake, rollcall, sea, snow, battery, sos, ticks, trail, username, valley, walkie, type L } from "./scenes";
+import { blackout, bridge, crowd, failed, far, finale, flood, group, home, layers, mesh, offmap, quake, rollcall, sea, snow, battery, sos, ticks, trail, username, valley, walkie, hazard, type L } from "./scenes";
 
 export const TEXT: Record<"en" | "id", L> = {
   en: {
@@ -106,6 +106,27 @@ const FILMS: Record<string, Recipe> = {
   "battery-days": { scenes: [blackout, battery, sos, finale],
     en: { btHead: "Make it last", bt1: "Battery saver", bt2: "Screen dimmed", bt3: "Other apps closed", d1: "Day 1", d2: "Day 2", d3: "Day 3" },
     id: { btHead: "Bikin awet", bt1: "Mode hemat baterai", bt2: "Layar diredupkan", bt3: "App lain ditutup", d1: "Hari 1", d2: "Hari 2", d3: "Hari 3" } },
+  tsunami: { scenes: [quake, hazard, rollcall, finale],
+    en: { hz: "tsunami", hzHead: "Long shaking? Go high.", title1: "At the hill" },
+    id: { hz: "tsunami", hzHead: "Gempa lama? Naik ke atas.", title1: "Di bukit" } },
+  wildfire: { scenes: [(L) => hazard({ ...L, hz: "wildfire" }), failed, mesh, rollcall, finale],
+    en: { hzHead: "Fire on the ridge" }, id: { hzHead: "Api di punggung bukit" } },
+  volcano: { scenes: [(L) => hazard({ ...L, hz: "volcano" }), home, (L) => group({ ...L, title: L.gtitle }), rollcall, finale],
+    en: { hzHead: "Alert level raised", title: "Ready to leave", i1: "Know the alert level", i2: "Route to the shelter", i3: "Masks and goggles", i4: "Covatom on every phone", gtitle: "Village group" },
+    id: { hzHead: "Status gunung naik", title: "Siap mengungsi", i1: "Pantau status gunung", i2: "Rute ke barak", i3: "Masker dan kacamata", i4: "Covatom di semua HP", gtitle: "Grup Dusun" } },
+  shutdown: { scenes: [failed, mesh, (L) => group({ ...L, title: L.gtitle }), finale],
+    en: { gtitle: "Street group", c1: "No internet" }, id: { gtitle: "Grup RT", c1: "Tanpa internet" } },
+  "office-ready": { scenes: [home, quake, rollcall, finale],
+    en: { title: "Our shop plan", i1: "Two meeting points", i2: "One person counts", i3: "Staff list on paper", i4: "Covatom team group",
+      title1: "Staff check", n1: "Rina", n2: "Budi", n3: "Dika", n4: "Sari" },
+    id: { title: "Rencana toko kita", i1: "Dua titik kumpul", i2: "Satu orang menghitung", i3: "Daftar karyawan di kertas", i4: "Grup tim di Covatom",
+      title1: "Cek karyawan", n1: "Rina", n2: "Budi", n3: "Dika", n4: "Sari" } },
+  "street-network": { scenes: [home, mesh, rollcall, finale],
+    en: { title: "Our street", i1: "Who needs help", i2: "Who has a ladder", i3: "Meeting place", i4: "Covatom on every phone",
+      title1: "Street check", n1: "No. 2", n2: "No. 5", n3: "No. 8", n4: "No. 12", noAnswer: "Visit first" },
+    id: { title: "Gang kita", i1: "Siapa perlu dibantu", i2: "Siapa punya tangga", i3: "Titik kumpul", i4: "Covatom di semua HP",
+      title1: "Absen RT", n1: "No. 2", n2: "No. 5", n3: "No. 8", n4: "No. 12", noAnswer: "Datangi dulu" } },
+  meshtastic: { scenes: [valley, layers, sos, finale] },
 };
 
 export const build = (key: string, lang: "en" | "id"): FC<SceneProps>[] => {

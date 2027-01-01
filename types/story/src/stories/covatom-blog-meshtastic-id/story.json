@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-meshtastic-id",
+  "title": "Covatom · Meshtastic untuk pemula: alat LoRa pertamamu",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Kalau tim terpisah berkilo-kilometer, HP saja tidak sampai. Di situ LoRa membantu.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Sambungkan alat Meshtastic ke Covatom. Wi-Fi untuk yang dekat, Bluetooth berestafet, LoRa untuk yang jauh.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "SOS dari seberang lembah masuk ke chat grup yang sama.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

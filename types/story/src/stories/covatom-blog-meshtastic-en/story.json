@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-meshtastic-en",
+  "title": "Covatom · Meshtastic for beginners: your first LoRa node",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "When a team is kilometres away, phones alone can't reach. That's where LoRa helps.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Pair a Meshtastic device with Covatom. Wi-Fi nearby, Bluetooth hops, and LoRa for the distance.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "An SOS from across the valley arrives in the same group chat.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}
