@@ -1,0 +1,33 @@
+{
+  "id": "covatom-blog-volcano-id",
+  "title": "Covatom · Persiapan menghadapi erupsi gunung api",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Status gunung naik. Satu dusun harus mengungsi, bersama-sama.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Pantau status gunung, hafalkan rute ke barak, siapkan masker dan kacamata.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Buat grup dusun di Covatom sebelum terjadi apa-apa.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Di barak, satu kali absen menunjukkan siapa yang sudah sampai dan siapa yang belum.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

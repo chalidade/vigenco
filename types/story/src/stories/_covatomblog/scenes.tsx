@@ -1050,3 +1050,76 @@ export const battery = (L: L): FC<SceneProps> => ({ frames }) => {
     </Canvas>
   );
 };
+
+// ---------------------------------------------------------------- added for the hazard and community posts (week of 5 Jan)
+
+/** A natural hazard at night (L.hz: "tsunami", "wildfire" or "volcano"): the danger grows, people move away, their phones link up. */
+export const hazard = (L: L): FC<SceneProps> => ({ frames }) => {
+  const f = useCurrentFrame(), T = useT(frames);
+  const kind = L.hz || "tsunami";
+  const tGo = T(0.2), tLink = T(0.6);
+  const walk = tween(f, tGo, T(0.85), 0, 1);
+  const flick = (i: number) => 0.8 + 0.2 * Math.sin((f + i * 13) / 4);
+  // three walkers along a path: up a hill (tsunami) or along a road (fire, volcano)
+  const path = kind === "tsunami"
+    ? [[520, 1800, 640, 1500], [640, 1500, 760, 1240], [760, 1240, 880, 990]].map(([x, y, x2, y2]) => [x + walk * (x2 - x), y + walk * (y2 - y)])
+    : [[230, 1560], [470, 1580], [700, 1560]].map(([x, y]) => [x + walk * 160, y]);
+  return (
+    <Canvas>
+      <Sky id={`hz${kind}`} top={kind === "tsunami" ? "#060b22" : "#140a14"} bottom={kind === "tsunami" ? "#1a2a5c" : "#3a1a14"} />
+      <Stars opacity={0.5} n={40} maxY={0.3} />
+      {kind === "tsunami" && <g>
+        <rect y={1180} width={W} height={H} fill="#10204a" />
+        <rect y={1180} width={W} height={H} fill="#4a4658" opacity={tween(f, T(0.05), T(0.3), 0, 0.9)} />
+        <path d={`M-20 ${1180 - tween(f, T(0.4), T(0.9), 0, 90)} q140 -40 280 0 t280 0 t280 0 t280 0 V1260 H-20Z`} fill="#24406e" opacity={tween(f, T(0.4), T(0.5), 0, 0.9)} />
+        <path d="M380 1920 Q620 1500 800 1000 Q900 780 1080 740 V1920Z" fill="#121d40" />
+        <path d="M460 1920 Q640 1560 760 1240 Q860 980 990 820" stroke="#2b3a6e" strokeWidth={30} fill="none" strokeLinecap="round" />
+        <g transform="translate(990 820)">
+          <circle cy={-90} r={110} fill="url(#tealGlow)" opacity={0.6} />
+          <rect x={-4} y={-170} width={8} height={170} fill="#e8eefa" />
+          <path d="M4 -170 L90 -145 L4 -120Z" fill={C.teal} />
+          <Txt x={0} y={-200} size={44}>20 m</Txt>
+        </g>
+      </g>}
+      {kind === "wildfire" && <g>
+        <circle cx={540} cy={900} r={700} fill="url(#warmGlow)" opacity={0.5} />
+        <path d="M0 1120 L260 900 L520 1000 L760 860 L1080 980 V1400 H0Z" fill="#1a1020" />
+        <Tower x={760} y={700} s={0.7} cross={tween(f, T(0.3), T(0.4), 0, 1)} />
+        {Array.from({ length: 16 }, (_, i) => {
+          const x = 40 + i * 68, base = 1100 - (i > 6 ? 90 : 20) + rand(i) * 60, h = (80 + rand(i + 3) * 140) * flick(i) * tween(f, 0, T(0.3), 0.5, 1.2);
+          return <g key={i}>
+            <path d={`M${x - 30} ${base} C${x - 44} ${base - h * 0.45} ${x - 6} ${base - h * 0.55} ${x + 2} ${base - h} C${x + 10} ${base - h * 0.6} ${x + 44} ${base - h * 0.45} ${x + 30} ${base} Z`} fill={["#ff8a3d", "#ffc670", "#e5552b"][i % 3]} opacity={0.9} />
+            <path d={`M${x - 12} ${base} C${x - 18} ${base - h * 0.3} ${x} ${base - h * 0.35} ${x + 2} ${base - h * 0.55} C${x + 6} ${base - h * 0.35} ${x + 18} ${base - h * 0.3} ${x + 12} ${base} Z`} fill="#ffe2a8" opacity={0.85} />
+          </g>;
+        })}
+        {Array.from({ length: 40 }, (_, i) => <circle key={i} cx={(rand(i) * 1100 + f * 2) % 1100} cy={1100 - ((rand(i + 40) * 700 + f * 4) % 800)} r={3} fill="#ffc670" opacity={0.6} />)}
+        <rect y={1400} width={W} height={H} fill="#0c1530" />
+        <rect y={1600} width={W} height={120} fill="#151c33" />
+      </g>}
+      {kind === "volcano" && <g>
+        {Array.from({ length: 12 }, (_, i) => {
+          const g = tween(f, T(0.05), T(0.6), 0.3, 1);
+          return <circle key={i} cx={540 + (rand(i) - 0.4) * 420 * g} cy={560 - i * 30 * g - rand(i + 5) * 80} r={(90 + rand(i + 9) * 90) * g} fill="#4a4f66" opacity={0.6} />;
+        })}
+        <path d="M60 1300 L470 640 Q540 610 610 640 L1020 1300Z" fill="#161c38" />
+        <circle cx={540} cy={640} r={200} fill="url(#warmGlow)" opacity={flick(1)} />
+        <path d="M470 640 Q540 610 610 640 L590 665 Q540 645 490 665Z" fill="#ff8a3d" />
+        {Array.from({ length: 60 }, (_, i) => <circle key={i} cx={rand(i) * 1080} cy={(rand(i + 60) * 1300 + f * 3) % 1300} r={2.5} fill="#aab0c4" opacity={0.4} />)}
+        <rect y={1300} width={W} height={H} fill="#0c1530" />
+        {[[60, 1300, 180, 140], [820, 1300, 200, 160]].map(([x, y, w, h], i) => (
+          <g key={i}><rect x={x} y={y - h} width={w} height={h} fill="#1b2550" /><path d={`M${x - 14} ${y - h} L${x + w / 2} ${y - h - 80} L${x + w + 14} ${y - h}Z`} fill="#141d3d" />
+            <rect x={x + 40} y={y - h + 40} width={50} height={50} fill="#ffd36b" opacity={0.85} /></g>
+        ))}
+        <rect y={1600} width={W} height={120} fill="#151c33" />
+      </g>}
+      {[[0, 1], [1, 2]].map(([a, b], i) => (
+        <Link key={i} a={[path[a][0], path[a][1] - 240]} b={[path[b][0], path[b][1] - 240]} p={tween(f, tLink + i * 8, tLink + i * 8 + 18, 0, 1)} width={6} spark={(f + i * 20) / 36} />
+      ))}
+      {path.map(([x, y], i) => (
+        <Person key={i} x={x} y={y} s={0.55} {...PEOPLE[i]} phase={i * 19} lift={tween(f, tLink - 20 + i * 6, tLink + i * 6, 0.2, 0.9)} mood={f > tLink ? "happy" : "worried"} />
+      ))}
+      <Head f={f} t={4} text={L.hzHead} y={230} size={68} />
+      <Chip x={540} y={360} p={pop(f, tLink + 16)} label={L.chip} color={C.teal} w={460} size={40} dark />
+    </Canvas>
+  );
+};

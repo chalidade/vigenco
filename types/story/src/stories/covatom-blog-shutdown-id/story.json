@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-shutdown-id",
+  "title": "Covatom · Saat internet mati berhari-hari",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Sinyal penuh, tapi tidak ada yang mau terbuka. Internet di seluruh daerah mati.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "HP yang berdekatan tetap bisa saling menjangkau, lewat Wi-Fi dan Bluetooth, dari HP ke HP.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Grup RT di Covatom menjaga tetangga tetap saling kabar sampai internet kembali.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

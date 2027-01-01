@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-street-network-id",
+  "title": "Covatom · Membangun jaringan darurat satu RT",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "id-ID-GadisNeural",
+  "language": "id",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Kenali gangmu: siapa yang perlu dibantu, siapa punya tangga, dan di mana berkumpul.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Kalau sebagian besar HP memasang Covatom, tiap rumah meneruskan pesan ke rumah berikutnya.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Setelah bencana, satu kali absen menunjukkan rumah mana yang didatangi lebih dulu.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

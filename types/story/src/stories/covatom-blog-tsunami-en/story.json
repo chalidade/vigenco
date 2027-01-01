@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-tsunami-en",
+  "title": "Covatom · Tsunami warning signs and how to stay in touch",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "A long, strong earthquake near the coast. The sea pulls back. Don't wait for an alert.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Walk straight up to high ground. Everyone goes on their own, and the family meets at the top.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "On the hill, Covatom's roll call shows who is safe and who hasn't answered, with no signal.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}

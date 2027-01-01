@@ -1,0 +1,29 @@
+{
+  "id": "covatom-blog-shutdown-en",
+  "title": "Covatom · When the internet goes dark",
+  "width": 1080,
+  "height": 1920,
+  "engine": "edge",
+  "voice": "en-US-AvaNeural",
+  "language": "en",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "narration": "Full bars, but nothing loads. The internet in the whole area is off.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Phones nearby can still reach each other, over Wi-Fi and Bluetooth, hop by hop.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "A street group in Covatom keeps neighbours in touch until the internet comes back.",
+      "visual": "See _covatomblog/films.ts for the scene used here."
+    },
+    {
+      "narration": "Covatom. Connecting in Crisis.",
+      "visual": "See _covatomblog/films.ts for the scene used here.",
+      "pause": 1.6
+    }
+  ]
+}
